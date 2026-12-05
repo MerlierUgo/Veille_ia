@@ -1,0 +1,629 @@
+{
+ "generated_at": "2026-12-05T13:35:18.504990+00:00",
+ "date": "2026-12-05",
+ "tldr": {
+  "headline": "Entre découvertes théoriques d'OpenAI et alertes de facturation cloud défaillantes, la sécurité et l'efficience restent au centre des débats.",
+  "points": [
+   {
+    "title": "L'IA redécouvre une attaque cryptographique de la NSA",
+    "text": "Des discussions agitent la communauté suite à l'affirmation qu'une IA aurait redécouvert une faille cryptographique connue de la NSA depuis 2015. Cet événement relance les interrogations sur le potentiel réel d'automatisation des découvertes en cybersécurité par les modèles de fondation. Le sujet met en lumière l'intérêt croissant des praticiens pour l'audit automatisé de protocoles de sécurité.",
+    "ref": "news:28b623dd60bf"
+   },
+   {
+    "title": "Alerte GCP retardée : facture IA imprévue de 76 000 $",
+    "text": "Un utilisateur de Google Cloud Platform a vu son compte envoyé au recouvrement après une alerte budget envoyée avec 10 heures de retard, générant 76 000 dollars de frais. L'incident met en évidence la fragilité des mécanismes d'alerte asynchrones lors de l'exécution de charges IA massives. Pour les data scientists et équipes MLOps, la mise en place de quotas durs d'interruption automatique s'avère indispensable.",
+    "ref": "news:89df08a5f6c2"
+   },
+   {
+    "title": "OpenAI réfute la conjecture de Poincaré en dimension 4",
+    "text": "OpenAI a mis en ligne un document affirmant avoir réfuté la conjecture de Poincaré lisse en dimension quatre. Si ce résultat est formellement vérifié, il constituerait une avancée majeure dans la résolution de problèmes ouverts en mathématiques fondamentales via des modèles avancés. Cette publication illustre l'accélération des recherches du laboratoire sur le raisonnement mathématique complexe.",
+    "ref": "news:adf0b0fa9efb"
+   },
+   {
+    "title": "Efficience des agents GUI face aux humains",
+    "text": "Le benchmark 'Time to Ground' évalue le coût temporel de l'ancrage visuel des agents autonomes interagissant avec des interfaces logicielles. Si les agents actuels maximisent leur précision par des étapes répétées de recadrage et de raisonnement, leur latence reste prohibitive comparée à la rapidité humaine. L'étude propose un cadre de référence essentiel pour concevoir des agents multimodaux réellement viables en production.",
+    "ref": "paper:2611.41659"
+   },
+   {
+    "title": "Claude reste vulnérable à d'anciens jailbreaks",
+    "text": "Des retours confirment que le modèle Claude continue de céder face à des techniques d'injection de requêtes pourtant anciennes et bien documentées. Malgré les investissements réguliers dans l'alignement et les filtres natifs, la robustesse absolue aux contournements de consignes reste hors d'atteinte. Ce constat rappelle aux ingénieurs l'obligation de déployer des garde-fous externes lors de l'exposition d'un LLM en environnement critique.",
+    "ref": "news:977b13d55e77"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "Between theoretical breakthroughs at OpenAI and cloud billing alerts failing, security and agent efficiency take center stage.",
+  "points": [
+   {
+    "title": "AI rediscovers NSA-known cryptographic attack",
+    "text": "Community discussions highlight claims that an AI model independently rediscovered a cryptographic vulnerability known to the NSA since 2015. This development fuels debate around the genuine discovery and synthesis capabilities of modern foundation models in mathematical domains. It underscores growing interest in deploying LLMs to audit and uncover protocol flaws automatically.",
+    "ref": "news:28b623dd60bf"
+   },
+   {
+    "title": "Delayed GCP alerts trigger surprise $76K AI bill",
+    "text": "A Google Cloud customer was sent to collections after a planned 20-minute budget alert fired 10 hours late, racking up a $76,000 bill. The incident exposes the risks of relying on asynchronous notifications during compute-intensive model training or inference runs. For practitioners, establishing hard infrastructure spending caps is essential to prevent catastrophic cost overruns.",
+    "ref": "news:89df08a5f6c2"
+   },
+   {
+    "title": "OpenAI disproves smooth 4D Poincaré conjecture",
+    "text": "OpenAI released a paper claiming to disprove the smooth four-dimensional Poincaré conjecture. If verified by peer mathematicians, this finding represents a notable milestone in applying AI to long-standing open problems in theoretical mathematics. The release highlights OpenAI's expanding research footprint across advanced scientific and mathematical reasoning.",
+    "ref": "news:adf0b0fa9efb"
+   },
+   {
+    "title": "GUI grounding efficiency versus human baselines",
+    "text": "The 'Time to Ground' benchmark evaluates visual grounding latency for autonomous agents operating graphical user interfaces. While current state-of-the-art agents prioritize accuracy via multi-step reasoning and image zooming, their completion times lag far behind human baselines. The paper provides a systematic evaluation framework to help developers balance grounding precision against operational speed.",
+    "ref": "paper:2611.41659"
+   },
+   {
+    "title": "Claude still susceptible to legacy jailbreak exploits",
+    "text": "Practitioners report that Anthropic's Claude continues to fall prey to well-documented, legacy jailbreak prompts. Despite ongoing iterations in model alignment and safety tuning, intrinsic immunity against adversarial prompt injection remains unsolved. This serves as a reminder for teams to maintain layered, external validation guardrails when shipping LLM-powered applications.",
+    "ref": "news:977b13d55e77"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "adf0b0fa9efb",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "source": "Hacker News",
+   "published": "2026-12-05T01:56:13+00:00",
+   "summary": "217 points · 141 commentaires",
+   "image": null,
+   "signal": 217,
+   "discussion": "https://news.ycombinator.com/item?id=50769342",
+   "score": 3.74,
+   "also": []
+  },
+  {
+   "id": "bcd077b20f26",
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "source": "Hacker News",
+   "published": "2026-12-05T01:02:50+00:00",
+   "summary": "177 points · 105 commentaires",
+   "image": null,
+   "signal": 177,
+   "discussion": "https://news.ycombinator.com/item?id=50769052",
+   "score": 5.03,
+   "also": []
+  },
+  {
+   "id": "f85323e6db35",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "source": "Hacker News",
+   "published": "2026-12-05T00:32:42+00:00",
+   "summary": "672 points · 330 commentaires",
+   "image": null,
+   "signal": 672,
+   "discussion": "https://news.ycombinator.com/item?id=50768834",
+   "score": 4.57,
+   "also": []
+  },
+  {
+   "id": "6ad38c6e98eb",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "source": "Hacker News",
+   "published": "2026-12-04T22:12:40+00:00",
+   "summary": "201 points · 160 commentaires",
+   "image": null,
+   "signal": 201,
+   "discussion": "https://news.ycombinator.com/item?id=50767641",
+   "score": 3.49,
+   "also": []
+  },
+  {
+   "id": "a936d5da864b",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "source": "Hacker News",
+   "published": "2026-12-04T22:01:24+00:00",
+   "summary": "213 points · 41 commentaires",
+   "image": null,
+   "signal": 213,
+   "discussion": "https://news.ycombinator.com/item?id=50767519",
+   "score": 3.52,
+   "also": []
+  },
+  {
+   "id": "1a7d0172129d",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News",
+   "published": "2026-12-04T19:33:25+00:00",
+   "summary": "124 points · 49 commentaires",
+   "image": null,
+   "signal": 124,
+   "discussion": "https://news.ycombinator.com/item?id=50765708",
+   "score": 4.47,
+   "also": []
+  },
+  {
+   "id": "977b13d55e77",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "Hacker News",
+   "published": "2026-12-04T18:03:19+00:00",
+   "summary": "377 points · 221 commentaires",
+   "image": null,
+   "signal": 377,
+   "discussion": "https://news.ycombinator.com/item?id=50764475",
+   "score": 3.78,
+   "also": []
+  },
+  {
+   "id": "0da5c318e73d",
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "source": "Hacker News",
+   "published": "2026-12-04T18:01:59+00:00",
+   "summary": "164 points · 2 commentaires",
+   "image": null,
+   "signal": 164,
+   "discussion": "https://news.ycombinator.com/item?id=50764457",
+   "score": 4.62,
+   "also": []
+  },
+  {
+   "id": "28b623dd60bf",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "Hacker News",
+   "published": "2026-12-04T16:00:11+00:00",
+   "summary": "929 points · 632 commentaires",
+   "image": null,
+   "signal": 929,
+   "discussion": "https://news.ycombinator.com/item?id=50762585",
+   "score": 4.4,
+   "also": []
+  },
+  {
+   "id": "89df08a5f6c2",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "Hacker News",
+   "published": "2026-12-04T13:35:38+00:00",
+   "summary": "605 points · 338 commentaires",
+   "image": null,
+   "signal": 605,
+   "discussion": "https://news.ycombinator.com/item?id=50760520",
+   "score": 3.94,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "XIuZWuY_MB0",
+   "title": "AI, jobs and the future of the economy",
+   "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+   "channel": "Google DeepMind",
+   "published": "2026-12-03T18:09:58+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+   "views": 170125,
+   "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind…",
+   "relevance": 0
+  },
+  {
+   "id": "rQktQuQajV0",
+   "title": "Claude’s New Discovery Is Not What You Think",
+   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-03T09:52:34+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg",
+   "views": 200714,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here:…",
+   "relevance": 0
+  },
+  {
+   "id": "qDpU-JsDfz4",
+   "title": "DeepMind Just Showed Us What AI Was Made For",
+   "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-02T09:36:15+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg",
+   "views": 191574,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ 🙏 We would like to thank our generous Patreon…",
+   "relevance": 0
+  },
+  {
+   "id": "OMJP67YRNXc",
+   "title": "CellGemma: Simulating how cells respond to drugs",
+   "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+   "channel": "Google DeepMind",
+   "published": "2026-12-01T17:05:42+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+   "views": 164214,
+   "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2611.41659",
+   "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "authors": "Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang et al.",
+   "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks,…",
+   "published": "2026-11-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.41659",
+   "pdf": "https://arxiv.org/pdf/2611.41659",
+   "upvotes": 278,
+   "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.00725",
+   "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+   "authors": "Ran Chen, Haodong Wang, Haojian Huang",
+   "abstract": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.00725",
+   "pdf": "https://arxiv.org/pdf/2612.00725",
+   "upvotes": 234,
+   "github": "https://github.com/r1234chen/PuzzleMixEscape",
+   "origin": "hf",
+   "ai_summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03907",
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "authors": "Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun et al.",
+   "abstract": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms…",
+   "published": "2026-12-02T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.03907",
+   "pdf": "https://arxiv.org/pdf/2612.03907",
+   "upvotes": 124,
+   "github": "https://github.com/zgcagi/Recurloop",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05086",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "authors": "Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo et al.",
+   "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05086",
+   "pdf": "https://arxiv.org/pdf/2612.05086",
+   "upvotes": 93,
+   "github": "https://github.com/naver-ai/seoul-world-model-2",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.01618",
+   "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "authors": "Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou et al.",
+   "abstract": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.01618",
+   "pdf": "https://arxiv.org/pdf/2612.01618",
+   "upvotes": 87,
+   "github": "https://github.com/WeChatCV/WeGen2",
+   "origin": "hf",
+   "ai_summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06322",
+   "title": "Agentic Geometric Perception",
+   "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su et al.",
+   "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.06322",
+   "pdf": "https://arxiv.org/pdf/2612.06322",
+   "upvotes": 75,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05524",
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "authors": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu et al.",
+   "abstract": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05524",
+   "pdf": "https://arxiv.org/pdf/2612.05524",
+   "upvotes": 48,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03411",
+   "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+   "authors": "Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi et al.",
+   "abstract": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday…",
+   "published": "2026-12-02T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.03411",
+   "pdf": "https://arxiv.org/pdf/2612.03411",
+   "upvotes": 44,
+   "github": "https://github.com/NVlabs/USDCraft",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02018",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "authors": "Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang et al.",
+   "abstract": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part geometry (L3). The benchmark covers 205 tasks across text, image, and video inputs, varying proxy detail while keeping each task's creative goal fixed. This design supports a systematic evaluation of…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02018",
+   "pdf": "https://arxiv.org/pdf/2612.02018",
+   "upvotes": 43,
+   "github": "https://github.com/PrevisWorld/PrevisWorld",
+   "origin": "hf",
+   "ai_summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05163",
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu et al.",
+   "abstract": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05163",
+   "pdf": "https://arxiv.org/pdf/2612.05163",
+   "upvotes": 39,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06141",
+   "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+   "authors": "Nathan Elger, Jun Zhou, Ben Torkian, Adam Frederiksen et al.",
+   "abstract": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding, complemented by a concurrent inference benchmark. On 1,500 MMLU requests across five models, Nemotron achieves 92.7\\% end-to-end task success, while GPT-OSS-20B achieves 91.3% with a median latency of 0.62 seconds. Direct GPT-OSS-20B generation passes 92.1% of HumanEval tasks, outperforming the evaluated Codex configurations while requiring substantially less runtime and fewer reported tokens in the first Codex run. RAG improves task success from 93.9% to 99.0% on knowledge-covered SciQ questions and from 14.6% to 53.1% on recent institutional-document questions under provisional AI-assisted…",
+   "published": "2026-12-03T17:39:34Z",
+   "url": "https://arxiv.org/abs/2612.06141",
+   "pdf": "https://arxiv.org/pdf/2612.06141",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06312",
+   "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+   "authors": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
+   "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or…",
+   "published": "2026-12-03T18:59:23Z",
+   "url": "https://arxiv.org/abs/2612.06312",
+   "pdf": "https://arxiv.org/pdf/2612.06312",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06248",
+   "title": "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation",
+   "authors": "Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia et al.",
+   "abstract": "Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices. On MedSegFM, the public five-modality benchmark used for training, the slice-wise model leads the evaluated models using public medical training data, with 77.8 mean semantic Dice and 40.5 mean instance F1. Without further fine-tuning, it attains the highest Dice among all evaluated text-prompted models on external CT and magnetic resonance datasets, and it segments organs in positron emission tomography, where training provides labels only for lesions, far more accurately than…",
+   "published": "2026-12-03T18:42:09Z",
+   "url": "https://arxiv.org/abs/2612.06248",
+   "pdf": "https://arxiv.org/pdf/2612.06248",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06161",
+   "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+   "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
+   "abstract": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately…",
+   "published": "2026-12-03T17:48:01Z",
+   "url": "https://arxiv.org/abs/2612.06161",
+   "pdf": "https://arxiv.org/pdf/2612.06161",
+   "upvotes": 0,
+   "github": "https://github.com/liujonathan24/NetHack-hub",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06066",
+   "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+   "authors": "Mohammad H. Abbasi, Gustavo Chau Loo Kung, Ehsan Adeli",
+   "abstract": "Strong multimodal models often struggle to answer difficult neuroimaging questions directly from MRI. We show that these failures are not simply explained by a lack of predictive signal: on the same controlled task, an end-to-end CNN reaches 0.962 balanced accuracy and a Qwen2.5-VL post-projector linear probe reaches 0.897, while direct generation is at chance (0.333) and rises only to 0.743 after language-side fine-tuning. We then evaluate nine frontier and open-weight multimodal models with and without quantitative measurement tools. On the hardest questions (L3), Tool-OFF accuracy ranges from 36.4% to 56.4%; four frontier models improve significantly with tools, reaching 75.6% to 80.0%, while other models improve little or degrade, showing that tool access alone is insufficient. We introduce EVA-Reason, a framework for learning adaptive evidence acquisition in neuroimaging. We construct multi-step evidence-seeking trajectories using Claude Sonnet 4.6 and Gemini 2.5 Pro and use them to fine-tune a 3B VLM. On held-out questions drawn from NeuroQA, under normalized exact-match…",
+   "published": "2026-12-03T16:57:02Z",
+   "url": "https://arxiv.org/abs/2612.06066",
+   "pdf": "https://arxiv.org/pdf/2612.06066",
+   "upvotes": 0,
+   "github": "https://github.com/mhabbasiit/eva-reason",
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2303.08128",
+   "title": "ViperGPT: Visual Inference via Python Execution for Reasoning",
+   "year": 2023,
+   "authors": "Dídac Surís, Sachit Menon, Carl Vondrick",
+   "abstract": "Answering visual queries is a complex task that requires both visual processing and reasoning. End-to-end models, the dominant approach for this task, do not explicitly differentiate between the two, limiting interpretability and generalization. Learning modular programs presents a promising alternative, but has proven challenging due to the difficulty of learning both the programs and modules simultaneously. We introduce ${\\color{green}{\\text{ViperGPT}}}$, a framework that leverages code-generation models to compose vision-and-language models into subroutines to produce a result for any query. ${\\color{green}{\\text{ViperGPT}}}$ utilizes a provided API to access the available modules, and…",
+   "citations": 1036,
+   "url": "https://arxiv.org/abs/2303.08128",
+   "cited_by": [
+    "Agentic Geometric Perception",
+    "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.14171",
+   "title": "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces",
+   "year": 2024,
+   "authors": "Jihan Yang, Shu-Sheng Yang, Anjali Gupta et al.",
+   "abstract": "Humans possess the visual-spatial intelligence to remember spaces from sequential visual observations. However, can Multimodal Large Language Models (MLLMs) trained on million-scale video datasets also \"think in space\" from videos? We present a novel video-based visual-spatial intelligence benchmark (VSI-Bench) of over 5,000 question-answer pairs, and find that MLLMs exhibit competitive—though subhuman—visual-spatial intelligence. We probe models to express how they think in space both linguistically and visually and find that while spatial reasoning capabilities remain the primary bottleneck for MLLMs to reach higher benchmark performance, local world models and spatial awareness do emerge…",
+   "citations": 1026,
+   "url": "https://arxiv.org/abs/2412.14171",
+   "cited_by": [
+    "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2410.06940",
+   "title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+   "year": 2024,
+   "authors": "Sihyun Yu, Sangkyung Kwak, Huiwon Jang et al.",
+   "abstract": "Recent studies have shown that the denoising process in (generative) diffusion models can induce meaningful (discriminative) representations inside the model, though the quality of these representations still lags behind those learned through recent self-supervised learning methods. We argue that one main bottleneck in training large-scale diffusion models for generation lies in effectively learning these representations. Moreover, training can be made easier by incorporating high-quality external visual representations, rather than relying solely on the diffusion models to learn them independently. We study this by introducing a straightforward regularization called REPresentation…",
+   "citations": 952,
+   "url": "https://arxiv.org/abs/2410.06940",
+   "cited_by": [
+    "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2312.14135",
+   "title": "V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs",
+   "year": 2023,
+   "authors": "Peng-Hao Wu, Sai-Ning Xie",
+   "abstract": "When we look around and perform complex tasks, how we see and selectively process what we see is crucial. How-ever, the lack of this visual search mechanism in current multimodal LLMs (MLLMs) hinders their ability to focus on important visual details, especially when handling high-resolution and visually crowded images. To address this, we introduce V*, an LLM- guided visual search mechanism that employs the world knowledge in LLMs for efficient visual querying. When combined with an MLLM, this mechanism enhances collaborative reasoning, contextual understanding, and precise visual grounding. This integration results in a new MLLM meta-architecture, named Show, sEArch, and TelL (SEAL). We…",
+   "citations": 827,
+   "url": "https://arxiv.org/abs/2312.14135",
+   "cited_by": [
+    "Agentic Geometric Perception",
+    "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1512.03385",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "authors": "Kaiming He, X. Zhang, Shaoqing Ren et al.",
+   "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error…",
+   "citations": 250715,
+   "url": "https://arxiv.org/abs/1512.03385",
+   "cited_by": [
+    "Recurloop Transformer: Superposition Across Depth and Tokens"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.09403",
+   "title": "Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models",
+   "year": 2024,
+   "authors": "Yushi Hu, Weijia Shi, Xingyu Fu et al.",
+   "abstract": "Humans draw to facilitate reasoning: we draw auxiliary lines when solving geometry problems; we mark and circle when reasoning on maps; we use sketches to amplify our ideas and relieve our limited-capacity working memory. However, such actions are missing in current multimodal language models (LMs). Current chain-of-thought and tool-use paradigms only use text as intermediate reasoning steps. In this work, we introduce Sketchpad, a framework that gives multimodal LMs a visual sketchpad and tools to draw on the sketchpad. The LM conducts planning and reasoning according to the visual artifacts it has drawn. Different from prior work, which uses text-to-image models to enable LMs to draw,…",
+   "citations": 455,
+   "url": "https://arxiv.org/abs/2406.09403",
+   "cited_by": [
+    "Agentic Geometric Perception",
+    "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2411.16537",
+   "title": "RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics",
+   "year": 2024,
+   "authors": "Chan Hee Song, Valts Blukis, Jonathan Tremblay et al.",
+   "abstract": "Spatial understanding is a crucial capability that enables robots to perceive their surroundings, reason about their environment, and interact with it meaningfully. In modern robotics, these capabilities are increasingly provided by vision-language models. However, these models face significant challenges in spatial reasoning tasks, as their training data are based on general-purpose image datasets that often lack sophisticated spatial understanding. For example, datasets frequently do not capture reference frame comprehension, yet effective spatial reasoning requires understanding whether to reason from ego-, world-, or object-centric perspectives. To address this issue, we introduce…",
+   "citations": 262,
+   "url": "https://arxiv.org/abs/2411.16537",
+   "cited_by": [
+    "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2110.14168",
+   "title": "Training Verifiers to Solve Math Word Problems",
+   "year": 2021,
+   "authors": "K. Cobbe, Vineet Kosaraju, Mo Bavarian et al.",
+   "abstract": "State-of-the-art language models can match human performance on many tasks, but they still struggle to robustly perform multi-step mathematical reasoning. To diagnose the failures of current models and support research, we introduce GSM8K, a dataset of 8.5K high quality linguistically diverse grade school math word problems. We find that even the largest transformer models fail to achieve high test performance, despite the conceptual simplicity of this problem distribution. To increase performance, we propose training verifiers to judge the correctness of model completions. At test time, we generate many candidate solutions and select the one ranked highest by the verifier. We demonstrate…",
+   "citations": 12617,
+   "url": "https://arxiv.org/abs/2110.14168",
+   "cited_by": [
+    "Recurloop Transformer: Superposition Across Depth and Tokens"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 30,
+  "stories": 10,
+  "videos": 4,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 754
+ }
+}
