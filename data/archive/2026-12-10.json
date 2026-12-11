@@ -1,0 +1,665 @@
+{
+ "generated_at": "2026-12-10T19:49:06.551602+00:00",
+ "date": "2026-12-10",
+ "tldr": {
+  "headline": "Entre encodeurs longue portée et régulation fédérale, l'écosystème IA affine ses fondations techniques et institutionnelles.",
+  "points": [
+   {
+    "title": "CausalViT : vision causale à très grande échelle",
+    "text": "Ce nouvel encodeur visuel causal traite des millions de tokens avec une empreinte mémoire constante pour l'historique. L'architecture repose sur un backbone hybride spatiotemporel 3:1 associant attention bidirectionnelle intra-trame et causalité stricte inter-trames via la Kimi Delta Attention.",
+    "ref": "paper:2612.11463"
+   },
+   {
+    "title": "Google dévoile Gemini Transcribe 1",
+    "text": "Google introduit Gemini Transcribe 1, une déclinaison dédiée à la transcription audio au sein de sa famille de modèles. Cette arrivée marque une nouvelle étape dans le déploiement d'outils audio spécialisés prêts pour la production.",
+    "ref": "news:5c32d3a91dda"
+   },
+   {
+    "title": "Meta unifie l'analyse neuronale multi-appareils",
+    "text": "Meta a présenté son Universal Brain Model, un encodeur unique capable de gérer les signaux de cinq dispositifs cérébraux distincts. Le modèle s'appuie sur un pré-entraînement massif totalisant 113 000 heures d'enregistrements.",
+    "ref": "news:e48dacd50913"
+   },
+   {
+    "title": "Coding2Anything étend les agents de code",
+    "text": "Ce travail formalise l'usage des agents de code au-delà du logiciel, vers la production multimédia, la simulation 3D et le contrôle physique. Le code généré sert de plan d'exécution structuré orchestrant des outils de domaine sous conditions explicites.",
+    "ref": "paper:2612.11844"
+   },
+   {
+    "title": "Proposition de surveillance fédérale de l'IA frontière",
+    "text": "Un nouveau projet de loi américain prévoit d'encadrer directement le développement des modèles d'IA les plus avancés au niveau fédéral. Le texte cible les risques systémiques et pourrait imposer des protocoles stricts de contrôle et de conformité aux laboratoires de pointe.",
+    "ref": "news:1eeca6e0621d"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "From long-context vision encoders to federal oversight, AI refines its technical and institutional foundations.",
+  "points": [
+   {
+    "title": "CausalViT: causal vision at million-token scale",
+    "text": "This native causal vision encoder scales to millions of visual tokens under constant history memory. It uses a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality powered by Kimi Delta Attention.",
+    "ref": "paper:2612.11463"
+   },
+   {
+    "title": "Google unveils Gemini Transcribe 1",
+    "text": "Google has introduced Gemini Transcribe 1, a dedicated speech-to-text model within its Gemini lineup. The release targets improved audio transcription workflows for production deployments.",
+    "ref": "news:5c32d3a91dda"
+   },
+   {
+    "title": "Meta unifies cross-device neural decoding",
+    "text": "Meta presented its Universal Brain Model, a single unified encoder designed to interpret signals from five distinct brain recording hardware devices. The architecture was trained on a large-scale corpus of 113,000 recording hours.",
+    "ref": "news:e48dacd50913"
+   },
+   {
+    "title": "Coding2Anything broadens code-generation agents",
+    "text": "This work explores expanding coding agents beyond software development into media generation, interactive world building, and physical control. Generated programs act as an orchestration layer, defining tool operations, order, and execution conditions across domains.",
+    "ref": "paper:2612.11844"
+   },
+   {
+    "title": "US bill proposes frontier AI oversight",
+    "text": "A new US legislative draft proposes direct federal supervision over frontier AI systems. The bill focuses on systemic risks and could enforce rigorous compliance and reporting standards on leading AI developers.",
+    "ref": "news:1eeca6e0621d"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "a048b9277c12",
+   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+   "source": "Hacker News",
+   "published": "2026-12-10T18:03:56+00:00",
+   "summary": "88 points · 47 commentaires",
+   "image": null,
+   "signal": 88,
+   "discussion": "https://news.ycombinator.com/item?id=50841671",
+   "score": 3.51,
+   "also": [],
+   "ai_summary": "L'auteur affirme s'être vu proposer une rémunération pour diffuser des discours alarmistes affirmant que l'IA va détruire l'humanité, à l'instar de Sabine Hossenfelder.",
+   "ai_summary_en": "The author claims to have been offered money to promote alarmist narratives about AI destroying humanity, similar to Sabine Hossenfelder."
+  },
+  {
+   "id": "5c32d3a91dda",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source": "Hacker News",
+   "published": "2026-12-10T17:17:34+00:00",
+   "summary": "240 points · 112 commentaires",
+   "image": null,
+   "signal": 240,
+   "discussion": "https://news.ycombinator.com/item?id=50841026",
+   "score": 4.27,
+   "also": [],
+   "ai_summary": "Google a présenté Gemini Transcribe Live 1, optimisé pour le streaming temps réel et la téléphonie à 8 kHz, ainsi que Gemini Transcribe 1 pour la transcription par lots jusqu'à 8 heures. Les deux modèles supportent l'injection de 1 000 termes personnalisés et plus de 85 langues avec détection automatique de la langue. Pour les praticiens, cela fournit des briques ASR robustes au bruit pour concevoir des voice agents ou indexer de l'audio long avec identification des locuteurs.",
+   "ai_summary_en": "Google announced Gemini Transcribe Live 1, optimized for real-time streaming and 8kHz telephony, alongside Gemini Transcribe 1 for batch processing up to 8 hours. Both models support injecting up to 1,000 custom terms and cover over 85 languages with automatic language tag detection. For practitioners, this provides noise-robust ASR foundations for real-time voice agents and long-form audio pipelines with speaker diarization."
+  },
+  {
+   "id": "3502b40531a3",
+   "title": "What 490k people told Anthropic they want from AI",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "source": "Hacker News",
+   "published": "2026-12-10T17:04:23+00:00",
+   "summary": "81 points · 121 commentaires",
+   "image": null,
+   "signal": 81,
+   "discussion": "https://news.ycombinator.com/item?id=50840859",
+   "score": 3.39,
+   "also": [],
+   "ai_summary": "Une consultation menée par Anthropic auprès de 490 000 utilisateurs révèle que les répondants d'Amérique du Nord, d'Europe et d'Asie de l'Est privilégient la sûreté des modèles et un rythme de déploiement plus mesuré. À l'inverse, les utilisateurs d'Afrique et d'Amérique latine demandent prioritairement un accès élargi, des quotas plus souples et une baisse des coûts d'utilisation. Cette disparité géographique offre aux praticiens une grille de lecture utile pour adapter l'accessibilité et la tarification de leurs applications d'IA aux marchés émergents.",
+   "ai_summary_en": "A survey of 490,000 users conducted by Anthropic reveals that respondents from North America, Europe, and East Asia prioritize AI safety and cautious development. In contrast, users in Africa and Latin America primarily request broader access, fewer usage limits, and lower costs. This geographical divergence provides practitioners with critical context on adapting AI accessibility and pricing strategies for emerging markets."
+  },
+  {
+   "id": "4d5b677c50cc",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "source": "Hacker News",
+   "published": "2026-12-10T16:14:23+00:00",
+   "summary": "100 points · 95 commentaires",
+   "image": null,
+   "signal": 100,
+   "discussion": "https://news.ycombinator.com/item?id=50840177",
+   "score": 3.52,
+   "also": [],
+   "ai_summary": "Un fil de discussion sur Hacker News s'interroge sur la possibilité pour les startups hors du domaine de l'IA d'être encore acceptées par Y Combinator face à la prédominance actuelle de cette technologie.",
+   "ai_summary_en": "A Hacker News thread questions whether Y Combinator still accepts non-AI startups given the overwhelming hype currently focused on AI."
+  },
+  {
+   "id": "dca6a1d8519e",
+   "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "url": "https://whyileftgoogle.ai/",
+   "source": "Hacker News",
+   "published": "2026-12-10T14:57:43+00:00",
+   "summary": "78 points · 127 commentaires",
+   "image": null,
+   "signal": 78,
+   "discussion": "https://news.ycombinator.com/item?id=50839045",
+   "score": 3.26,
+   "also": [],
+   "ai_summary": "Un ingénieur ayant passé 14 ans chez Google a démissionné pour protester contre les contrats militaires liés aux armes autonomes et l'accélération des recherches vers l'auto-amélioration récursive des modèles. Il alerte notamment sur la concentration massive des ressources internes vers les outils d'agentic coding au détriment de l'alignement et de la sûreté. Ce départ met en lumière les tensions éthiques croissantes au sein des frontier labs sur les limites imposées aux agents autonomes.",
+   "ai_summary_en": "A 14-year Google engineer resigned in protest against military contracts linked to autonomous weapons and the accelerated race toward recursive self-improving AI. He highlights how massive internal resources are directed toward agentic coding tools at the expense of AI safety and alignment. The departure underscores escalating ethical tensions inside frontier labs regarding the boundaries set for autonomous systems."
+  },
+  {
+   "id": "41618b0d287a",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "source": "Hacker News",
+   "published": "2026-12-10T08:34:00+00:00",
+   "summary": "178 points · 67 commentaires",
+   "image": null,
+   "signal": 178,
+   "discussion": "https://news.ycombinator.com/item?id=50835309",
+   "score": 3.59,
+   "also": [],
+   "ai_summary": "Un développeur est parvenu à débloquer et flasher six routeurs Google WiFi sous OpenWrt en utilisant Claude comme assistant interactif de rubberducking pour contourner les protections de firmware. L'analyse conjointe a permis de localiser une vis physique de protection en écriture sur le PCB et d'exécuter des scripts via un shell UART non documenté. Cela montre l'utilité pratique des LLM pour accélérer le reverse engineering matériel et le débogage de systèmes embarqués.",
+   "ai_summary_en": "A developer successfully unbricked and flashed six Google WiFi routers with OpenWrt by using Claude as an interactive rubberducking partner to bypass firmware protections. The collaborative troubleshooting uncovered a physical write-protect screw on the board and ran unlock commands via an undocumented UART debug shell. This illustrates how LLMs can serve as effective assistants for hardware reverse engineering and embedded systems debugging."
+  },
+  {
+   "id": "1eeca6e0621d",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "source": "Hacker News",
+   "published": "2026-12-10T04:24:35+00:00",
+   "summary": "411 points · 320 commentaires",
+   "image": null,
+   "signal": 411,
+   "discussion": "https://news.ycombinator.com/item?id=50833479",
+   "score": 4.05,
+   "also": [],
+   "ai_summary": "Une proposition de loi vise à instaurer une supervision fédérale des modèles d'IA de frontière aux États-Unis.",
+   "ai_summary_en": "A bill has been introduced to establish federal oversight of frontier AI models in the United States."
+  },
+  {
+   "id": "e48dacd50913",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "source": "Hacker News",
+   "published": "2026-12-10T02:39:35+00:00",
+   "summary": "321 points · 203 commentaires",
+   "image": null,
+   "signal": 321,
+   "discussion": "https://news.ycombinator.com/item?id=50832741",
+   "score": 3.77,
+   "also": [],
+   "ai_summary": "Meta a publié Universal Brain Model, un encodeur unifié préentraîné sur 113 000 heures de signaux neuronaux humains couvrant cinq modalités différentes (EEG, MEG, iEEG, fMRI et fNIRS). Le modèle s'est classé en tête des 74 tâches du benchmark NeuralBench grâce à des objectifs de reconstruction masquée et de prédiction de stimuli multimodaux. Pour les data scientists en neurotechnologie et BCI, cette ressource open-source standardise le transfer learning sur des signaux cérébraux hétérogènes.",
+   "ai_summary_en": "Meta introduced the Universal Brain Model, a unified encoder pretrained on 113,000 hours of human brain signals across five modalities (EEG, MEG, iEEG, fMRI, and fNIRS). The model ranked first across all 74 tasks on the NeuralBench benchmark using masked reconstruction and multimodal stimulus prediction objectives. For neurotechnology and BCI practitioners, this open-source foundation model standardizes transfer learning across heterogeneous neural data."
+  },
+  {
+   "id": "1a0feb354722",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T00:38:14+00:00",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "image": null,
+   "signal": 155,
+   "discussion": "https://news.ycombinator.com/item?id=50831621",
+   "score": 3.08,
+   "also": [],
+   "ai_summary": "Nvidia a intégré 11 facteurs de risque substantiels dans son rapport trimestriel 10-Q, reconnaissant des faiblesses dans ses contrôles financiers internes, des risques d'amendes à l'exportation et 118 milliards de dollars de garanties pour des partenaires néoclouds en difficulté. L'entreprise a également enregistré une perte de 400 millions de dollars due à des stocks d'invendus de puces H200 après le durcissement des restrictions vers la Chine. Pour les praticiens, ces signaux annoncent de potentielles tensions sur les coûts, la disponibilité du matériel et la stabilité de l'écosystème de calcul cloud.",
+   "ai_summary_en": "Nvidia filed its quarterly 10-Q report containing 11 major risk factors, citing internal financial control weaknesses, export compliance liabilities, and $118 billion in guarantees tied to struggling neocloud partners. The company also absorbed a $400 million inventory loss on unsold H200 chips following tightened export restrictions to China. For practitioners, these vulnerabilities signal potential volatility in GPU cloud pricing, hardware availability, and compute infrastructure stability."
+  },
+  {
+   "id": "a4efc965a737",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "source": "Hacker News",
+   "published": "2026-12-09T21:02:22+00:00",
+   "summary": "257 points · 273 commentaires",
+   "image": null,
+   "signal": 257,
+   "discussion": "https://news.ycombinator.com/item?id=50828791",
+   "score": 3.31,
+   "also": [],
+   "ai_summary": "Une étude de consommation réelle sur ChatGPT et Codex indique qu'une requête médiane consomme 0,33 Wh d'électricité et moins de 1 ml d'eau totale, en incluant le refroidissement et la production électrique. La consommation moyenne grimpe toutefois à 2,9 Wh et 11 ml d'eau, illustrant une forte dispersion induite par les requêtes complexes comme la génération de code. Pour un data scientist, ces métriques apportent une référence empirique pour estimer l'empreinte environnementale et le coût d'inférence des pipelines d'IA générative.",
+   "ai_summary_en": "An empirical study on ChatGPT and Codex found that a median query consumes 0.33 Wh of electricity and under 1 mL of total water, factoring in both data center cooling and power generation. However, the average query rises to 2.9 Wh and 11 mL of water, showing high variance driven by complex tasks like code generation. For practitioners, these figures provide a grounded baseline to evaluate the environmental footprint and operational inference costs of generative AI workloads."
+  }
+ ],
+ "videos": [
+  {
+   "id": "BsfkD3cw1fU",
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-10T09:22:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+   "views": 128621,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU:…",
+   "relevance": 0
+  },
+  {
+   "id": "Np09kWcQXzU",
+   "title": "Nano Banana 3: Built for creative work",
+   "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "channel": "Google DeepMind",
+   "published": "2026-12-08T16:56:53+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+   "views": 278765,
+   "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can…",
+   "relevance": 0
+  },
+  {
+   "id": "9cAkSBXcPUk",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-08T14:23:44+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
+   "views": 365337,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047…",
+   "relevance": 0
+  },
+  {
+   "id": "phJuX__-a5Q",
+   "title": "When Can We Trust a Proof the Computer Has Checked? (Jeremy Avigad)",
+   "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+   "channel": "Machine Learning Street Talk",
+   "published": "2026-12-07T21:14:08+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/phJuX__-a5Q/hqdefault.jpg",
+   "views": 16814,
+   "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification…",
+   "relevance": 0
+  },
+  {
+   "id": "S402tNrNeg4",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "channel": "AI Explained",
+   "published": "2026-12-07T15:40:40+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
+   "views": 126915,
+   "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.11463",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "authors": "Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen et al.",
+   "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11463",
+   "pdf": "https://arxiv.org/pdf/2612.11463",
+   "upvotes": 150,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11844",
+   "title": "Coding2Anything",
+   "authors": "Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong et al.",
+   "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+   "published": "2026-12-06T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11844",
+   "pdf": "https://arxiv.org/pdf/2612.11844",
+   "upvotes": 132,
+   "github": "https://github.com/OpenDCAI/Coding2Anything",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.13820",
+   "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+   "authors": "Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang et al.",
+   "abstract": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent…",
+   "published": "2026-12-08T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.13820",
+   "pdf": "https://arxiv.org/pdf/2612.13820",
+   "upvotes": 114,
+   "github": "https://github.com/FacePhys/PsyPhys-Bench",
+   "origin": "hf",
+   "ai_summary": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respiration, and exercise recognition.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.09310",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+   "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu et al.",
+   "abstract": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved…",
+   "published": "2026-12-06T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.09310",
+   "pdf": "https://arxiv.org/pdf/2612.09310",
+   "upvotes": 86,
+   "github": "https://github.com/AMAP-ML/ECOS",
+   "origin": "hf",
+   "ai_summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance and cross-seed stability.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.09708",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "authors": "ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen et al.",
+   "abstract": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required…",
+   "published": "2026-12-06T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.09708",
+   "pdf": "https://arxiv.org/pdf/2612.09708",
+   "upvotes": 78,
+   "github": "https://github.com/zgcagi/ZGCM-1.5",
+   "origin": "hf",
+   "ai_summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.12838",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "authors": "Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han et al.",
+   "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which…",
+   "published": "2026-12-08T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.12838",
+   "pdf": "https://arxiv.org/pdf/2612.12838",
+   "upvotes": 76,
+   "github": "https://github.com/aiming-lab/RSI-Exam",
+   "origin": "hf",
+   "ai_summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11712",
+   "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+   "authors": "Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang et al.",
+   "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11712",
+   "pdf": "https://arxiv.org/pdf/2612.11712",
+   "upvotes": 56,
+   "github": "https://github.com/dyfcalid/code-any-shape",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15097",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "authors": "Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang et al.",
+   "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15097",
+   "pdf": "https://arxiv.org/pdf/2612.15097",
+   "upvotes": 51,
+   "github": "https://github.com/Tencent/WeMM-Embedding",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.13005",
+   "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+   "authors": "Minkyung Kwon, Youngjin Shin, Jooho Son, Sangoh Kim et al.",
+   "abstract": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the decoder. Geo-Semantic Conditioning provides each chunk of a fixed metric size with a point cloud and image features aggregated from the input views. We train on real aerial images paired with city…",
+   "published": "2026-12-08T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.13005",
+   "pdf": "https://arxiv.org/pdf/2612.13005",
+   "upvotes": 47,
+   "github": "https://github.com/naver-ai/metro-mesh",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.13700",
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "authors": "Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen et al.",
+   "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves…",
+   "published": "2026-12-08T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.13700",
+   "pdf": "https://arxiv.org/pdf/2612.13700",
+   "upvotes": 47,
+   "github": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+   "origin": "hf",
+   "ai_summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15482",
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman et al.",
+   "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image…",
+   "published": "2026-12-09T18:57:02Z",
+   "url": "https://arxiv.org/abs/2612.15482",
+   "pdf": "https://arxiv.org/pdf/2612.15482",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15424",
+   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+   "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei et al.",
+   "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances…",
+   "published": "2026-12-09T18:24:07Z",
+   "url": "https://arxiv.org/abs/2612.15424",
+   "pdf": "https://arxiv.org/pdf/2612.15424",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15411",
+   "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+   "authors": "Sourish Dey",
+   "abstract": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. An inference layer estimates how an intervention's effect varies across contexts and turns this into a confidence-qualified recommendation, while an agentic layer interprets the question, calls the right analysis, and audits its answers. On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator. The estimated effect…",
+   "published": "2026-12-09T18:15:47Z",
+   "url": "https://arxiv.org/abs/2612.15411",
+   "pdf": "https://arxiv.org/pdf/2612.15411",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15369",
+   "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+   "authors": "Di Zhu, Zihan Chen, Lei Nico Zheng",
+   "abstract": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per…",
+   "published": "2026-12-09T17:46:54Z",
+   "url": "https://arxiv.org/abs/2612.15369",
+   "pdf": "https://arxiv.org/pdf/2612.15369",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG",
+    "cs.MA"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15352",
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "authors": "Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu et al.",
+   "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five…",
+   "published": "2026-12-09T17:36:59Z",
+   "url": "https://arxiv.org/abs/2612.15352",
+   "pdf": "https://arxiv.org/pdf/2612.15352",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2402.03300",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "year": 2024,
+   "authors": "Zhihong Shao, Peiyi Wang, Qi-Hao Zhu et al.",
+   "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key…",
+   "citations": 11882,
+   "url": "https://arxiv.org/abs/2402.03300",
+   "cited_by": [
+    "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "Code Any Shape: Feedforward 3D Program Generation from a Single Image"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2022,
+   "authors": "Y. Lipman, Ricky T. Q. Chen, Heli Ben-Hamu et al.",
+   "abstract": "We introduce a new paradigm for generative modeling built on Continuous Normalizing Flows (CNFs), allowing us to train CNFs at unprecedented scale. Specifically, we present the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths. Flow Matching is compatible with a general family of Gaussian probability paths for transforming between noise and data samples -- which subsumes existing diffusion paths as specific instances. Interestingly, we find that employing FM with diffusion paths results in a more robust and stable alternative for training diffusion models. Furthermore, Flow Matching opens the…",
+   "citations": 8749,
+   "url": "https://arxiv.org/abs/2210.02747",
+   "cited_by": [
+    "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2305.16291",
+   "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+   "year": 2023,
+   "authors": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang et al.",
+   "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are…",
+   "citations": 3165,
+   "url": "https://arxiv.org/abs/2305.16291",
+   "cited_by": [
+    "Coding2Anything",
+    "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2407.16741",
+   "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+   "year": 2024,
+   "authors": "Xingyao Wang, Bo-Xuan Li, Yufan Song et al.",
+   "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation…",
+   "citations": 1515,
+   "url": "https://arxiv.org/abs/2407.16741",
+   "cited_by": [
+    "Coding2Anything",
+    "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.01506",
+   "title": "Structured 3D Latents for Scalable and Versatile 3D Generation",
+   "year": 2024,
+   "authors": "Jian-Feng Xiang, Ze-Long Lv, Si-Cheng Xu et al.",
+   "abstract": "We introduce a novel 3D generation method for versatile and high-quality 3D asset creation. The cornerstone is a unified Structured LATent (SLat) representation which allows decoding to different output formats, such as Radiance Fields, 3D Gaussians, and meshes. This is achieved by integrating a sparsely-populated 3D grid with dense multiview visual features extracted from a powerful vision foundation model, comprehensively capturing both structural (geometry) and textural (appearance) information while maintaining flexibility during decoding.We employ rectified flow transformers tailored for SLat as our 3D generation models and train models with up to 2 billion parameters on a large 3D…",
+   "citations": 1210,
+   "url": "https://arxiv.org/abs/2412.01506",
+   "cited_by": [
+    "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2311.04400",
+   "title": "LRM: Large Reconstruction Model for Single Image to 3D",
+   "year": 2023,
+   "authors": "Yi-Cong Hong, Kai Zhang, Jiu-Xiang Gu et al.",
+   "abstract": "We propose the first Large Reconstruction Model (LRM) that predicts the 3D model of an object from a single input image within just 5 seconds. In contrast to many previous methods that are trained on small-scale datasets such as ShapeNet in a category-specific fashion, LRM adopts a highly scalable transformer-based architecture with 500 million learnable parameters to directly predict a neural radiance field (NeRF) from the input image. We train our model in an end-to-end manner on massive multi-view data containing around 1 million objects, including both synthetic renderings from Objaverse and real captures from MVImgNet. This combination of a high-capacity model and large-scale training…",
+   "citations": 1128,
+   "url": "https://arxiv.org/abs/2311.04400",
+   "cited_by": [
+    "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2207.01780",
+   "title": "CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning",
+   "year": 2022,
+   "authors": "Hung Le, Yue Wang, Akhilesh Deepak Gotmare et al.",
+   "abstract": "Program synthesis or code generation aims to generate a program that satisfies a problem specification. Recent approaches using large-scale pretrained language models (LMs) have shown promising results, yet they have some critical limitations. In particular, they often follow a standard supervised fine-tuning procedure to train a code generation model only from the pairs of natural-language problem descriptions and ground-truth programs. Such paradigm largely ignores some important but potentially useful signals in the problem specification such as unit tests, which thus often results in poor performance when solving complex unseen coding tasks. To address the limitations, we…",
+   "citations": 643,
+   "url": "https://arxiv.org/abs/2207.01780",
+   "cited_by": [
+    "Coding2Anything",
+    "Code Any Shape: Feedforward 3D Program Generation from a Single Image"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.21139",
+   "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+   "year": 2024,
+   "authors": "Jiayi Pan, Xingyao Wang, Graham Neubig et al.",
+   "abstract": "We present SWE-Gym, the first environment for training real-world software engineering (SWE) agents. SWE-Gym contains 2,438 real-world Python task instances, each comprising a codebase with an executable runtime environment, unit tests, and a task specified in natural language. We use SWE-Gym to train language model based SWE agents, achieving up to 19% absolute gains in resolve rate on the popular SWE-Bench Verified and Lite test sets. We also experiment with inference-time scaling through verifiers trained on agent trajectories sampled from SWE-Gym. When combined with our fine-tuned SWE agents, we achieve 32.0% and 26.0% on SWE-Bench Verified and Lite, respectively, reflecting a new…",
+   "citations": 500,
+   "url": "https://arxiv.org/abs/2412.21139",
+   "cited_by": [
+    "Coding2Anything",
+    "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 49,
+  "stories": 10,
+  "videos": 5,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 268
+ }
+}

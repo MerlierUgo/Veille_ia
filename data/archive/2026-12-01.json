@@ -1,0 +1,604 @@
+{
+ "generated_at": "2026-12-01T22:43:06.059073+00:00",
+ "date": "2026-12-01",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "text": "682 points · 299 commentaires",
+    "ref": "news:982c31265ae3"
+   },
+   {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "ref": "news:34c5bbb61c7d"
+   },
+   {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "text": "298 points · 128 commentaires",
+    "ref": "news:a20805e4e2a8"
+   },
+   {
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "text": "427 points · 311 commentaires",
+    "ref": "news:bf788f7212a3"
+   },
+   {
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "text": "215 points · 182 commentaires",
+    "ref": "news:8240c66d1894"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "text": "682 points · 299 commentaires",
+    "ref": "news:982c31265ae3"
+   },
+   {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "ref": "news:34c5bbb61c7d"
+   },
+   {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "text": "298 points · 128 commentaires",
+    "ref": "news:a20805e4e2a8"
+   },
+   {
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "text": "427 points · 311 commentaires",
+    "ref": "news:bf788f7212a3"
+   },
+   {
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "text": "215 points · 182 commentaires",
+    "ref": "news:8240c66d1894"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "982c31265ae3",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source": "Hacker News",
+   "published": "2026-12-01T17:52:30+00:00",
+   "summary": "682 points · 299 commentaires",
+   "image": null,
+   "signal": 682,
+   "discussion": "https://news.ycombinator.com/item?id=50718402",
+   "score": 4.98,
+   "also": [],
+   "ai_summary": "Amazon a dévoilé Ergo, un modèle d'agentic reasoning en open-weights conçu pour le développement logiciel et les workflows d'entreprise. Optimisé pour l'infrastructure AWS Trainium3 avec un débit dépassant 400 tokens par seconde et un coût réduit, il offre aux praticiens une alternative ouverte performante face aux modèles propriétaires pour exécuter des agents autonomes.",
+   "ai_summary_en": "Amazon introduced Ergo, an open-weights agentic reasoning model designed for software engineering and enterprise agent workflows. Optimized for AWS Trainium3 hardware to reach over 400 tokens per second at low cost, it gives practitioners a viable, cost-effective open alternative to proprietary models for running autonomous agents."
+  },
+  {
+   "id": "34c5bbb61c7d",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T17:45:00+00:00",
+   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+   "image": null,
+   "signal": 173,
+   "discussion": "https://news.ycombinator.com/item?id=50718410",
+   "score": 3.88,
+   "also": [],
+   "ai_summary": "Amazon a annoncé son premier grand modèle open-weights, Ergo, fort de 1 100 milliards de paramètres et orienté vers les tâches agentiques à long horizon. Ce lancement vise à permettre aux entreprises de déployer des modèles sur leur propre infrastructure ou via Trainium3 pour garder le contrôle total sur leurs données et leurs prompts, sans exposer leur « context exhaust » aux fournisseurs de modèles propriétaires tiers.",
+   "ai_summary_en": "Amazon announced Ergo, its first in-house 1.1-trillion parameter open-weights model tailored for long-horizon agentic tasks. The release is positioned to let enterprises run models on their own hardware or on Trainium3, keeping full custody over prompts and data rather than leaking \"context exhaust\" to third-party proprietary API providers."
+  },
+  {
+   "id": "a20805e4e2a8",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "source": "Hacker News",
+   "published": "2026-12-01T16:27:59+00:00",
+   "summary": "298 points · 128 commentaires",
+   "image": null,
+   "signal": 298,
+   "discussion": "https://news.ycombinator.com/item?id=50717029",
+   "score": 4.25,
+   "also": [],
+   "ai_summary": "Une analyse empirique sur 30 jours montre que le TTL de 5 minutes du prompt cache de Claude a représenté 23,1 % de la facturation globale en raison de réécritures déclenchées par les pauses des développeurs, contre 9,3 % pour le TTL de 30 minutes de GPT. Pour les concepteurs d'agents de code, cet écart montre que des pauses interactives de plus de 5 minutes annulent les gains de cache et imposent d'optimiser la gestion des timers ou des options de cache prolongé.",
+   "ai_summary_en": "A 30-day traffic analysis revealed that Claude's 5-minute prompt cache TTL accounted for 23.1% of total billing due to cache misses during developer pauses, compared to 9.3% under GPT's 30-minute TTL. For agent developers, this highlights how pauses between 5 and 30 minutes erase caching savings, making active TTL management critical for keeping interactive agent costs under control."
+  },
+  {
+   "id": "bf788f7212a3",
+   "title": "Anthropic suspended us in the busiest week of the year",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "source": "Hacker News",
+   "published": "2026-12-01T15:41:50+00:00",
+   "summary": "427 points · 311 commentaires",
+   "image": null,
+   "signal": 427,
+   "discussion": "https://news.ycombinator.com/item?id=50716345",
+   "score": 4.5,
+   "also": [],
+   "ai_summary": "L'accès à Claude d'une startup fournissant des agents de support a été suspendu pendant la semaine du Black Friday après que leur suite de tests de non-régression a été confondue avec de la distillation par les systèmes de modération d'Anthropic. L'incident a été absorbé sans interruption client grâce à une architecture basculant automatiquement vers les modèles d'OpenAI, illustrant la nécessité absolue de redondance multi-fournisseurs en production.",
+   "ai_summary_en": "An AI customer support startup had its Claude access abruptly revoked during peak holiday traffic when Anthropic's automated policy filters flagged its regression test suite as model distillation. Production traffic remained uninterrupted thanks to automated multi-provider fallback routing to OpenAI models, underscoring the necessity of multi-lab redundancy in production architectures."
+  },
+  {
+   "id": "8240c66d1894",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "source": "Hacker News",
+   "published": "2026-12-01T12:13:00+00:00",
+   "summary": "215 points · 182 commentaires",
+   "image": null,
+   "signal": 215,
+   "discussion": "https://news.ycombinator.com/item?id=50713966",
+   "score": 3.78,
+   "also": [],
+   "ai_summary": "Sur la liste de diffusion du noyau Linux, le mainteneur de Squashfs a réagi à une série de patchs issus de revues automatisées par LLM, pointant la charge mentale générée par des signalements hors contexte. Si certains bugs réels ont été identifiés, l'échange souligne pour les praticiens les limites actuelles des agents d'analyse statique de code, qui génèrent encore de nombreux faux positifs sur des bases de code complexes.",
+   "ai_summary_en": "On the Linux kernel mailing list, the maintainer of Squashfs addressed patch sets generated in response to LLM code reviews, highlighting the review burden caused by context-blind reports. While LLMs caught an actual bug, the discussion illustrates to practitioners the limitations of AI-driven code auditing, which still introduces noise and false positives in specialized codebases."
+  },
+  {
+   "id": "11cdfbad29b1",
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "source": "Hacker News",
+   "published": "2026-12-01T11:29:50+00:00",
+   "summary": "193 points · 91 commentaires",
+   "image": null,
+   "signal": 193,
+   "discussion": "https://news.ycombinator.com/item?id=50713581",
+   "score": 5.16,
+   "also": [],
+   "ai_summary": "Draftmux est un nouvel outil doté d'une interface graphique pour éditer et itérer sur les textes produits par des agents de code (descriptions de PR, messages Slack, tickets) avec une prévisualisation en direct du rendu final. Il permet aux développeurs d'ajuster localement des portions de texte via des invites textuelles tout en conservant le contexte de la session initiale de l'agent.",
+   "ai_summary_en": "Draftmux is a GUI tool designed to refine text generated by coding agents—such as PR descriptions, Slack updates, and issues—next to a live preview of the target formatting. It enables practitioners to make targeted prompt-based edits on selected text while preserving the underlying context from the agent session."
+  },
+  {
+   "id": "2af574c0c633",
+   "title": "It seems a Gemini ban might not be limited to just Gemini",
+   "url": "https://flaviocopes.com/google-ai-account-bans/",
+   "source": "Hacker News",
+   "published": "2026-12-01T08:57:09+00:00",
+   "summary": "62 points · 25 commentaires",
+   "image": null,
+   "signal": 62,
+   "discussion": "https://news.ycombinator.com/item?id=50712458",
+   "score": 2.63,
+   "also": [],
+   "ai_summary": "Après des inquiétudes dans la communauté concernant la suspension de comptes Google complets suite à l'utilisation d'outils d'IA, Google a mis à jour les conditions d'utilisation d'Antigravity pour préciser que d'éventuelles violations n'affecteront plus que l'accès au service d'IA sans impacter les comptes personnels (Gmail, Drive). L'incident initial qui avait déclenché l'alerte résultait d'une détection antifraude liée à une longue inactivité et non à l'usage de Gemini.",
+   "ai_summary_en": "Following community concerns over complete Google account lockouts tied to AI tool usage, Google updated its Antigravity terms to ensure policy violations only restrict AI access rather than personal Google accounts like Gmail and Drive. The original ban that raised alarms was clarified to be a fraud-detection false positive triggered by account dormancy, not Gemini usage."
+  },
+  {
+   "id": "a4b23e620710",
+   "title": "Hetzner Inference API",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "source": "Hacker News",
+   "published": "2026-12-01T08:51:47+00:00",
+   "summary": "520 points · 172 commentaires",
+   "image": null,
+   "signal": 520,
+   "discussion": "https://news.ycombinator.com/item?id=50712416",
+   "score": 5.81,
+   "also": [],
+   "ai_summary": "L'hébergeur Hetzner lance sa propre API d'inférence hébergée dans ses datacenters européens, avec un engagement de conformité RGPD et l'absence totale de conservation ou d'entraînement sur les données échangées. Le service propose des modèles ouverts comme GLM 5.3 et BGE M3 via des interfaces compatibles avec les SDK d'OpenAI et d'Anthropic, facilitant les migrations d'infrastructures sans réécriture de code.",
+   "ai_summary_en": "Hetzner introduced an inference API hosted in its European data centers, offering GDPR compliance and zero data retention or training on customer inputs. The service hosts open models like GLM 5.3 and BGE M3 with direct compatibility for OpenAI and Anthropic API formats, enabling straightforward provider migrations without modifying application code."
+  },
+  {
+   "id": "4debd8bd0134",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "source": "Hacker News",
+   "published": "2026-11-30T22:55:32+00:00",
+   "summary": "797 points · 436 commentaires",
+   "image": null,
+   "signal": 797,
+   "discussion": "https://news.ycombinator.com/item?id=50707834",
+   "score": 4.16,
+   "also": [],
+   "ai_summary": "Une analyse indépendante a évalué des travaux théoriques d'Anthropic décrivant un algorithme quantique en temps quasi-polynomial visant certains problèmes de réseaux structurés (module lattices) utilisés dans les standards post-quantiques du NIST. Les experts précisent que cette attaque reste pour l'instant galactique et asymptotique, sans impact immédiat sur la sécurité pratique des déploiements actuels qui doivent se poursuivre.",
+   "ai_summary_en": "An independent review evaluated Anthropic's theoretical research describing a quantum, quasi-polynomial-time attack on specific structured module-lattice problems underlying NIST post-quantum cryptography standards. Experts noted that the attack currently requires galactic resources and remains asymptotic, meaning it does not threaten current NIST standard implementations or justify delaying PQC transitions."
+  },
+  {
+   "id": "953a5811fd69",
+   "title": "Opus 5.5 is the most condescending model",
+   "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+   "source": "Hacker News",
+   "published": "2026-11-30T22:54:47+00:00",
+   "summary": "107 points · 93 commentaires",
+   "image": null,
+   "signal": 107,
+   "discussion": "https://news.ycombinator.com/item?id=50707829",
+   "score": 2.56,
+   "also": [],
+   "ai_summary": "Une évaluation basée sur un juge LLM appliqué à 3 000 confrontations a classé Claude Opus 5.5 comme le modèle le plus souvent perçu comme condescendant, tout en identifiant une corrélation positive entre cette perception et le score Elo sur les leaderboards. Pour les praticiens, ce résultat suggère que des formulations autoritaires et très assertives peuvent être assimilées à de la condescendance tout en influençant favorablement les jugements de performance.",
+   "ai_summary_en": "An LLM-judged evaluation across 3,000 model matches found Claude Opus 5.5 to be rated as the most condescending model, while showing a moderate positive correlation between condescension and leaderboard Elo scores. For practitioners tuning agent personas, this suggests that highly assertive responses may register as condescending while still systematically winning comparative evaluation votes."
+  }
+ ],
+ "videos": [
+  {
+   "id": "OMJP67YRNXc",
+   "title": "CellGemma: Simulating how cells respond to drugs",
+   "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+   "channel": "Google DeepMind",
+   "published": "2026-12-01T17:05:42+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+   "views": 30953,
+   "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2611.35081",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "authors": "Mingxiao Li, Zhijian Shu, Wei Yin, Jiawei Xu et al.",
+   "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.35081",
+   "pdf": "https://arxiv.org/pdf/2611.35081",
+   "upvotes": 113,
+   "github": "https://github.com/GarlicBa/EponaX",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.38800",
+   "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+   "authors": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang et al.",
+   "abstract": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all…",
+   "published": "2026-11-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.38800",
+   "pdf": "https://arxiv.org/pdf/2611.38800",
+   "upvotes": 102,
+   "github": "https://github.com/InfRec-Cardinal/AAAWorld",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.34821",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou et al.",
+   "abstract": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.34821",
+   "pdf": "https://arxiv.org/pdf/2611.34821",
+   "upvotes": 92,
+   "github": "https://github.com/datamllab/LoopTitan",
+   "origin": "hf",
+   "ai_summary": "Parameter revisit in looped Mixture-of-Experts provides little intrinsic benefit; observed gains stem mainly from network shape, residual scaling/optimizer effects, and added compute, motivating LoopTitan-Base as a stronger standard MoE baseline.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.36464",
+   "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "authors": "Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie et al.",
+   "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings…",
+   "published": "2026-11-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.36464",
+   "pdf": "https://arxiv.org/pdf/2611.36464",
+   "upvotes": 82,
+   "github": "https://github.com/NJU-LINK/EmbodiedExploreGym",
+   "origin": "hf",
+   "ai_summary": "A configurable 3D benchmark evaluates multimodal large language models as embodied planners across 307 exploration and decision tasks, showing that long-term memory and cross-stage coordination drive success.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.38132",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "authors": "Venus Team, Sunhao Dai, Changle Qu, Minghao Tang et al.",
+   "abstract": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.38132",
+   "pdf": "https://arxiv.org/pdf/2611.38132",
+   "upvotes": 75,
+   "github": "https://github.com/inclusionAI/Skill-Venus",
+   "origin": "hf",
+   "ai_summary": "Skill-Venus enables LLM agents to autonomously search for and load skills during task execution, using synthesized trajectories and a masked contrastive objective to improve end-to-end task scores while reducing skill search calls.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.24578",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang, Rui Qian et al.",
+   "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on…",
+   "published": "2026-11-18T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.24578",
+   "pdf": "https://arxiv.org/pdf/2611.24578",
+   "upvotes": 75,
+   "github": "https://github.com/beita6969/BaseRSI",
+   "origin": "hf",
+   "ai_summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37452",
+   "title": "When Does Temporal Grounding Help Video Reasoning?",
+   "authors": "Yan Shu, Thomas De Min, Moreno D'Incà, Massimiliano Mancini et al.",
+   "abstract": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.37452",
+   "pdf": "https://arxiv.org/pdf/2611.37452",
+   "upvotes": 68,
+   "github": "https://github.com/shuyansy/TGR-Reliance",
+   "origin": "hf",
+   "ai_summary": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning improves both reliance and accuracy.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.36088",
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai et al.",
+   "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content,…",
+   "published": "2026-11-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.36088",
+   "pdf": "https://arxiv.org/pdf/2611.36088",
+   "upvotes": 61,
+   "github": "https://github.com/NJU-LINK/LongWM-Bench",
+   "origin": "hf",
+   "ai_summary": "LongWM-Bench evaluates interactive world models over extended rollouts, revealing that visual consistency does not guarantee reliable control, memory retention, or coherent scene evolution.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.38006",
+   "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+   "authors": "Jiaqi Tang, Xiaogang Xu, Youyang Zhai, Yaoyu Yang et al.",
+   "abstract": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden ground truth. The suite comprises 54 tasks in eight families: detecting edges and restoring strokes; grouping pixels into parts and instances; separating surfaces, reflectance, and illumination; inferring occluded structure; estimating motion and cross-frame correspondence; restoring warped or degraded images; parsing layouts and graphics; and extracting structures from scientific imagery. Each task is scored by two to five checkpoints with fixed task-specific weights that prioritize the defining pixel geometry of dense outputs. Across ten high-effort multimodal models,…",
+   "published": "2026-11-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.38006",
+   "pdf": "https://arxiv.org/pdf/2611.38006",
+   "upvotes": 60,
+   "github": "https://github.com/OceanMind-Lab/MarrBench",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.28878",
+   "title": "Eidetic Code World Model",
+   "authors": "Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang",
+   "abstract": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized…",
+   "published": "2026-11-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.28878",
+   "pdf": "https://arxiv.org/pdf/2611.28878",
+   "upvotes": 59,
+   "github": "https://github.com/Gabrielinger/Eidetic-Code-World-Model",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.40972",
+   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+   "authors": "Yi Wang, Xin Zhao, Tian Meng, Rui Dai et al.",
+   "abstract": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-wise capability profiling and gated evaluation. We evaluate various vision-language models along with DriveStream-SFT, a supervised reference baseline trained on the benchmark's training split, under a unified streaming protocol. DriveStreamBench tests a basic but necessary capability, and all evaluated models…",
+   "published": "2026-11-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.40972",
+   "pdf": "https://arxiv.org/pdf/2611.40972",
+   "upvotes": 55,
+   "github": "https://github.com/AMAP-ML/DriveStreamBench",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.41909",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "authors": "Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang et al.",
+   "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction…",
+   "published": "2026-11-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.41909",
+   "pdf": "https://arxiv.org/pdf/2611.41909",
+   "upvotes": 53,
+   "github": "https://github.com/KlingAIResearch/Semantic-Forcing",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.32172",
+   "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+   "authors": "Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang et al.",
+   "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct…",
+   "published": "2026-11-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.32172",
+   "pdf": "https://arxiv.org/pdf/2611.32172",
+   "upvotes": 51,
+   "github": "https://github.com/MediaStorm-Tech/MediaStormBench",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37375",
+   "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+   "authors": "1 Team, Junhao Shen, Mingqi Gao, Zishan Xu et al.",
+   "abstract": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.37375",
+   "pdf": "https://arxiv.org/pdf/2611.37375",
+   "upvotes": 50,
+   "github": "https://github.com/LightDecision/lightdecision-1",
+   "origin": "hf",
+   "ai_summary": "A family of open-vocabulary multimodal decision models produces calibrated probability distributions over natural-language action or answer options in a single forward pass, using permutation-equivariant option scoring and reinforcement-learning-based post-training, and achieves strong embodied-agent results.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37932",
+   "title": "Mundo: Towards Customizable World Models",
+   "authors": "Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan et al.",
+   "abstract": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable scene program. Given context views of a scene, a vision-language agent recovers the object layout and refines it through automatic visual verification and numerical fitting. The program separates spatial layout and physical properties from appearance, allowing a coarse geometric proxy to support interaction while the images retain scene detail. Executing the program computes motion and contact under specified actions, forces, and physical settings. The resulting states are rendered as proxy frames that guide a video model, with the context views providing appearance references. Mundo supports spatial exploration and controllable physical simulation, while outperforming existing methods in 3D…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.37932",
+   "pdf": "https://arxiv.org/pdf/2611.37932",
+   "upvotes": 43,
+   "github": "https://github.com/Luo-Yihang/Mundo",
+   "origin": "hf",
+   "ai_summary": "Mundo is a customizable world model that uses editable scene programs to separate object layout and physical properties from appearance, enabling controllable physical simulation and video generation that improves 3D proxy reconstruction and camera-controlled video generation.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2307.15818",
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "year": 2023,
+   "authors": "Anthony Brohan, Noah Brown, Justice Carbajal et al.",
+   "abstract": "We study how vision-language models trained on Internet-scale data can be incorporated directly into end-to-end robotic control to boost generalization and enable emergent semantic reasoning. Our goal is to enable a single end-to-end trained model to both learn to map robot observations to actions and enjoy the benefits of large-scale pretraining on language and vision-language data from the web. To this end, we propose to co-fine-tune state-of-the-art vision-language models on both robotic trajectory data and Internet-scale vision-language tasks, such as visual question answering. In contrast to other approaches, we propose a simple, general recipe to achieve this goal: in order to fit…",
+   "citations": 5553,
+   "url": "https://arxiv.org/abs/2307.15818",
+   "cited_by": [
+    "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2404.12390",
+   "title": "BLINK: Multimodal Large Language Models Can See but Not Perceive",
+   "year": 2024,
+   "authors": "Xingyu Fu, Yushi Hu, Bang-Zheng Li et al.",
+   "abstract": "We introduce Blink, a new benchmark for multimodal language models (LLMs) that focuses on core visual perception abilities not found in other evaluations. Most of the Blink tasks can be solved by humans\"within a blink\"(e.g., relative depth estimation, visual correspondence, forensics detection, and multi-view reasoning). However, we find these perception-demanding tasks cast significant challenges for current multimodal LLMs because they resist mediation through natural language. Blink reformats 14 classic computer vision tasks into 3,807 multiple-choice questions, paired with single or multiple images and visual prompting. While humans get 95.70% accuracy on average, Blink is surprisingly…",
+   "citations": 784,
+   "url": "https://arxiv.org/abs/2404.12390",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2408.14837",
+   "title": "Diffusion Models Are Real-Time Game Engines",
+   "year": 2024,
+   "authors": "Dani Valevski, Yaniv Leviathan, Moab Arar et al.",
+   "abstract": "We present GameNGen, the first game engine powered entirely by a neural model that also enables real-time interaction with a complex environment over long trajectories at high quality. When trained on the classic game DOOM, GameNGen extracts gameplay and uses it to generate a playable environment that can interactively simulate new trajectories. GameNGen runs at 20 frames per second on a single TPU and remains stable over extended multi-minute play sessions. Next frame prediction achieves a PSNR of 29.4, comparable to lossy JPEG compression. Human raters are only slightly better than random chance at distinguishing short clips of the game from clips of the simulation, even after 5 minutes…",
+   "citations": 445,
+   "url": "https://arxiv.org/abs/2408.14837",
+   "cited_by": [
+    "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2201.11903",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+   "year": 2022,
+   "authors": "Jason Wei, Xue-Zhi Wang, Dale Schuurmans et al.",
+   "abstract": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with…",
+   "citations": 24553,
+   "url": "https://arxiv.org/abs/2201.11903",
+   "cited_by": [
+    "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "When Does Temporal Grounding Help Video Reasoning?"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2402.03300",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "year": 2024,
+   "authors": "Zhihong Shao, Peiyi Wang, Qi-Hao Zhu et al.",
+   "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key…",
+   "citations": 11527,
+   "url": "https://arxiv.org/abs/2402.03300",
+   "cited_by": [
+    "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "When Does Temporal Grounding Help Video Reasoning?"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2403.03163",
+   "title": "Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering",
+   "year": 2024,
+   "authors": "Cheng-Lei Si, Yanzhe Zhang, Ryan Li et al.",
+   "abstract": "Generative AI has made rapid advancements in recent years, achieving unprecedented capabilities in multimodal understanding and code generation. This can enable a new paradigm of front-end development in which multimodal large language models (MLLMs) directly convert visual designs into code implementations. In this work, we construct Design2Code - the first real-world benchmark for this task. Specifically, we manually curate 484 diverse real-world webpages as test cases and develop a set of automatic evaluation metrics to assess how well current multimodal LLMs can generate the code implementations that directly render into the given reference webpages, given the screenshots as input. We…",
+   "citations": 262,
+   "url": "https://arxiv.org/abs/2403.03163",
+   "cited_by": [
+    "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1801.03924",
+   "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+   "year": 2018,
+   "authors": "Richard Zhang, Phillip Isola, Alexei A. Efros et al.",
+   "abstract": "While it is nearly effortless for humans to quickly assess the perceptual similarity between two images, the underlying processes are thought to be quite complex. Despite this, the most widely used perceptual metrics today, such as PSNR and SSIM, are simple, shallow functions, and fail to account for many nuances of human perception. Recently, the deep learning community has found that features of the VGG network trained on ImageNet classification has been remarkably useful as a training loss for image synthesis. But how perceptual are these so-called \"perceptual losses\"? What elements are critical for their success? To answer these questions, we introduce a new dataset of human perceptual…",
+   "citations": 22202,
+   "url": "https://arxiv.org/abs/1801.03924",
+   "cited_by": [
+    "Eidetic Code World Model"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.02643",
+   "title": "Segment Anything",
+   "year": 2023,
+   "authors": "A. Kirillov, Eric Mintun, Nikhila Ravi et al.",
+   "abstract": "We introduce the Segment Anything (SA) project: a new task, model, and dataset for image segmentation. Using our efficient model in a data collection loop, we built the largest segmentation dataset to date (by far), with over 1 billion masks on 11M licensed and privacy respecting images. The model is designed and trained to be promptable, so it can transfer zero-shot to new image distributions and tasks. We evaluate its capabilities on numerous tasks and find that its zero-shot performance is impressive – often competitive with or even superior to prior fully supervised results. We are releasing the Segment Anything Model (SAM) and corresponding dataset (SA-1B) of 1B masks and 11M images at…",
+   "citations": 17423,
+   "url": "https://arxiv.org/abs/2304.02643",
+   "cited_by": [
+    "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 46,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 136
+ }
+}
