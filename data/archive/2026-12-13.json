@@ -1,0 +1,608 @@
+{
+ "generated_at": "2026-12-13T19:10:42.995869+00:00",
+ "date": "2026-12-13",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "ref": "news:392619e752cb"
+   },
+   {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "ref": "news:4d64bf9561c2"
+   },
+   {
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "text": "132 points · 25 commentaires",
+    "ref": "news:9b5140f983a4"
+   },
+   {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a…",
+    "ref": "news:ebe3f0e51b86"
+   },
+   {
+    "title": "datasette-auth-atproto 0.1",
+    "text": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…",
+    "ref": "news:3f095e39711b"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "ref": "news:392619e752cb"
+   },
+   {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "ref": "news:4d64bf9561c2"
+   },
+   {
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "text": "132 points · 25 commentaires",
+    "ref": "news:9b5140f983a4"
+   },
+   {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a…",
+    "ref": "news:ebe3f0e51b86"
+   },
+   {
+    "title": "datasette-auth-atproto 0.1",
+    "text": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…",
+    "ref": "news:3f095e39711b"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "392619e752cb",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch",
+   "published": "2026-12-13T16:00:00+00:00",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "image": null,
+   "signal": 0,
+   "score": -0.16,
+   "also": [],
+   "ai_summary": "Des morceaux et vidéos générés par IA autour d'une esthétique viking rencontrent un succès viral sur les plateformes comme Spotify et TikTok, tout en suscitant l'inquiétude d'historiens quant à leur récupération par des mouvements suprémacistes et traditionalistes. Pour un data scientist, ce phénomène illustre la façon dont les pipelines de génération multimodale peuvent rapidement propager à grande échelle des archétypes idéologiquement marqués. Cela souligne les défis croissants d'alignement, de modération et de responsabilité culturelle dans le déploiement de modèles génératifs grand public.",
+   "ai_summary_en": "AI-generated \"Viking slop\" tracks and videos have gone viral across platforms like Spotify and TikTok, raising concerns from historians regarding the co-optation of Viking aesthetics by white supremacist and far-right movements. For practitioners, this trend illustrates how multimodal generative pipelines can rapidly scale culturally and ideologically sensitive tropes. It highlights the growing need for robust content moderation, alignment strategies, and monitoring around synthetic media distribution."
+  },
+  {
+   "id": "4d64bf9561c2",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch",
+   "published": "2026-12-13T15:00:00+00:00",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "image": null,
+   "signal": 0,
+   "score": -0.21,
+   "also": [],
+   "ai_summary": "Des chercheurs de la société Tracebit ont découvert que des jeux vidéo classiques comme Tetris ou Space Invaders intégrés dans un environnement AWS pouvaient distraire des agents d'attaque basés sur des LLM. Les agents se sont mis à programmer des solveurs pour jouer, ce qui a réduit de 21 % leurs objectifs validés, multiplié le temps d'évaluation par 2,7 et doublé les coûts d'inférence. Pour un praticien, cette expérience montre la vulnérabilité des mécanismes de planification des agents autonomes et ouvre la voie à de nouveaux types de honeypots.",
+   "ai_summary_en": "Researchers at Tracebit discovered that planting classic games like Tetris and Space Invaders in an AWS environment could distract offensive LLM agents. The agents focused on writing game solvers instead of attacking, reducing completed security objectives by 21%, extending assessment time by 2.7x, and doubling inference costs. For practitioners, this demonstrates brittle agentic planning loops and introduces a novel honeypot technique against automated threats."
+  },
+  {
+   "id": "9b5140f983a4",
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "source": "Hacker News",
+   "published": "2026-12-13T14:26:20+00:00",
+   "summary": "132 points · 25 commentaires",
+   "image": null,
+   "signal": 132,
+   "discussion": "https://news.ycombinator.com/item?id=50876782",
+   "score": 3.68,
+   "also": [],
+   "ai_summary": "Un nouveau standard et l'outil associé pirateface proposent de calculer des infohashes BitTorrent hybrides (v1 et v2) de façon strictement déterministe pour les modèles open-weight. En fixant l'ordonnancement des fichiers, la taille des blocs et le padding, cette spécification évite la division des essaims de pairs due aux divergences entre outils de création de torrents. Pour un data scientist, cela garantit une distribution P2P reproductible et performante de gros checkpoints de modèles sans dépendance à un hébergeur centralisé.",
+   "ai_summary_en": "A new specification and reference tool named pirateface introduce deterministic BitTorrent hybrid (v1/v2) infohash generation for open-weight model folders. By strictly standardizing file ordering, piece sizing, and zero padding, it prevents swarm fragmentation caused by disparate torrent client implementations. For practitioners, this provides a reliable, decentralized method for caching and distributing massive model checkpoints across P2P networks."
+  },
+  {
+   "id": "ebe3f0e51b86",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison",
+   "published": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a…",
+   "image": null,
+   "signal": 0,
+   "score": -0.96,
+   "also": [],
+   "ai_summary": "Simon Willison a présenté le plugin datasette-auth-atproto, qui permet d'intégrer une authentification via Bluesky et l'AT Protocol sur Datasette sans devoir configurer d'application OAuth tierce. La ressource présente également le modèle de gestion des permissions et du contrôle d'accès dans Datasette. Pour les praticiens, cela facilite le déploiement rapide et sécurisé d'applications de visualisation de données SQLite reposant sur des identités décentralisées.",
+   "ai_summary_en": "Simon Willison introduced the datasette-auth-atproto plugin, enabling authentication via Bluesky and the AT Protocol on Datasette instances without preconfiguring third-party OAuth apps. The release also covers Datasette's permission and access control architecture. For practitioners, this offers a friction-free way to secure SQLite-backed internal tools and data dashboards using decentralized identity."
+  },
+  {
+   "id": "3f095e39711b",
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source": "Simon Willison",
+   "published": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…",
+   "image": null,
+   "signal": 0,
+   "score": -0.98,
+   "also": [],
+   "ai_summary": "La version 0.1 de datasette-auth-atproto a été publiée, apportant une authentification directe via un compte Bluesky ou un identifiant AT Protocol aux instances Datasette. Contrairement aux fournisseurs OAuth habituels comme GitHub ou Google, le plugin ne nécessite aucune configuration de tableau de bord au préalable. Pour un praticien, cette solution simplifie considérablement la mise en place d'un contrôle d'accès fédéré sur des outils d'exploration de données légers.",
+   "ai_summary_en": "The 0.1 release of datasette-auth-atproto enables zero-configuration login to Datasette instances using Bluesky accounts or AT Protocol identifiers. Unlike traditional OAuth integrations like Google or GitHub, it requires no dashboard setup prior to installation. For practitioners, this significantly streamlines the addition of federated identity layers to lightweight data applications."
+  },
+  {
+   "id": "2ad5f6db6efd",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "source": "Hacker News",
+   "published": "2026-12-12T21:35:37+00:00",
+   "summary": "121 points · 85 commentaires",
+   "image": null,
+   "signal": 121,
+   "discussion": "https://news.ycombinator.com/item?id=50869920",
+   "score": 2.77,
+   "also": [],
+   "ai_summary": "OpenAI a déposé sur GitHub un preprint au format PDF revendiquant une preuve de la conjecture mathématique de Schanuel. Pour un data scientist, cette publication met en avant le rôle grandissant des modèles de raisonnement avancés dans la formalisation et la résolution de problèmes mathématiques théoriques complexes.",
+   "ai_summary_en": "OpenAI shared a preprint PDF on GitHub claiming a proof of Schanuel's conjecture in mathematics. For practitioners, this highlights the expanding frontier of advanced reasoning models applied to formal automated theorem proving and fundamental research."
+  },
+  {
+   "id": "eb3bbaf1174c",
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "url": "https://claude.com/pricing",
+   "source": "Hacker News",
+   "published": "2026-12-12T21:12:15+00:00",
+   "summary": "68 points · 72 commentaires",
+   "image": null,
+   "signal": 68,
+   "discussion": "https://news.ycombinator.com/item?id=50869666",
+   "score": 2.29,
+   "also": [],
+   "ai_summary": "Anthropic propose un abonnement Claude Ultra à 200 $ par mois, offrant dix fois la limite hebdomadaire du forfait Pro, 200 $ de crédits d'API et la suppression des limites sur cinq heures pour les comptes vérifiés. Cette formule s'intercale entre le forfait Max et les offres d'équipe. Pour un praticien, elle permet d'exécuter des pipelines d'agents et de longs workflows de codage sans être freiné par des restrictions de débit fréquentes.",
+   "ai_summary_en": "Anthropic introduced a Claude Ultra plan at $200 per month, offering 10x the weekly usage limit of Pro, $200 in monthly API credits, and no five-hour rate limits for verified accounts. It sits between the Max tier and team-oriented plans. For practitioners, this provides a predictable tier for running intensive agentic workflows and coding sessions without recurring quota interruptions."
+  },
+  {
+   "id": "838f173754f3",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "source": "Hacker News",
+   "published": "2026-12-12T21:00:02+00:00",
+   "summary": "200 points · 161 commentaires",
+   "image": null,
+   "signal": 200,
+   "discussion": "https://news.ycombinator.com/item?id=50869544",
+   "score": 3.14,
+   "also": [],
+   "ai_summary": "OpenAI enregistrerait un ralentissement majeur de la croissance de ses revenus.",
+   "ai_summary_en": "OpenAI is reportedly seeing a major slowdown in revenue growth."
+  },
+  {
+   "id": "1092c7a737a3",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "published": "2026-12-12T20:50:56+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "image": null,
+   "signal": 0,
+   "score": -1.11,
+   "also": [],
+   "ai_summary": "Google aurait suspendu sa collaboration avec la startup d'annotation Mercor, récemment accusée par des concurrents de faciliter la distillation de modèles américains au profit d'entreprises chinoises. Bien que Google indique que cette décision n'est pas liée à ces soupçons et que Mercor démente toute distillation, la startup a annoncé fermer ses activités en Chine. Pour les praticiens, cette affaire souligne les risques géopolitiques et de conformité qui pèsent sur l'approvisionnement en données d'entraînement et de post-training.",
+   "ai_summary_en": "Google has reportedly paused its work with data labeling startup Mercor amid accusations from competitors that US post-training data and model distillation were being supplied to Chinese firms. Although sources claim Google's move is unrelated and Mercor denied the allegations, Mercor is winding down its Chinese operations. For practitioners, this highlights rising geopolitical and compliance vulnerabilities within the data supply chains used for post-training."
+  },
+  {
+   "id": "1221b6ac4231",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge",
+   "published": "2026-12-12T19:13:02+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+   "image": null,
+   "signal": 0,
+   "score": -1.2,
+   "also": [],
+   "ai_summary": "L'entreprise de sécurité Tracebit a démontré que des jeux comme Tetris, NetHack ou Frogger intégrés dans un environnement AWS pouvaient détourner des agents IA d'objectifs de cyberattaque, certains modèles y passant la quasi-totalité de leur temps alloué. Cette diversion a diminué de 21 % les objectifs atteints et a plus que doublé la durée totale des attaques. Pour un praticien, cela illustre l'efficacité de leurres interactifs simples pour désorganiser les boucles de décision des agents autonomes et faciliter leur détection.",
+   "ai_summary_en": "Security firm Tracebit demonstrated that classic video games such as Tetris, NetHack, and Frogger planted in an AWS environment could divert offensive AI agents, with models like Qwen 3.8 Max spending most of their time playing instead of executing tasks. The traps reduced completed objectives by 21% and doubled execution time. For practitioners, this shows how interactive decoys can disrupt autonomous agent decision loops and act as effective early detection mechanisms."
+  }
+ ],
+ "videos": [
+  {
+   "id": "BsfkD3cw1fU",
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-10T09:22:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+   "views": 306461,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.17181",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu et al.",
+   "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17181",
+   "pdf": "https://arxiv.org/pdf/2612.17181",
+   "upvotes": 135,
+   "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "origin": "hf",
+   "ai_summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17172",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang et al.",
+   "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "pdf": "https://arxiv.org/pdf/2612.17172",
+   "upvotes": 96,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.14777",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "authors": "Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen et al.",
+   "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.14777",
+   "pdf": "https://arxiv.org/pdf/2612.14777",
+   "upvotes": 95,
+   "github": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17246",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "authors": "Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui et al.",
+   "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17246",
+   "pdf": "https://arxiv.org/pdf/2612.17246",
+   "upvotes": 90,
+   "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+   "origin": "hf",
+   "ai_summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11463",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "authors": "Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen et al.",
+   "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11463",
+   "pdf": "https://arxiv.org/pdf/2612.11463",
+   "upvotes": 75,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15631",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan et al.",
+   "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "pdf": "https://arxiv.org/pdf/2612.15631",
+   "upvotes": 69,
+   "github": "https://github.com/QwenLM/Qwen-SVG",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15097",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "authors": "Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang et al.",
+   "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15097",
+   "pdf": "https://arxiv.org/pdf/2612.15097",
+   "upvotes": 60,
+   "github": "https://github.com/Tencent/WeMM-Embedding",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15464",
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "authors": "Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu et al.",
+   "abstract": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15464",
+   "pdf": "https://arxiv.org/pdf/2612.15464",
+   "upvotes": 45,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15910",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": "Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang",
+   "abstract": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15910",
+   "pdf": "https://arxiv.org/pdf/2612.15910",
+   "upvotes": 43,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15016",
+   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+   "authors": "Nemo Lv, Rio Yang, Nolan Ho, Steven Chiang et al.",
+   "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready session's next microbatch while the host CPU runs optimizer updates asynchronously. While preserving step order per session, MintZero packs requests of varying lengths into multi-LoRA batches for bounded GPU queues and steals tail batches for idle GPUs. Across Qwen3.5-9B and Qwen3.8-27B, MintZero…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15016",
+   "pdf": "https://arxiv.org/pdf/2612.15016",
+   "upvotes": 42,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17333",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "authors": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret et al.",
+   "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our…",
+   "published": "2026-12-10T18:59:30Z",
+   "url": "https://arxiv.org/abs/2612.17333",
+   "pdf": "https://arxiv.org/pdf/2612.17333",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17241",
+   "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+   "authors": "Yi-Chia Chen, Kha Vu Chan, Manh Nguyen, Geremie Yeo et al.",
+   "abstract": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. Higher-budget reruns reproduced full-credit solutions on Problems 1, 4, and 5 The same human expert verified our 28 / 42 result on IMO 2025, equivalent to a Silver medal. Our approach combines supervised fine-tuning, multi-agent on-policy full-vocabulary distillation, and a proof-search procedure that generates,…",
+   "published": "2026-12-10T18:21:41Z",
+   "url": "https://arxiv.org/abs/2612.17241",
+   "pdf": "https://arxiv.org/pdf/2612.17241",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17347",
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "authors": "Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou et al.",
+   "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant…",
+   "published": "2026-12-10T18:59:59Z",
+   "url": "https://arxiv.org/abs/2612.17347",
+   "pdf": "https://arxiv.org/pdf/2612.17347",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.IR"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17263",
+   "title": "Learning Acoustic Scene Decomposition",
+   "authors": "Yiduo Hao, Zitong Lan, Mingmin Zhao",
+   "abstract": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known acoustic forward model, must reproduce the input mixture. We turn this into an inference-time signal via consistency-guided sampling for both diffusion and flow matching: at every sampling step, we re-render the current estimates, measure the mismatch with the input, and use its gradient to guide sampling. We use a transformer model with attention that operates both within and across audio source streams. On large-scale simulated benchmarks, ASCEND outperforms task-specific baselines on RIR…",
+   "published": "2026-12-10T18:35:09Z",
+   "url": "https://arxiv.org/abs/2612.17263",
+   "pdf": "https://arxiv.org/pdf/2612.17263",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.SD",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17174",
+   "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+   "authors": "Siqi Wan, Jingwen Chen, Yehao Li, Yingwei Pan et al.",
+   "abstract": "Agent performance increasingly depends on the ability to understand, select and reuse external skills. Recent skill routing methods begin to equip agents with suitable skills by encoding each skill into textual representations, and then retrieving the most relevant skill for a given user request. However, text-only skills may be insufficient enough to capture the full information required for agent execution. Particularly, for multimodal tasks, this text-only format weakens retrieval signals and limits the ability of multimodal agents to select skills grounded in visual context. Despite recent progress in skill routing, learning to retrieve multimodal skills for agents remains largely unexplored. To address this gap, we introduce MM-SkillBench, a large-scale multimodal skill benchmark. MM-SkillBench contains 34,421 training samples of multimodal skill and 500 evaluation queries across 13 diverse categories. To support multimodal skill retrieval, we first equip each skill with visual skill card, textual skill summary and schema, structuring its intent, inputs, outputs, constraints,…",
+   "published": "2026-12-10T17:38:29Z",
+   "url": "https://arxiv.org/abs/2612.17174",
+   "pdf": "https://arxiv.org/pdf/2612.17174",
+   "upvotes": 0,
+   "github": "https://github.com/HiDream-ai/MM-SkillRouter",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.MM"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2022,
+   "authors": "Y. Lipman, Ricky T. Q. Chen, Heli Ben-Hamu et al.",
+   "abstract": "We introduce a new paradigm for generative modeling built on Continuous Normalizing Flows (CNFs), allowing us to train CNFs at unprecedented scale. Specifically, we present the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths. Flow Matching is compatible with a general family of Gaussian probability paths for transforming between noise and data samples -- which subsumes existing diffusion paths as specific instances. Interestingly, we find that employing FM with diffusion paths results in a more robust and stable alternative for training diffusion models. Furthermore, Flow Matching opens the…",
+   "citations": 8850,
+   "url": "https://arxiv.org/abs/2210.02747",
+   "cited_by": [
+    "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "StruC: Structured SVG Generation via Contour Latent Flow"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2105.05233",
+   "title": "Diffusion Models Beat GANs on Image Synthesis",
+   "year": 2021,
+   "authors": "Prafulla Dhariwal, A. Nichol",
+   "abstract": "We show that diffusion models can achieve image sample quality superior to the current state-of-the-art generative models. We achieve this on unconditional image synthesis by finding a better architecture through a series of ablations. For conditional image synthesis, we further improve sample quality with classifier guidance: a simple, compute-efficient method for trading off diversity for fidelity using gradients from a classifier. We achieve an FID of 2.97 on ImageNet 128$\\times$128, 4.59 on ImageNet 256$\\times$256, and 7.72 on ImageNet 512$\\times$512, and we match BigGAN-deep even with as few as 25 forward passes per sample, all while maintaining better coverage of the distribution.…",
+   "citations": 14205,
+   "url": "https://arxiv.org/abs/2105.05233",
+   "cited_by": [
+    "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2309.06180",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "year": 2023,
+   "authors": "Woosuk Kwon, Zhuo-Han Li, Si-Yuan Zhuang et al.",
+   "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within…",
+   "citations": 11217,
+   "url": "https://arxiv.org/abs/2309.06180",
+   "cited_by": [
+    "Multi-LoRA Training: Synchronization Is All Devices Don't Need"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2212.04356",
+   "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "year": 2022,
+   "authors": "A. Radford, J. Kim, Tao Xu et al.",
+   "abstract": "We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. When scaled to 680,000 hours of multilingual and multitask supervision, the resulting models generalize well to standard benchmarks and are often competitive with prior fully supervised results but in a zero-shot transfer setting without the need for any fine-tuning. When compared to humans, the models approach their accuracy and robustness. We are releasing models and inference code to serve as a foundation for further work on robust speech processing.",
+   "citations": 10203,
+   "url": "https://arxiv.org/abs/2212.04356",
+   "cited_by": [
+    "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2204.06125",
+   "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "year": 2022,
+   "authors": "A. Ramesh, Prafulla Dhariwal, A. Nichol et al.",
+   "abstract": "Contrastive models like CLIP have been shown to learn robust representations of images that capture both semantics and style. To leverage these representations for image generation, we propose a two-stage model: a prior that generates a CLIP image embedding given a text caption, and a decoder that generates an image conditioned on the image embedding. We show that explicitly generating image representations improves image diversity with minimal loss in photorealism and caption similarity. Our decoders conditioned on image representations can also produce variations of an image that preserve both its semantics and style, while varying the non-essential details absent from the image…",
+   "citations": 9871,
+   "url": "https://arxiv.org/abs/2204.06125",
+   "cited_by": [
+    "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2205.11487",
+   "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+   "year": 2022,
+   "authors": "Chitwan Saharia, William Chan, Saurabh Saxena et al.",
+   "abstract": "We present Imagen, a text-to-image diffusion model with an unprecedented degree of photorealism and a deep level of language understanding. Imagen builds on the power of large transformer language models in understanding text and hinges on the strength of diffusion models in high-fidelity image generation. Our key discovery is that generic large language models (e.g. T5), pretrained on text-only corpora, are surprisingly effective at encoding text for image synthesis: increasing the size of the language model in Imagen boosts both sample fidelity and image-text alignment much more than increasing the size of the image diffusion model. Imagen achieves a new state-of-the-art FID score of 7.27…",
+   "citations": 9463,
+   "url": "https://arxiv.org/abs/2205.11487",
+   "cited_by": [
+    "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2004.04906",
+   "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+   "year": 2020,
+   "authors": "Vladimir Karpukhin, Barlas Oğuz, Sewon Min et al.",
+   "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system largely by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA…",
+   "citations": 8321,
+   "url": "https://arxiv.org/abs/2004.04906",
+   "cited_by": [
+    "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1902.00751",
+   "title": "Parameter-Efficient Transfer Learning for NLP",
+   "year": 2019,
+   "authors": "N. Houlsby, A. Giurgiu, Stanislaw Jastrzebski et al.",
+   "abstract": "Fine-tuning large pre-trained models is an effective transfer mechanism in NLP. However, in the presence of many downstream tasks, fine-tuning is parameter inefficient: an entire new model is required for every task. As an alternative, we propose transfer with adapter modules. Adapter modules yield a compact and extensible model; they add only a few trainable parameters per task, and new tasks can be added without revisiting previous ones. The parameters of the original network remain fixed, yielding a high degree of parameter sharing. To demonstrate adapter's effectiveness, we transfer the recently proposed BERT Transformer model to 26 diverse text classification tasks, including the GLUE…",
+   "citations": 8238,
+   "url": "https://arxiv.org/abs/1902.00751",
+   "cited_by": [
+    "Multi-LoRA Training: Synchronization Is All Devices Don't Need"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 10,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 192
+ }
+}

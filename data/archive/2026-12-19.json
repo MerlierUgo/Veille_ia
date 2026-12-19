@@ -1,0 +1,708 @@
+{
+ "generated_at": "2026-12-19T10:13:56.258993+00:00",
+ "date": "2026-12-19",
+ "tldr": {
+  "headline": "Journée marquée par des avancées de pointe en multimodal, de nouveaux modèles majeurs et des gains d'inférence locale.",
+  "points": [
+   {
+    "title": "Google dévoile Gemini Helium",
+    "text": "Une nouvelle itération majeure nommée Gemini Helium a été rendue publique et suscite une forte attention au sein de la communauté. Les échanges se concentrent sur ses capacités réelles et ses cas d'usage pour les développeurs. Ce modèle marque une nouvelle étape dans l'offre applicative de Google.",
+    "ref": "news:30be574f6391"
+   },
+   {
+    "title": "Anthropic introduit le langage Rattle",
+    "text": "Anthropic a présenté Rattle, un nouveau langage orienté vers la vérification formelle. Dans le même temps, des chercheurs ont rapidement documenté trois bugs dans son parseur vérifié. Le sujet met en lumière la difficulté d'assurer une robustesse absolue dans les nouveaux outillages d'ingénierie logicielle.",
+    "ref": "news:5a77f8cdd42c"
+   },
+   {
+    "title": "GPT-Live-1.2 intègre la vidéo full-duplex",
+    "text": "La sortie de GPT-Live-1.2 apporte la prise en charge du traitement vidéo bidirectionnel simultané en direct. Cette évolution technique réduit les frictions lors des interactions multimodales en continu. Elle ouvre des perspectives concrètes pour les applications d'assistance visuelle en temps réel.",
+    "ref": "news:f6a07373e18d"
+   },
+   {
+    "title": "Inférence record pour Mistral 5 Nano",
+    "text": "Une implémentation communautaire rapporte une cadence de 107,9 tokens par seconde avec Mistral 5 Nano (95B) sur une seule carte RTX 3090. Cette optimisation démontre la faisabilité d'exécuter des modèles denses ou volumineux sur des GPU grand public. Le résultat intéresse particulièrement les déploiements on-premise à coût maîtrisé.",
+    "ref": "news:4dd9438ca941"
+   },
+   {
+    "title": "AASIST4 : détection généraliste de deepfakes audio",
+    "text": "Les détecteurs de voix synthétiques échouent souvent face à de nouveaux générateurs inédits. Le papier AASIST4 propose une architecture associant W2V-BERT 2.0 à un réseau de graphes AASIST élargi, entraîné sur 26 000 heures de données multi-sources. Cette méthode améliore nettement la capacité de généralisation hors distribution.",
+    "ref": "paper:2612.23279"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "A day marked by frontier multimodal updates, major model rollouts, and breakthrough local inference speeds.",
+  "points": [
+   {
+    "title": "Google Unveils Gemini Helium",
+    "text": "A major new release named Gemini Helium has surfaced, drawing heavy interest and analysis across the AI community. Technical discussions focus on its practical performance and developer integration within Google's suite. It represents another key push in the rapid iteration of frontier foundation models.",
+    "ref": "news:30be574f6391"
+   },
+   {
+    "title": "Anthropic Introduces the Rattle Language",
+    "text": "Anthropic has presented Rattle, a new programming language centered around formal verification. In parallel, independent reports identified three bugs in its verified parser implementation. This development highlights both the growing interest and the ongoing challenges in formally verified system tooling.",
+    "ref": "news:5a77f8cdd42c"
+   },
+   {
+    "title": "GPT-Live-1.2 Enables Full-Duplex Video Streaming",
+    "text": "The release of GPT-Live-1.2 introduces full-duplex, simultaneous real-time video streaming capabilities. This architecture minimizes turn-taking latency in live multimodal interaction loops. It provides practitioners with direct avenues for building conversational agents that see and listen in real time.",
+    "ref": "news:f6a07373e18d"
+   },
+   {
+    "title": "Ultra-Fast Inference for Mistral 5 Nano",
+    "text": "A community demonstration achieved 107.9 tokens per second running Mistral 5 Nano (95B) on a single RTX 3090 GPU. The setup highlights significant throughput gains for large-scale architectures on accessible hardware. It offers practical promise for reducing deployment overhead in local environments.",
+    "ref": "news:4dd9438ca941"
+   },
+   {
+    "title": "AASIST4: Robust Speech Deepfake Detection",
+    "text": "Existing speech deepfake detectors consistently degrade when evaluated against unseen generators and recording channels. AASIST4 tackles this breakdown by coupling a W2V-BERT 2.0 front-end with a scaled AASIST graph back-end trained on 26,000 hours of multi-corpus audio. The result is substantially improved out-of-domain generalization.",
+    "ref": "paper:2612.23279"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "550f5b152a1e",
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "source": "Hacker News",
+   "published": "2026-12-19T03:07:18+00:00",
+   "summary": "236 points · 75 commentaires",
+   "image": null,
+   "signal": 236,
+   "discussion": "https://news.ycombinator.com/item?id=50960937",
+   "score": 4.03,
+   "also": [],
+   "ai_summary": "Une discussion sur Hacker News s'interroge sur les manières concrètes pour la communauté de contribuer à l'amélioration des modèles ouverts, à la suite des restrictions imposées par Anthropic sur la recherche en pré-entraînement.",
+   "ai_summary_en": "A Hacker News thread discusses practical ways for the community to help improve open models in the wake of Anthropic's restrictions on pretraining research."
+  },
+  {
+   "id": "1e81f7a864f1",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Hacker News",
+   "published": "2026-12-19T01:45:19+00:00",
+   "summary": "519 points · 543 commentaires",
+   "image": null,
+   "signal": 519,
+   "discussion": "https://news.ycombinator.com/item?id=50960304",
+   "score": 4.59,
+   "also": [],
+   "ai_summary": "Anthropic durcit les règles d'utilisation de Claude en bloquant son assistance pour les travaux de pré-entraînement de LLM et en modifiant l'entraînement de ses futurs modèles pour freiner l'auto-amélioration algorithmique. Les travaux classiques de machine learning hors LLM restent autorisés, mais des faux positifs peuvent contraindre les utilisateurs à basculer vers des versions antérieures du modèle. Pour les praticiens, cela limite fortement l'exploitation des API d'Anthropic pour accélérer la recherche et le développement de nouveaux modèles de fondation.",
+   "ai_summary_en": "Anthropic is expanding safeguards to block Claude from assisting in LLM pretraining research and adjusting model training to slow AI-driven algorithmic self-improvement. Standard machine learning workflows outside LLM development remain permitted, though occasional false positives may fall back to earlier Claude versions. For practitioners, this restricts relying on Claude APIs to automate or optimize foundation model training pipelines."
+  },
+  {
+   "id": "3cb3ef82214d",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "source": "Hacker News",
+   "published": "2026-12-18T23:17:24+00:00",
+   "summary": "470 points · 113 commentaires",
+   "image": null,
+   "signal": 470,
+   "discussion": "https://news.ycombinator.com/item?id=50958822",
+   "score": 4.38,
+   "also": [],
+   "ai_summary": "Un développeur a identifié trois bugs syntaxiques dans le parser de Rattle, le nouveau langage vérifié formellement développé par Anthropic. Le parser respecte rigoureusement la grammaire fournie, mais cette spécification formelle contient des erreurs de conception qui rejettent à tort du code valide. Pour les praticiens, ce cas illustre que la vérification formelle prouve uniquement la conformité d'une implémentation à sa spécification, sans prémunir contre les erreurs logiques de la spécification elle-même.",
+   "ai_summary_en": "A developer identified three syntax bugs in the parser for Rattle, Anthropic's new formally verified language. While the parser strictly matches its formal specification, the specification itself contains design flaws that unintentionally reject valid syntax. For practitioners, this highlights that formal verification only guarantees compliance with a spec and cannot prevent mistakes in the specification's own design."
+  },
+  {
+   "id": "a112d738e686",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "source": "Hacker News",
+   "published": "2026-12-18T20:30:37+00:00",
+   "summary": "149 points · 232 commentaires",
+   "image": null,
+   "signal": 149,
+   "discussion": "https://news.ycombinator.com/item?id=50956920",
+   "score": 4.83,
+   "also": [],
+   "ai_summary": "Le responsable de l'équipe dédiée à l'interprétabilité de l'IA chez Google a annoncé sa démission après trois ans à la tête du département.",
+   "ai_summary_en": "The lead of Google's AI interpretability team announced their resignation after three years in the role."
+  },
+  {
+   "id": "4dd9438ca941",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "source": "Hacker News",
+   "published": "2026-12-18T19:57:18+00:00",
+   "summary": "304 points · 93 commentaires",
+   "image": null,
+   "signal": 304,
+   "discussion": "https://news.ycombinator.com/item?id=50956530",
+   "score": 3.87,
+   "also": [],
+   "ai_summary": "Le projet open source chonk.cpp fournit des extensions CUDA pour llama.cpp permettant d'exécuter un modèle Mixture-of-Experts de 95B à près de 108 tokens/s sur un unique GPU grand public RTX 3090 de 24 Go. Le système combine la mise en cache VRAM des experts fréquents, le masquage des transferts PCIe par le calcul et le speculative decoding via MTP-2. Cela offre aux data scientists une méthode viable pour déployer localement de très grands modèles MoE sans dépendre d'infrastructures multi-GPU coûteuses.",
+   "ai_summary_en": "The open-source chonk.cpp project released CUDA extensions for llama.cpp that run a 95B Mixture-of-Experts model at roughly 108 tokens/s on a single 24 GB consumer RTX 3090 GPU. The runtime caches active experts in VRAM, overlaps PCIe streaming with compute, and leverages MTP-2 speculative decoding. This provides practitioners with a viable way to serve large MoE models locally without requiring multi-GPU server setups."
+  },
+  {
+   "id": "056f282c45ab",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "source": "Hacker News",
+   "published": "2026-12-18T18:16:57+00:00",
+   "summary": "115 points · 62 commentaires",
+   "image": null,
+   "signal": 115,
+   "discussion": "https://news.ycombinator.com/item?id=50955160",
+   "score": 3.01,
+   "also": [],
+   "ai_summary": "De grands distributeurs américains ont retiré de leurs rayons des jouets intégrant des chatbots d'IA suite à des tests de consommation jugés inquiétants.",
+   "ai_summary_en": "Major US retailers pulled AI chatbot toys from stores following troubling consumer testing results."
+  },
+  {
+   "id": "fddb1fea5de4",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "source": "Hacker News",
+   "published": "2026-12-18T16:59:32+00:00",
+   "summary": "174 points · 237 commentaires",
+   "image": null,
+   "signal": 174,
+   "discussion": "https://news.ycombinator.com/item?id=50954030",
+   "score": 3.28,
+   "also": [],
+   "ai_summary": "Une discussion sur Hacker News interroge la valeur juridique et pratique des licences logicielles et de contenu à une époque où les modèles d'IA ingèrent massivement des données d'entraînement sans égards pour ces droits.",
+   "ai_summary_en": "A Hacker News post questions the practical and legal relevance of software and content licenses given that AI models routinely ingest training data regardless of licensing terms."
+  },
+  {
+   "id": "30be574f6391",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "Hacker News",
+   "published": "2026-12-18T16:33:12+00:00",
+   "summary": "696 points · 574 commentaires",
+   "image": null,
+   "signal": 696,
+   "discussion": "https://news.ycombinator.com/item?id=50953587",
+   "score": 4.36,
+   "also": [],
+   "ai_summary": "Google lance Gemini Helium, un modèle optimisé pour les charges de travail intensives et l'exécution d'agents parallèles complexes. Par rapport à Gemini Hydrogen, il génère plus de 40 % de tokens de sortie en moins pour un niveau d'intelligence comparable, tout en réduisant les coûts de 20 à 30 % avec une fenêtre de contexte de 1 million de tokens. Pour les praticiens, il représente une alternative plus rapide et plus économique pour déployer des workflows d'ingénierie logicielle et des sous-agents en production.",
+   "ai_summary_en": "Google introduced Gemini Helium, a model optimized for high-volume workloads and parallel subagent execution. Compared to Gemini Hydrogen, it matches reasoning performance while using over 40% fewer output tokens and reducing costs by 20% to 30%, supported by a 1-million-token context window. For practitioners, this provides a more cost-effective and lower-latency option for production multi-agent architectures and automated coding tasks."
+  },
+  {
+   "id": "5a77f8cdd42c",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "Hacker News",
+   "published": "2026-12-18T16:15:01+00:00",
+   "summary": "664 points · 381 commentaires",
+   "image": null,
+   "signal": 664,
+   "discussion": "https://news.ycombinator.com/item?id=50953345",
+   "score": 4.31,
+   "also": [],
+   "ai_summary": "Anthropic a partagé une préversion de Rattle, un langage de bas niveau typé dépendamment conçu pour la vérification formelle de bout en bout jusqu'aux exécutables x86. Le langage intègre des contrats de fonctions (requires/ensures) et vise des temps de build incrémentaux inférieurs à 100 ms tout en égalant les performances d'optimisation O3. L'objectif est de fournir un environnement adapté à une future ingénierie logicielle où les LLM écrivent le code et automatisent la résolution des preuves formelles de correction.",
+   "ai_summary_en": "Anthropic released a research preview of Rattle, a dependently-typed systems language designed for end-to-end formal verification down to x86 machine code. Featuring requires/ensures contracts, it targets sub-100ms incremental builds and execution speeds competitive with LLVM O3. For practitioners, this outlines foundational tooling built for an AI-centric workflow where models generate both high-performance code and mechanized functional correctness proofs."
+  },
+  {
+   "id": "f6a07373e18d",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "Hacker News",
+   "published": "2026-12-18T16:04:39+00:00",
+   "summary": "440 points · 201 commentaires",
+   "image": null,
+   "signal": 440,
+   "discussion": "https://news.ycombinator.com/item?id=50953208",
+   "score": 3.97,
+   "also": [],
+   "ai_summary": "OpenAI a annoncé GPT-Live-1.2, un modèle conversationnel intégrant la vidéo full-duplex pour permettre le traitement simultané de la voix, de l'écoute et du flux visuel en direct. La fonctionnalité est accessible dans l'application ChatGPT ainsi que par l'API pour les développeurs, avec des capacités de raisonnement visuel en temps réel sur caméra ou partage d'écran. Pour les data scientists, cette architecture élimine la complexité liée au couplage de pipelines audio et vision séparés pour concevoir des assistants temps réel.",
+   "ai_summary_en": "OpenAI introduced GPT-Live-1.2, a model featuring native full-duplex video that listens, speaks, and analyzes visual input simultaneously. Accessible via ChatGPT and the OpenAI API, it supports real-time screen sharing and camera feeds with improved reasoning and instruction following. For practitioners, this architecture removes the friction of orchestrating disjointed speech and vision models when building real-time interactive agents."
+  }
+ ],
+ "videos": [
+  {
+   "id": "7GZkLqD6qJg",
+   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "channel": "AI Explained",
+   "published": "2026-12-17T18:39:07+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
+   "views": 240112,
+   "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards,…",
+   "relevance": 0
+  },
+  {
+   "id": "l3FJZzTTXl0",
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "channel": "Google DeepMind",
+   "published": "2026-12-17T18:00:28+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+   "views": 110281,
+   "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special…",
+   "relevance": 0
+  },
+  {
+   "id": "aCTQE97erXo",
+   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "channel": "Google DeepMind",
+   "published": "2026-12-17T12:10:42+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+   "views": 5822,
+   "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea…",
+   "relevance": 0
+  },
+  {
+   "id": "j2OwxOGwadU",
+   "title": "This solution defies* expectations",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "channel": "3Blue1Brown",
+   "published": "2026-12-16T22:51:55+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+   "views": 944850,
+   "description": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form…",
+   "relevance": 0
+  },
+  {
+   "id": "a22ukUDFHgY",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T18:15:50+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+   "views": 7460,
+   "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how…",
+   "relevance": 0
+  },
+  {
+   "id": "kqsnjxIbCTg",
+   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T12:05:24+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+   "views": 9462,
+   "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your…",
+   "relevance": 0
+  },
+  {
+   "id": "gDcIGyv1BKI",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T10:28:33+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+   "views": 323355,
+   "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores…",
+   "relevance": 0
+  },
+  {
+   "id": "WsdgTvE8N4A",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-16T10:26:22+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+   "views": 375316,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664…",
+   "relevance": 0
+  },
+  {
+   "id": "7xRooahzm-8",
+   "title": "Making a track with Mathame and Lyria 4",
+   "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+   "channel": "Google DeepMind",
+   "published": "2026-12-15T17:57:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+   "views": 22545,
+   "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what…",
+   "relevance": 0
+  },
+  {
+   "id": "OvlxQGTuwow",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-15T12:39:27+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+   "views": 240175,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin et al.",
+   "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "pdf": "https://arxiv.org/pdf/2612.23279",
+   "upvotes": 342,
+   "github": "https://github.com/lab260ai/AASIST4",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11568",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "authors": "Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin et al.",
+   "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "pdf": "https://arxiv.org/pdf/2612.11568",
+   "upvotes": 103,
+   "github": "https://github.com/Linxi000/attention-misalignment",
+   "origin": "hf",
+   "ai_summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma et al.",
+   "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across…",
+   "published": "2026-12-17T14:40:56.000Z",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "pdf": "https://arxiv.org/pdf/2612.28817",
+   "upvotes": 75,
+   "github": "https://github.com/Tulirous/ARC-AGI-3D",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29160",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.",
+   "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device…",
+   "published": "2026-12-17T17:08:15.000Z",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "pdf": "https://arxiv.org/pdf/2612.29160",
+   "upvotes": 63,
+   "github": "https://github.com/DAGroup-PKU/ESPA",
+   "origin": "hf",
+   "ai_summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen et al.",
+   "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality.…",
+   "published": "2026-12-16T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "pdf": "https://arxiv.org/pdf/2612.25958",
+   "upvotes": 58,
+   "github": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29238",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "authors": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li et al.",
+   "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments,…",
+   "published": "2026-12-17T17:43:42.000Z",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "pdf": "https://arxiv.org/pdf/2612.29238",
+   "upvotes": 56,
+   "github": "https://github.com/OpenEnvision/WorldAtlas",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "authors": "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim et al.",
+   "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable…",
+   "published": "2026-12-16T19:04:53.000Z",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "pdf": "https://arxiv.org/pdf/2612.27404",
+   "upvotes": 49,
+   "github": "https://github.com/worv-ai/COOK-E",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29132",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "authors": "Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan et al.",
+   "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we…",
+   "published": "2026-12-17T16:56:37.000Z",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "pdf": "https://arxiv.org/pdf/2612.29132",
+   "upvotes": 48,
+   "github": "https://github.com/LARK-AI-Lab/Recurva",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29408",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria et al.",
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial…",
+   "published": "2026-12-17T18:54:49.000Z",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "pdf": "https://arxiv.org/pdf/2612.29408",
+   "upvotes": 43,
+   "github": "https://github.com/mbzuai-oryx/autocv-bench",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.26075",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "authors": "Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang",
+   "abstract": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged…",
+   "published": "2026-12-16T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.26075",
+   "pdf": "https://arxiv.org/pdf/2612.26075",
+   "upvotes": 43,
+   "github": "https://github.com/PolyU-VCLab/StreamDuo",
+   "origin": "hf",
+   "ai_summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29424",
+   "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+   "authors": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong et al.",
+   "abstract": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization…",
+   "published": "2026-12-17T18:58:00Z",
+   "url": "https://arxiv.org/abs/2612.29424",
+   "pdf": "https://arxiv.org/pdf/2612.29424",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29057",
+   "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+   "authors": "Thang-Anh-Quan Nguyen, Fusang Wang, Nathan Piasco, Luis Roldão et al.",
+   "abstract": "Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined map layouts to guide generation, limiting their ability to synthesize novel scenes. We present JUMEAU, a unified framework for the joint generation of map layouts and perspective driving videos. We first introduce a novel map representation that encodes road geometry, scene layout, and dynamic agent attributes. Represented in bird's-eye view, the map provides a spatially comprehensive and occlusion-free description of the scene, complementing the visual appearance captured by perspective videos. Building on this, we propose a multimodal spatiotemporal diffusion transformer that denoises map and image latents together, enabling the simultaneous generation of visually realistic videos and structurally consistent scene annotations. Extensive experiments demonstrate that JUMEAU achieves high-quality generation while maintaining strong structural and visual alignment between the generated maps and videos. Beyond joint generation, JUMEAU…",
+   "published": "2026-12-17T16:18:35Z",
+   "url": "https://arxiv.org/abs/2612.29057",
+   "pdf": "https://arxiv.org/pdf/2612.29057",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29415",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
+   "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the…",
+   "published": "2026-12-17T18:56:48Z",
+   "url": "https://arxiv.org/abs/2612.29415",
+   "pdf": "https://arxiv.org/pdf/2612.29415",
+   "upvotes": 0,
+   "github": "https://github.com/jungwon-choi/DuplexKV",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.LG",
+    "cs.SD"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29341",
+   "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+   "authors": "Adam Karvonen, Johannes Treutlein, Jan Betley, Jorio Cocola et al.",
+   "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT). We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors. Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing…",
+   "published": "2026-12-17T18:34:13Z",
+   "url": "https://arxiv.org/abs/2612.29341",
+   "pdf": "https://arxiv.org/pdf/2612.29341",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29327",
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "authors": "Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud et al.",
+   "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is…",
+   "published": "2026-12-17T18:27:25Z",
+   "url": "https://arxiv.org/abs/2612.29327",
+   "pdf": "https://arxiv.org/pdf/2612.29327",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2103.03874",
+   "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+   "year": 2021,
+   "authors": "Dan Hendrycks, Collin Burns, Saurav Kadavath et al.",
+   "abstract": "Many intellectual endeavors require mathematical problem solving, but this skill remains beyond the capabilities of computers. To measure this ability in machine learning models, we introduce MATH, a new dataset of 12,500 challenging competition mathematics problems. Each problem in MATH has a full step-by-step solution which can be used to teach models to generate answer derivations and explanations. To facilitate future research and increase accuracy on MATH, we also contribute a large auxiliary pretraining dataset which helps teach models the fundamentals of mathematics. Even though we are able to increase accuracy on MATH, our results show that accuracy remains relatively low, even with…",
+   "citations": 7818,
+   "url": "https://arxiv.org/abs/2103.03874",
+   "cited_by": [
+    "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.15115",
+   "title": "Qwen2.5 Technical Report",
+   "year": 2024,
+   "authors": "Qwen An Yang, Bao-Song Yang, Bei-Chen Zhang et al.",
+   "abstract": "In this report, we introduce Qwen2.5, a comprehensive series of large language models (LLMs) designed to meet diverse needs. Compared to previous iterations, Qwen 2.5 has been significantly improved during both the pre-training and post-training stages. In terms of pre-training, we have scaled the high-quality pre-training datasets from the previous 7 trillion tokens to 18 trillion tokens. This provides a strong foundation for common sense, expert knowledge, and reasoning capabilities. In terms of post-training, we implement intricate supervised finetuning with over 1 million samples, as well as multistage reinforcement learning. Post-training techniques enhance human preference, and…",
+   "citations": 6574,
+   "url": "https://arxiv.org/abs/2412.15115",
+   "cited_by": [
+    "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2409.12191",
+   "title": "Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution",
+   "year": 2024,
+   "authors": "Peng Wang, Shuai Bai, Si-Nan Tan et al.",
+   "abstract": "We present the Qwen2-VL Series, an advanced upgrade of the previous Qwen-VL models that redefines the conventional predetermined-resolution approach in visual processing. Qwen2-VL introduces the Naive Dynamic Resolution mechanism, which enables the model to dynamically process images of varying resolutions into different numbers of visual tokens. This approach allows the model to generate more efficient and accurate visual representations, closely aligning with human perceptual processes. The model also integrates Multimodal Rotary Position Embedding (M-RoPE), facilitating the effective fusion of positional information across text, images, and videos. We employ a unified paradigm for…",
+   "citations": 5762,
+   "url": "https://arxiv.org/abs/2409.12191",
+   "cited_by": [
+    "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2311.15127",
+   "title": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets",
+   "year": 2023,
+   "authors": "A. Blattmann, Tim Dockhorn, S. Kulal et al.",
+   "abstract": "We present Stable Video Diffusion - a latent video diffusion model for high-resolution, state-of-the-art text-to-video and image-to-video generation. Recently, latent diffusion models trained for 2D image synthesis have been turned into generative video models by inserting temporal layers and finetuning them on small, high-quality video datasets. However, training methods in the literature vary widely, and the field has yet to agree on a unified strategy for curating video data. In this paper, we identify and evaluate three different stages for successful training of video LDMs: text-to-image pretraining, video pretraining, and high-quality video finetuning. Furthermore, we demonstrate the…",
+   "citations": 3319,
+   "url": "https://arxiv.org/abs/2311.15127",
+   "cited_by": [
+    "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2311.17982",
+   "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+   "year": 2023,
+   "authors": "Zi-Qi Huang, Yi-Nan He, Jia-Shuo Yu et al.",
+   "abstract": "Video generation has witnessed significant advance-ments, yet evaluating these models remains a challenge. A comprehensive evaluation benchmark for video generation is indispensable for two reasons: 1) Existing metrics do not fully align with human perceptions; 2) An ideal eval-uation system should provide insights to inform future de-velopments of video generation. To this end, we present VBench, a comprehensive benchmark suite that dissects “video generation quality” into specific, hierarchical, and disentangled dimensions, each with tailored prompts and evaluation methods. VBench has three appealing proper-ties: 1) Comprehensive Dimensions: VBench comprises 16 dimensions in video…",
+   "citations": 2682,
+   "url": "https://arxiv.org/abs/2311.17982",
+   "cited_by": [
+    "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2209.14792",
+   "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
+   "year": 2022,
+   "authors": "Uriel Singer, Adam Polyak, Thomas Hayes et al.",
+   "abstract": "We propose Make-A-Video -- an approach for directly translating the tremendous recent progress in Text-to-Image (T2I) generation to Text-to-Video (T2V). Our intuition is simple: learn what the world looks like and how it is described from paired text-image data, and learn how the world moves from unsupervised video footage. Make-A-Video has three advantages: (1) it accelerates training of the T2V model (it does not need to learn visual and multimodal representations from scratch), (2) it does not require paired text-video data, and (3) the generated videos inherit the vastness (diversity in aesthetic, fantastical depictions, etc.) of today's image generation models. We design a simple yet…",
+   "citations": 2353,
+   "url": "https://arxiv.org/abs/2209.14792",
+   "cited_by": [
+    "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2210.02303",
+   "title": "Imagen Video: High Definition Video Generation with Diffusion Models",
+   "year": 2022,
+   "authors": "Jonathan Ho, William Chan, Chitwan Saharia et al.",
+   "abstract": "We present Imagen Video, a text-conditional video generation system based on a cascade of video diffusion models. Given a text prompt, Imagen Video generates high definition videos using a base video generation model and a sequence of interleaved spatial and temporal video super-resolution models. We describe how we scale up the system as a high definition text-to-video model including design decisions such as the choice of fully-convolutional temporal and spatial super-resolution models at certain resolutions, and the choice of the v-parameterization of diffusion models. In addition, we confirm and transfer findings from previous work on diffusion-based image generation to the video…",
+   "citations": 2294,
+   "url": "https://arxiv.org/abs/2210.02303",
+   "cited_by": [
+    "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.12045",
+   "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+   "year": 2024,
+   "authors": "Shun-Yu Yao, Noah Shinn, Pedram Razavi et al.",
+   "abstract": "Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific rules, both of which are vital for deploying them in real world applications. We propose $\\tau$-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language agent provided with domain-specific API tools and policy guidelines. We employ an efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even…",
+   "citations": 2111,
+   "url": "https://arxiv.org/abs/2406.12045",
+   "cited_by": [
+    "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 32,
+  "stories": 10,
+  "videos": 10,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 580
+ }
+}
