@@ -1,0 +1,609 @@
+{
+ "generated_at": "2026-12-24T11:32:56.507301+00:00",
+ "date": "2026-12-24",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "text": "396 points · 186 commentaires",
+    "ref": "news:d2821c789fc9"
+   },
+   {
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "text": "118 points · 49 commentaires",
+    "ref": "news:ac82966bed0d"
+   },
+   {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "text": "502 points · 248 commentaires",
+    "ref": "news:8190fc6149ec"
+   },
+   {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "text": "178 points · 88 commentaires",
+    "ref": "news:3ac06279d1ef"
+   },
+   {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "text": "542 points · 213 commentaires",
+    "ref": "news:a2b4d40c2b16"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "text": "396 points · 186 commentaires",
+    "ref": "news:d2821c789fc9"
+   },
+   {
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "text": "118 points · 49 commentaires",
+    "ref": "news:ac82966bed0d"
+   },
+   {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "text": "502 points · 248 commentaires",
+    "ref": "news:8190fc6149ec"
+   },
+   {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "text": "178 points · 88 commentaires",
+    "ref": "news:3ac06279d1ef"
+   },
+   {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "text": "542 points · 213 commentaires",
+    "ref": "news:a2b4d40c2b16"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "d2821c789fc9",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "source": "Hacker News",
+   "published": "2026-12-24T06:01:58+00:00",
+   "summary": "396 points · 186 commentaires",
+   "image": null,
+   "signal": 396,
+   "discussion": "https://news.ycombinator.com/item?id=51033885",
+   "score": 6.01,
+   "also": []
+  },
+  {
+   "id": "ac82966bed0d",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "source": "Hacker News",
+   "published": "2026-12-24T05:23:39+00:00",
+   "summary": "118 points · 49 commentaires",
+   "image": null,
+   "signal": 118,
+   "discussion": "https://news.ycombinator.com/item?id=51033607",
+   "score": 3.52,
+   "also": []
+  },
+  {
+   "id": "8190fc6149ec",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "source": "Hacker News",
+   "published": "2026-12-23T23:53:32+00:00",
+   "summary": "502 points · 248 commentaires",
+   "image": null,
+   "signal": 502,
+   "discussion": "https://news.ycombinator.com/item?id=51030873",
+   "score": 4.4,
+   "also": []
+  },
+  {
+   "id": "3ac06279d1ef",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "source": "Hacker News",
+   "published": "2026-12-23T19:56:25+00:00",
+   "summary": "178 points · 88 commentaires",
+   "image": null,
+   "signal": 178,
+   "discussion": "https://news.ycombinator.com/item?id=51028083",
+   "score": 4.87,
+   "also": []
+  },
+  {
+   "id": "a2b4d40c2b16",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "source": "Hacker News",
+   "published": "2026-12-23T19:26:21+00:00",
+   "summary": "542 points · 213 commentaires",
+   "image": null,
+   "signal": 542,
+   "discussion": "https://news.ycombinator.com/item?id=51027707",
+   "score": 4.23,
+   "also": []
+  },
+  {
+   "id": "2dddb68f8580",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "Hacker News",
+   "published": "2026-12-23T17:46:50+00:00",
+   "summary": "450 points · 204 commentaires",
+   "image": null,
+   "signal": 450,
+   "discussion": "https://news.ycombinator.com/item?id=51026332",
+   "score": 4.0,
+   "also": []
+  },
+  {
+   "id": "821f926bb467",
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "source": "Hacker News",
+   "published": "2026-12-23T17:15:15+00:00",
+   "summary": "110 points · 12 commentaires",
+   "image": null,
+   "signal": 110,
+   "discussion": "https://news.ycombinator.com/item?id=51025904",
+   "score": 4.36,
+   "also": []
+  },
+  {
+   "id": "d4896ba89d60",
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "source": "Hacker News",
+   "published": "2026-12-23T16:13:27+00:00",
+   "summary": "254 points · 354 commentaires",
+   "image": null,
+   "signal": 254,
+   "discussion": "https://news.ycombinator.com/item?id=51025030",
+   "score": 3.47,
+   "also": []
+  },
+  {
+   "id": "caf11fb46704",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "source": "Hacker News",
+   "published": "2026-12-23T13:43:24+00:00",
+   "summary": "321 points · 97 commentaires",
+   "image": null,
+   "signal": 321,
+   "discussion": "https://news.ycombinator.com/item?id=51022963",
+   "score": 5.03,
+   "also": []
+  },
+  {
+   "id": "838522de5eff",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "source": "Hacker News",
+   "published": "2026-12-23T13:19:20+00:00",
+   "summary": "586 points · 186 commentaires",
+   "image": null,
+   "signal": 586,
+   "discussion": "https://news.ycombinator.com/item?id=51022703",
+   "score": 3.99,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "VkgAyJrsYdA",
+   "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+   "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+   "channel": "Yannic Kilcher",
+   "published": "2026-12-22T20:26:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+   "views": 25211,
+   "description": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of…",
+   "relevance": 0
+  },
+  {
+   "id": "DUvM458rSL4",
+   "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-22T17:09:08+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+   "views": 104427,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.37536",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "authors": "Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu et al.",
+   "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the…",
+   "published": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "pdf": "https://arxiv.org/pdf/2612.37536",
+   "upvotes": 125,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.36899",
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "authors": "DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma et al.",
+   "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We…",
+   "published": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "pdf": "https://arxiv.org/pdf/2612.36899",
+   "upvotes": 98,
+   "github": "https://github.com/AMAP-ML/WorkX",
+   "origin": "hf",
+   "ai_summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35593",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong et al.",
+   "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35593",
+   "pdf": "https://arxiv.org/pdf/2612.35593",
+   "upvotes": 90,
+   "github": "https://github.com/MiG-NJU/MiniSkydive",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35514",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
+   "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "pdf": "https://arxiv.org/pdf/2612.35514",
+   "upvotes": 79,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37079",
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "authors": "Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang et al.",
+   "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel…",
+   "published": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37079",
+   "pdf": "https://arxiv.org/pdf/2612.37079",
+   "upvotes": 77,
+   "github": "https://github.com/ky-ji/OneFlow",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.32044",
+   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+   "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai et al.",
+   "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history.…",
+   "published": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32044",
+   "pdf": "https://arxiv.org/pdf/2612.32044",
+   "upvotes": 59,
+   "github": "https://github.com/AMAP-ML/DiGPro",
+   "origin": "hf",
+   "ai_summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.30173",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "authors": "Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin et al.",
+   "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from…",
+   "published": "2026-12-18T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "pdf": "https://arxiv.org/pdf/2612.30173",
+   "upvotes": 56,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39625",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "authors": "Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng et al.",
+   "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing,…",
+   "published": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39625",
+   "pdf": "https://arxiv.org/pdf/2612.39625",
+   "upvotes": 51,
+   "github": "https://github.com/inclusionAI/Agent-Venus",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37744",
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong et al.",
+   "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE…",
+   "published": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37744",
+   "pdf": "https://arxiv.org/pdf/2612.37744",
+   "upvotes": 42,
+   "github": "https://github.com/Transl9/Nested-MoE",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35112",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "authors": "Huihui Xu, Lei Chen, Pengcheng Chen, Yirong Chen et al.",
+   "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35112",
+   "pdf": "https://arxiv.org/pdf/2612.35112",
+   "upvotes": 38,
+   "github": "https://github.com/uni-medical/med-e1",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39676",
+   "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+   "authors": "Zheng Wei Lim, Ivan Titov",
+   "abstract": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Through curriculum-based reflective optimization, ELPAC learns human-readable communication protocols across multiple tasks without updating model parameters. Across five communication-intensive tasks and five model configurations, ELPAC reduces output token usage by 64% on average while maintaining comparable overall task performance. Our ablations suggest that receiver reasoning feedback can improve cross-task generalization or token efficiency, depending on the model, even when reasoning is disabled at inference time. Beyond token savings, ELPAC increases the…",
+   "published": "2026-12-23T18:26:43Z",
+   "url": "https://arxiv.org/abs/2612.39676",
+   "pdf": "https://arxiv.org/pdf/2612.39676",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.MA"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39531",
+   "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+   "authors": "Harish Santhanalakshmi Ganesan",
+   "abstract": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and bidirectional verification. We introduce ChromaMirror-Hub + CycleARC, a pure-scratch (29.4M parameters; no pretrained LLM, DSL, or puzzle-ID table) multi-pair Hub-and-Spoke looped autoregressive Transformer with three hardware-native innovations: (1) 4D HeadSplit-MirrorRoPE (0 extra params), keeping full-resolution 2D translation RoPE on H-2 heads while dedicating one head to Mirror Anti-RoPE (zero phase error on arbitrary-size reflections and 180-degree rotations) and one to Scale-Normalized Fractional RoPE; (2) Cross-Pair FlashColor-QK (head dim 64), packing 10-dim color one-hot and tie-safe background/foreground indicators into Q and K inside native FlashAttention-2 (O(L) memory) across self- and cross-attention for Layer-1 S10-equivariant matching; and…",
+   "published": "2026-12-23T17:13:50Z",
+   "url": "https://arxiv.org/abs/2612.39531",
+   "pdf": "https://arxiv.org/pdf/2612.39531",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39366",
+   "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+   "authors": "Jungmyung Wi, Jihyuk Byun, Geewook Kim",
+   "abstract": "Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded intent classification. Real tool lists make it hard because they are long and contain twins, tools that differ in one property, such as object removal and background removal. Existing benchmarks often use short lists, state the operation explicitly, use synthetic distractors, or score only the tool call or the final outcome. We introduce TwIntent-Bench, a benchmark of 2,226 multimodal requests over lists of 66.2 released tools on average. Each intent has three phrasings that fix the goal, details, and tools but vary how directly they state the operation. Tool-call lists include the correct tool and its twin; most unable-to-answer lists keep the twin but omit the correct tool. We run each request to completion in a simulated world and…",
+   "published": "2026-12-23T15:40:10Z",
+   "url": "https://arxiv.org/abs/2612.39366",
+   "pdf": "https://arxiv.org/pdf/2612.39366",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39351",
+   "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+   "authors": "Hein Min Thu, Phoo Phoo Thit, Pyae Bhone Moe, Aye Hninn Khine",
+   "abstract": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. The corpus contains 4,918 sentences, labeled with an LLM-assisted pipeline and then corrected token-by-token by native speakers. Inter-annotator agreement on an independently labeled subset is high (Fleiss' $κ$ = 0.94). We benchmark CRF, BiLSTM-CRF, multilingual transformers, multi-task POS+NER transformers, and five prompt-based multilingual LLMs. Fine-tuned transformers perform best (XLM-R Large, 0.8319 micro-F1, 0.7492 macro-F1). POS features give small gains for the plain CRF model, while an auxiliary POS objective does not yield a statistically significant improvement in NER micro-F1 for the tested transformers. Among the LLMs, Gemini-2.5-Flash performs best but still scores below the best fine-tuned model; Gemma-4 follows,…",
+   "published": "2026-12-23T15:31:12Z",
+   "url": "https://arxiv.org/abs/2612.39351",
+   "pdf": "https://arxiv.org/pdf/2612.39351",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39169",
+   "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+   "authors": "Shijie Lian, Dongnan Gui, Bin Yu, Zhaolong Shen et al.",
+   "abstract": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense trajectories, and the computational cost of autoregressive action generation. We introduce MARPLE, a unified framework for learning robot policies through next-waypoint prediction. MARPLE uses synchronous Euclidean distance (SED) to select waypoints that preserve the timing of demonstrated motions. By expressing absolute end-effector poses and joint targets as numerical text, MARPLE can learn jointly from robot demonstrations and vision-language data using the model's native vocabulary and language modeling head. At inference, Previous-Action Drafting (PAD) reuses tokens from the previous action for speculative decoding without additional training or a separate draft model. After three epochs of joint fine-tuning, a single 27B model achieves success rates of 93.5% on LIBERO, 76.4% on RoboTwin…",
+   "published": "2026-12-23T14:13:09Z",
+   "url": "https://arxiv.org/abs/2612.39169",
+   "pdf": "https://arxiv.org/pdf/2612.39169",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CL",
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2022,
+   "authors": "Y. Lipman, Ricky T. Q. Chen, Heli Ben-Hamu et al.",
+   "abstract": "We introduce a new paradigm for generative modeling built on Continuous Normalizing Flows (CNFs), allowing us to train CNFs at unprecedented scale. Specifically, we present the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths. Flow Matching is compatible with a general family of Gaussian probability paths for transforming between noise and data samples -- which subsumes existing diffusion paths as specific instances. Interestingly, we find that employing FM with diffusion paths results in a more robust and stable alternative for training diffusion models. Furthermore, Flow Matching opens the…",
+   "citations": 9316,
+   "url": "https://arxiv.org/abs/2210.02747",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "Parallelizing Flows for One-Pass Action Generation"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2001.06782",
+   "title": "Gradient Surgery for Multi-Task Learning",
+   "year": 2020,
+   "authors": "Tian-He Yu, Saurabh Kumar, Abhishek Gupta et al.",
+   "abstract": "While deep learning and deep reinforcement learning (RL) systems have demonstrated impressive results in domains such as image classification, game playing, and robotic control, data efficiency remains a major challenge. Multi-task learning has emerged as a promising approach for sharing structure across multiple tasks to enable more efficient learning. However, the multi-task setting presents a number of optimization challenges, making it difficult to realize large efficiency gains compared to learning tasks independently. The reasons why multi-task learning is so challenging compared to single-task learning are not fully understood. In this work, we identify a set of three conditions of…",
+   "citations": 2736,
+   "url": "https://arxiv.org/abs/2001.06782",
+   "cited_by": [
+    "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2310.08560",
+   "title": "MemGPT: Towards LLMs as Operating Systems",
+   "year": 2023,
+   "authors": "Charles Packer, Sarah Wooders, Kevin Lin et al.",
+   "abstract": "Large language models (LLMs) have revolutionized AI, but are constrained by limited context windows, hindering their utility in tasks like extended conversations and document analysis. To enable using context beyond limited context windows, we propose virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide the appearance of large memory resources through data movement between fast and slow memory. Using this technique, we introduce MemGPT (Memory-GPT), a system that intelligently manages different memory tiers in order to effectively provide extended context within the LLM's limited context window, and…",
+   "citations": 2268,
+   "url": "https://arxiv.org/abs/2310.08560",
+   "cited_by": [
+    "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2404.07972",
+   "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+   "year": 2024,
+   "authors": "Tianbao Xie, Danyang Zhang, Ji-Xuan Chen et al.",
+   "abstract": "Autonomous agents that accomplish complex computer tasks with minimal human interventions have the potential to transform human-computer interaction, significantly enhancing accessibility and productivity. However, existing benchmarks either lack an interactive environment or are limited to environments specific to certain applications or domains, failing to reflect the diverse and complex nature of real-world computer use, thereby limiting the scope of tasks and agent scalability. To address this issue, we introduce OSWorld, the first-of-its-kind scalable, real computer environment for multimodal agents, supporting task setup, execution-based evaluation, and interactive learning across…",
+   "citations": 1777,
+   "url": "https://arxiv.org/abs/2404.07972",
+   "cited_by": [
+    "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2209.11302",
+   "title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
+   "year": 2022,
+   "authors": "Ishika Singh, Valts Blukis, Arsalan Mousavian et al.",
+   "abstract": "Task planning can require defining myriad domain knowledge about the world in which a robot needs to act. To ameliorate that effort, large language models (LLMs) can be used to score potential next actions during task planning, and even generate action sequences directly, given an instruction in natural language with no additional domain information. However, such methods either require enumerating all possible next steps for scoring, or generate free-form text that may contain actions not possible on a given robot in its current context. We present a programmatic LLM prompt structure that enables plan generation functional across situated environments, robot capabilities, and tasks. Our…",
+   "citations": 1355,
+   "url": "https://arxiv.org/abs/2209.11302",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2110.14048",
+   "title": "Conflict-Averse Gradient Descent for Multi-task Learning",
+   "year": 2021,
+   "authors": "Bo Liu, Xing-Chao Liu, Xiao-Jie Jin et al.",
+   "abstract": "The goal of multi-task learning is to enable more efficient learning than single task learning by sharing model structures for a diverse set of tasks. A standard multi-task learning objective is to minimize the average loss across all tasks. While straightforward, using this objective often results in much worse final performance for each task than learning them independently. A major challenge in optimizing a multi-task model is the conflicting gradients, where gradients of different task objectives are not well aligned so that following the average gradient direction can be detrimental to specific tasks' performance. Previous work has proposed several heuristics to manipulate the task…",
+   "citations": 813,
+   "url": "https://arxiv.org/abs/2110.14048",
+   "cited_by": [
+    "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2409.01652",
+   "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
+   "year": 2024,
+   "authors": "Wen-Long Huang, Chen Wang, Yunzhu Li et al.",
+   "abstract": "Representing robotic manipulation tasks as constraints that associate the robot and the environment is a promising way to encode desired robot behaviors. However, it remains unclear how to formulate the constraints such that they are 1) versatile to diverse tasks, 2) free of manual labeling, and 3) optimizable by off-the-shelf solvers to produce robot actions in real-time. In this work, we introduce Relational Keypoint Constraints (ReKep), a visually-grounded representation for constraints in robotic manipulation. Specifically, ReKep is expressed as Python functions mapping a set of 3D keypoints in the environment to a numerical cost. We demonstrate that by representing a manipulation task…",
+   "citations": 696,
+   "url": "https://arxiv.org/abs/2409.01652",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "authors": "Ashish Vaswani, Noam Shazeer, N. Parmar et al.",
+   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including…",
+   "citations": 211667,
+   "url": "https://arxiv.org/abs/1706.03762",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 37,
+  "stories": 10,
+  "videos": 2,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 180
+ }
+}

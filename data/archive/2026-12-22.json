@@ -1,0 +1,583 @@
+{
+ "generated_at": "2026-12-22T11:42:32.490343+00:00",
+ "date": "2026-12-22",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "text": "272 points · 110 commentaires",
+    "ref": "news:1d334f1fc6a5"
+   },
+   {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "text": "456 points · 112 commentaires",
+    "ref": "news:b441cd3bb972"
+   },
+   {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "text": "431 points · 219 commentaires",
+    "ref": "news:4df21df891e2"
+   },
+   {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "text": "739 points · 190 commentaires",
+    "ref": "news:c20d3e997716"
+   },
+   {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "text": "518 points · 81 commentaires",
+    "ref": "news:beabcd4d735e"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "text": "272 points · 110 commentaires",
+    "ref": "news:1d334f1fc6a5"
+   },
+   {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "text": "456 points · 112 commentaires",
+    "ref": "news:b441cd3bb972"
+   },
+   {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "text": "431 points · 219 commentaires",
+    "ref": "news:4df21df891e2"
+   },
+   {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "text": "739 points · 190 commentaires",
+    "ref": "news:c20d3e997716"
+   },
+   {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "text": "518 points · 81 commentaires",
+    "ref": "news:beabcd4d735e"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "1d334f1fc6a5",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "source": "Hacker News",
+   "published": "2026-12-22T09:36:14+00:00",
+   "summary": "272 points · 110 commentaires",
+   "image": null,
+   "signal": 272,
+   "discussion": "https://news.ycombinator.com/item?id=51004044",
+   "score": 4.39,
+   "also": []
+  },
+  {
+   "id": "b441cd3bb972",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "source": "Hacker News",
+   "published": "2026-12-22T07:34:38+00:00",
+   "summary": "456 points · 112 commentaires",
+   "image": null,
+   "signal": 456,
+   "discussion": "https://news.ycombinator.com/item?id=51002983",
+   "score": 4.7,
+   "also": []
+  },
+  {
+   "id": "4df21df891e2",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "source": "Hacker News",
+   "published": "2026-12-22T07:21:28+00:00",
+   "summary": "431 points · 219 commentaires",
+   "image": null,
+   "signal": 431,
+   "discussion": "https://news.ycombinator.com/item?id=51002896",
+   "score": 4.64,
+   "also": []
+  },
+  {
+   "id": "c20d3e997716",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "source": "Hacker News",
+   "published": "2026-12-22T06:05:14+00:00",
+   "summary": "739 points · 190 commentaires",
+   "image": null,
+   "signal": 739,
+   "discussion": "https://news.ycombinator.com/item?id=51002442",
+   "score": 5.01,
+   "also": []
+  },
+  {
+   "id": "beabcd4d735e",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source": "Hacker News",
+   "published": "2026-12-22T02:25:42+00:00",
+   "summary": "518 points · 81 commentaires",
+   "image": null,
+   "signal": 518,
+   "discussion": "https://news.ycombinator.com/item?id=51000903",
+   "score": 4.54,
+   "also": []
+  },
+  {
+   "id": "139e0500aea2",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "source": "Hacker News",
+   "published": "2026-12-22T02:18:16+00:00",
+   "summary": "757 points · 336 commentaires",
+   "image": null,
+   "signal": 757,
+   "discussion": "https://news.ycombinator.com/item?id=51000839",
+   "score": 4.84,
+   "also": []
+  },
+  {
+   "id": "8afd950883a7",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Simon Willison",
+   "published": "2026-12-21T23:47:39+00:00",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent…",
+   "image": null,
+   "signal": 501,
+   "discussion": "https://news.ycombinator.com/item?id=50999634",
+   "score": 4.38,
+   "also": []
+  },
+  {
+   "id": "27cc86e273ba",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source": "Hacker News",
+   "published": "2026-12-21T19:52:37+00:00",
+   "summary": "782 points · 250 commentaires",
+   "image": null,
+   "signal": 782,
+   "discussion": "https://news.ycombinator.com/item?id=50996047",
+   "score": 7.54,
+   "also": []
+  },
+  {
+   "id": "b2b0f38674dc",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "source": "Hacker News",
+   "published": "2026-12-21T15:50:02+00:00",
+   "summary": "318 points · 95 commentaires",
+   "image": null,
+   "signal": 318,
+   "discussion": "https://news.ycombinator.com/item?id=50992330",
+   "score": 5.12,
+   "also": []
+  },
+  {
+   "id": "0ae72ae8a948",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "source": "Hacker News",
+   "published": "2026-12-21T14:47:45+00:00",
+   "summary": "897 points · 466 commentaires",
+   "image": null,
+   "signal": 897,
+   "discussion": "https://news.ycombinator.com/item?id=50991352",
+   "score": 4.4,
+   "also": []
+  }
+ ],
+ "videos": [],
+ "papers": [
+  {
+   "id": "2612.12272",
+   "title": "Demystifying Thinking With Images",
+   "authors": "Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo et al.",
+   "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the…",
+   "published": "2026-12-08T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.12272",
+   "pdf": "https://arxiv.org/pdf/2612.12272",
+   "upvotes": 147,
+   "github": "https://github.com/Irisicy4/DemystifyingTWI",
+   "origin": "hf",
+   "ai_summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin et al.",
+   "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "pdf": "https://arxiv.org/pdf/2612.23279",
+   "upvotes": 136,
+   "github": "https://github.com/lab260ai/AASIST4",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.34628",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "authors": "Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo et al.",
+   "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "pdf": "https://arxiv.org/pdf/2612.34628",
+   "upvotes": 91,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma et al.",
+   "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across…",
+   "published": "2026-12-17T14:40:56.000Z",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "pdf": "https://arxiv.org/pdf/2612.28817",
+   "upvotes": 90,
+   "github": "https://github.com/Tulirous/ARC-AGI-3D",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.31363",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+   "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang et al.",
+   "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets,…",
+   "published": "2026-12-18T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.31363",
+   "pdf": "https://arxiv.org/pdf/2612.31363",
+   "upvotes": 83,
+   "github": "https://github.com/Wang-pengfei/WorldMirror-3",
+   "origin": "hf",
+   "ai_summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18102",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "authors": "Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang et al.",
+   "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "pdf": "https://arxiv.org/pdf/2612.18102",
+   "upvotes": 77,
+   "github": "https://github.com/cyberplayground-bench/cyberplayground",
+   "origin": "hf",
+   "ai_summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.10994",
+   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+   "authors": "Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng et al.",
+   "abstract": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+   "published": "2026-12-07T12:52:03.000Z",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "pdf": "https://arxiv.org/pdf/2612.10994",
+   "upvotes": 75,
+   "github": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+   "origin": "hf",
+   "ai_summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.19990",
+   "title": "Can Video Generation Models Really Learn to Reason?",
+   "authors": "Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li et al.",
+   "abstract": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain…",
+   "published": "2026-12-12T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.19990",
+   "pdf": "https://arxiv.org/pdf/2612.19990",
+   "upvotes": 62,
+   "github": "https://github.com/VideoGym/VideoGym",
+   "origin": "hf",
+   "ai_summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.25628",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule et al.",
+   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate…",
+   "published": "2026-12-15T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "pdf": "https://arxiv.org/pdf/2612.25628",
+   "upvotes": 55,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.28863",
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "authors": "Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu et al.",
+   "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to…",
+   "published": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.28863",
+   "pdf": "https://arxiv.org/pdf/2612.28863",
+   "upvotes": 47,
+   "github": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35146",
+   "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+   "authors": "Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu et al.",
+   "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred…",
+   "published": "2026-12-21T16:30:59Z",
+   "url": "https://arxiv.org/abs/2612.35146",
+   "pdf": "https://arxiv.org/pdf/2612.35146",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35107",
+   "title": "ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles",
+   "authors": "Shehroz Khan, Ashir Kulshreshtha, Tanwir Ahmad, Dragos Truscan",
+   "abstract": "ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API behavior, while metamorphic relations are used to detect faults beyond HTTP server errors. Agent reasoning is performed asynchronously using a small, locally hosted language model, allowing test execution to proceed independently of model inference. ARBB received the Gold API Tester and Road Runner badges at the ICSE REST League 2027 competition.",
+   "published": "2026-12-21T16:11:46Z",
+   "url": "https://arxiv.org/abs/2612.35107",
+   "pdf": "https://arxiv.org/pdf/2612.35107",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35525",
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen et al.",
+   "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity.…",
+   "published": "2026-12-21T18:59:53Z",
+   "url": "https://arxiv.org/abs/2612.35525",
+   "pdf": "https://arxiv.org/pdf/2612.35525",
+   "upvotes": 0,
+   "github": "https://github.com/FelixYuan-YF/TRACER",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35473",
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "authors": "Yanru Jiang, Jay Patel",
+   "abstract": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.",
+   "published": "2026-12-21T18:49:04Z",
+   "url": "https://arxiv.org/abs/2612.35473",
+   "pdf": "https://arxiv.org/pdf/2612.35473",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.MA",
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35420",
+   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+   "authors": "Callin M. Switzer, Juan Pablo De la Cruz Weinstein",
+   "abstract": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing stage among sources, compilation, retrieval, and answer generation. We built wikis from 150 to 600 EnterpriseRAG-Bench documents with Claude Sonnet 4.6 and Qwen3-32B. A file-browsing agent answered 100 single-hop questions from each wiki and its raw sources. Claim recall showed no systematic wiki advantage across corpus sizes. Only two of eight comparisons were significant, and they pointed in opposite directions. Claude Sonnet 4.6 had higher recall on raw sources at 600 documents and Qwen3-32B on the wiki at 150. Qwen3-32B compilation loss grew as inputs exceeded our 16K-token input budget. On multi-hop questions, recall did not differ significantly between wiki and raw sources. Wiki retrieval used about half the query tokens of raw retrieval. However,…",
+   "published": "2026-12-21T18:29:26Z",
+   "url": "https://arxiv.org/abs/2612.35420",
+   "pdf": "https://arxiv.org/pdf/2612.35420",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.IR",
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2107.03374",
+   "title": "Evaluating Large Language Models Trained on Code",
+   "year": 2021,
+   "authors": "Mark Chen, Jerry Tworek, Heewoo Jun et al.",
+   "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its…",
+   "citations": 13612,
+   "url": "https://arxiv.org/abs/2107.03374",
+   "cited_by": [
+    "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2403.09227",
+   "title": "BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1, 000 Everyday Activities and Realistic Simulation",
+   "year": 2024,
+   "authors": "Cheng-Shu Li, Ruo-Han Zhang, Josiah Wong et al.",
+   "abstract": "We present BEHAVIOR-1K, a comprehensive simulation benchmark for human-centered robotics. BEHAVIOR-1K includes two components, guided and motivated by the results of an extensive survey on\"what do you want robots to do for you?\". The first is the definition of 1,000 everyday activities, grounded in 50 scenes (houses, gardens, restaurants, offices, etc.) with more than 9,000 objects annotated with rich physical and semantic properties. The second is OMNIGIBSON, a novel simulation environment that supports these activities via realistic physics simulation and rendering of rigid bodies, deformable bodies, and liquids. Our experiments indicate that the activities in BEHAVIOR-1K are long-horizon…",
+   "citations": 266,
+   "url": "https://arxiv.org/abs/2403.09227",
+   "cited_by": [
+    "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1502.00956",
+   "title": "ORB-SLAM: A Versatile and Accurate Monocular SLAM System",
+   "year": 2015,
+   "authors": "Raúl Mur-Artal, J. Montiel, J. D. Tardós",
+   "abstract": "This paper presents ORB-SLAM, a feature-based monocular simultaneous localization and mapping (SLAM) system that operates in real time, in small and large indoor and outdoor environments. The system is robust to severe motion clutter, allows wide baseline loop closing and relocalization, and includes full automatic initialization. Building on excellent algorithms of recent years, we designed from scratch a novel system that uses the same features for all SLAM tasks: tracking, mapping, relocalization, and loop closing. A survival of the fittest strategy that selects the points and keyframes of the reconstruction leads to excellent robustness and generates a compact and trackable map that…",
+   "citations": 7773,
+   "url": "https://arxiv.org/abs/1502.00956",
+   "cited_by": [
+    "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2204.14198",
+   "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+   "year": 2022,
+   "authors": "Jean-Baptiste Alayrac, J. Donahue, Pauline Luc et al.",
+   "abstract": "Building models that can be rapidly adapted to novel tasks using only a handful of annotated examples is an open challenge for multimodal machine learning research. We introduce Flamingo, a family of Visual Language Models (VLM) with this ability. We propose key architectural innovations to: (i) bridge powerful pretrained vision-only and language-only models, (ii) handle sequences of arbitrarily interleaved visual and textual data, and (iii) seamlessly ingest images or videos as inputs. Thanks to their flexibility, Flamingo models can be trained on large-scale multimodal web corpora containing arbitrarily interleaved text and images, which is key to endow them with in-context few-shot…",
+   "citations": 7460,
+   "url": "https://arxiv.org/abs/2204.14198",
+   "cited_by": [
+    "Demystifying Thinking With Images"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2302.04761",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "year": 2023,
+   "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì et al.",
+   "abstract": "Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for…",
+   "citations": 7408,
+   "url": "https://arxiv.org/abs/2302.04761",
+   "cited_by": [
+    "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1610.06475",
+   "title": "ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras",
+   "year": 2016,
+   "authors": "Raúl Mur-Artal, J. D. Tardós",
+   "abstract": "We present ORB-SLAM2, a complete simultaneous localization and mapping (SLAM) system for monocular, stereo and RGB-D cameras, including map reuse, loop closing, and relocalization capabilities. The system works in real time on standard central processing units in a wide variety of environments from small hand-held indoors sequences, to drones flying in industrial environments and cars driving around a city. Our back-end, based on bundle adjustment with monocular and stereo observations, allows for accurate trajectory estimation with metric scale. Our system includes a lightweight localization mode that leverages visual odometry tracks for unmapped regions and matches with map points that…",
+   "citations": 6879,
+   "url": "https://arxiv.org/abs/1610.06475",
+   "cited_by": [
+    "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1702.04405",
+   "title": "ScanNet: Richly-Annotated 3D Reconstructions of Indoor Scenes",
+   "year": 2017,
+   "authors": "Angela Dai, Angel X. Chang, M. Savva et al.",
+   "abstract": "A key requirement for leveraging supervised deep learning methods is the availability of large, labeled datasets. Unfortunately, in the context of RGB-D scene understanding, very little data is available &#x2013; current datasets cover a small range of scene views and have limited semantic annotations. To address this issue, we introduce ScanNet, an RGB-D video dataset containing 2.5M views in 1513 scenes annotated with 3D camera poses, surface reconstructions, and semantic segmentations. To collect this data, we designed an easy-to-use and scalable RGB-D capture system that includes automated surface reconstruction and crowdsourced semantic annotation. We show that using this data helps…",
+   "citations": 6528,
+   "url": "https://arxiv.org/abs/1702.04405",
+   "cited_by": [
+    "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2410.21276",
+   "title": "GPT-4o System Card",
+   "year": 2024,
+   "authors": "OpenAI Aaron Hurst, A. Lerer, Adam P. Goucher et al.",
+   "abstract": "GPT-4o is an autoregressive omni model that accepts as input any combination of text, audio, image, and video, and generates any combination of text, audio, and image outputs. It's trained end-to-end across text, vision, and audio, meaning all inputs and outputs are processed by the same neural network. GPT-4o can respond to audio inputs in as little as 232 milliseconds, with an average of 320 milliseconds, which is similar to human response time in conversation. It matches GPT-4 Turbo performance on text in English and code, with significant improvement on text in non-English languages, while also being much faster and 50\\% cheaper in the API. GPT-4o is especially better at vision and…",
+   "citations": 5815,
+   "url": "https://arxiv.org/abs/2410.21276",
+   "cited_by": [
+    "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 51,
+  "stories": 10,
+  "videos": 0,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 202
+ }
+}

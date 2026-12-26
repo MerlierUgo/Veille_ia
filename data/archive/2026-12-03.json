@@ -1,0 +1,631 @@
+{
+ "generated_at": "2026-12-03T03:57:05.008293+00:00",
+ "date": "2026-12-03",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "text": "534 points · 131 commentaires",
+    "ref": "news:902bface9520"
+   },
+   {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "text": "598 points · 383 commentaires",
+    "ref": "news:de23576704ff"
+   },
+   {
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "text": "Google's voice models are finally getting the Gemini 4 treatment.",
+    "ref": "news:291160505e8d"
+   },
+   {
+    "title": "Truss: A programming language optimized for agent-written software",
+    "text": "109 points · 77 commentaires",
+    "ref": "news:1620cb5b6d4f"
+   },
+   {
+    "title": "AI adoption is an org design problem",
+    "text": "134 points · 112 commentaires",
+    "ref": "news:8aac28745f51"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "text": "534 points · 131 commentaires",
+    "ref": "news:902bface9520"
+   },
+   {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "text": "598 points · 383 commentaires",
+    "ref": "news:de23576704ff"
+   },
+   {
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "text": "Google's voice models are finally getting the Gemini 4 treatment.",
+    "ref": "news:291160505e8d"
+   },
+   {
+    "title": "Truss: A programming language optimized for agent-written software",
+    "text": "109 points · 77 commentaires",
+    "ref": "news:1620cb5b6d4f"
+   },
+   {
+    "title": "AI adoption is an org design problem",
+    "text": "134 points · 112 commentaires",
+    "ref": "news:8aac28745f51"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "902bface9520",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "source": "Hacker News",
+   "published": "2026-12-02T21:26:00+00:00",
+   "summary": "534 points · 131 commentaires",
+   "image": null,
+   "signal": 534,
+   "discussion": "https://news.ycombinator.com/item?id=50736464",
+   "score": 4.7,
+   "also": [],
+   "ai_summary": "Face aux récents progrès mathématiques assistés par l'IA menaçant la cryptographie asymétrique, le créateur de WireGuard prépare le protocole WireGuard v2 axé sur la cryptographie post-quantique (PQ). En attendant, il recommande l'usage d'une clé pré-partagée (PSK) de 256 bits ou d'échanges de clés PQ combinés via le tunnel existant. Pour les praticiens, cela rappelle la nécessité d'anticiper la migration vers des primitives résistantes aux attaques algorithmiques sur l'infrastructure réseau et les pipelines de données.",
+   "ai_summary_en": "In response to AI-driven mathematical advances threatening asymmetric cryptography, the WireGuard creator announced preliminary work on WireGuard v2 focused on post-quantum (PQ) primitives. As an immediate safeguard, users are advised to use 256-bit pre-shared keys (PSK) or run PQ key exchanges routed through existing tunnels. For practitioners, this underscores the urgency of preparing data pipelines and networking infrastructure for post-quantum security shifts."
+  },
+  {
+   "id": "de23576704ff",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "source": "Hacker News",
+   "published": "2026-12-02T20:28:54+00:00",
+   "summary": "598 points · 383 commentaires",
+   "image": null,
+   "signal": 598,
+   "discussion": "https://news.ycombinator.com/item?id=50735572",
+   "score": 4.75,
+   "also": [],
+   "ai_summary": "Un essai propose d'amender l'idée d'un délai d'attente imposé aux laboratoires d'IA en exigeant le déploiement public d'un modèle pendant au moins 90 jours avant de l'autoriser à servir dans une boucle d'auto-amélioration récursive (RSI). L'auteur soutient que si un modèle est jugé trop risqué pour le public, l'utiliser en R&D interne présente un danger décuplé. Pour les data scientists, ce débat met en lumière l'importance croissante des réglementations sur l'itération autonome des modèles et le contrôle de l'alignement.",
+   "ai_summary_en": "An essay proposes requiring AI labs to deploy models publicly for at least 90 days before allowing them to be used for recursive self-improvement (RSI) in training successors. The author argues that keeping models private while using them for internal R&D is far more dangerous if their safety guardrails are insufficient. For practitioners, this highlights emerging policy proposals around recursive model training and alignment governance."
+  },
+  {
+   "id": "291160505e8d",
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "source": "Ars Technica",
+   "published": "2026-12-02T19:21:36+00:00",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+   "signal": 0,
+   "score": 6.44,
+   "also": [
+    {
+     "source": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ],
+   "discussion": "https://news.ycombinator.com/item?id=50732125",
+   "ai_summary": "Google a présenté Gemini 4 Live et Gemini 4 Live Translate, réduisant la latence de première réponse vocale à 0,39 seconde et celle de traduction à 1,83 seconde sur plus de 70 langues. Le modèle utilise des stratégies d'accusé de réception immédiat pour masquer les appels d'outils plus longs, propose des niveaux de réflexion ajustables et améliore la vision proactive. Pour les ingénieurs IA, ces gains de latence rendent enfin les agents multimodaux et vocaux interactifs exploitables en temps réel dans les applications de production.",
+   "ai_summary_en": "Google announced Gemini 4 Live and Gemini 4 Live Translate, reducing initial voice response latency to 0.39 seconds and translation response to 1.83 seconds across 70+ languages. The model features dynamic thinking levels, proactive vision, and immediate conversational acknowledgments while running tool calls in parallel. For AI practitioners, these latency drops make real-time, production-grade multimodal and voice agent workflows significantly more practical."
+  },
+  {
+   "id": "1620cb5b6d4f",
+   "title": "Truss: A programming language optimized for agent-written software",
+   "url": "https://github.com/finiteloop/truss",
+   "source": "Hacker News",
+   "published": "2026-12-02T18:51:35+00:00",
+   "summary": "109 points · 77 commentaires",
+   "image": null,
+   "signal": 109,
+   "discussion": "https://news.ycombinator.com/item?id=50733838",
+   "score": 4.81,
+   "also": [],
+   "ai_summary": "Bret Taylor a présenté Truss, un prototype de langage de programmation conçu spécifiquement pour le code rédigé par des agents IA plutôt que par des humains. Le langage remplace l'ergonomie d'écriture par une vérification formelle rigoureuse basée sur des contrats et des preuves de conformité pour chaque composant. Pour les praticiens, cela préfigure l'apparition de frameworks et compilateurs dédiés à la génération de code robuste, déplaçant le coût vers le raisonnement et la dépense de tokens en amont.",
+   "ai_summary_en": "Bret Taylor unveiled Truss, a prototype programming language optimized for agent-generated code rather than human developer ergonomics. It prioritizes formal correctness over authoring simplicity, enforcing strict contracts accompanied by verifiable proofs of behavior and memory safety. For practitioners, this signals the emergence of specialized languages and toolchains designed around compute-heavy LLM code generation and automated verification."
+  },
+  {
+   "id": "8aac28745f51",
+   "title": "AI adoption is an org design problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "source": "Hacker News",
+   "published": "2026-12-02T18:22:32+00:00",
+   "summary": "134 points · 112 commentaires",
+   "image": null,
+   "signal": 134,
+   "discussion": "https://news.ycombinator.com/item?id=50733215",
+   "score": 3.45,
+   "also": [],
+   "ai_summary": "L'article analyse les tensions internes liées à l'intégration forcée de l'IA dans les entreprises, illustrées par un conflit récent chez Proton où la direction a imposé des outils d'IA contre l'avis de certains ingénieurs. Il souligne que les approches coercitives et descendantes conduisent souvent à des échecs d'adoption, quel que soit le potentiel réel des outils. Pour les praticiens, cela rappelle que l'efficacité des déploiements de solutions IA dépend autant de la conduite du changement organisationnel que de la performance technique.",
+   "ai_summary_en": "The article analyzes workplace frictions caused by top-down, mandated AI adoption, drawing on recent internal pushback at Proton over replacing manual security workflows with AI. It argues that corporate inertia and coercive management are the primary drivers of failed enterprise AI rollouts. For practitioners, this highlights that operational integration and organizational design are as crucial as technical capabilities for successful AI tooling deployment."
+  },
+  {
+   "id": "9480138cb8b8",
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "source": "Hacker News",
+   "published": "2026-12-02T15:41:51+00:00",
+   "summary": "353 points · 1044 commentaires",
+   "image": null,
+   "signal": 353,
+   "discussion": "https://news.ycombinator.com/item?id=50730556",
+   "score": 4.09,
+   "also": [],
+   "ai_summary": "Nvidia s'est associé à SpaceX pour concevoir Kyber Galaxy, une version compacte de son rack Vera Rubin NVL72 destinée à déployer des datacenters en orbite. Ce système à 72 GPU Rubin et 32 CPU Vera vise à contourner les contraintes terrestres d'énergie et d'espace tout en fournissant de la capacité d'inférence au plus près des satellites d'observation. Pour les data scientists travaillant sur le spatial ou le géospatial, cela ouvre la voie au traitement agentique de données massives directement en orbite.",
+   "ai_summary_en": "Nvidia partnered with SpaceX to launch space-based datacenters using Kyber Galaxy, a compact, space-adapted version of its Vera Rubin NVL72 rack architecture. Containing 72 Rubin GPUs and 32 Vera CPUs, the orbital systems aim to leverage unconstrained solar power while serving terrestrial inference demand and on-satellite edge computing. For practitioners in geospatial and remote sensing, this promises direct, low-latency agentic inference on orbit."
+  },
+  {
+   "id": "5124a3a671b1",
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "source": "Hacker News",
+   "published": "2026-12-02T14:48:05+00:00",
+   "summary": "210 points · 220 commentaires",
+   "image": null,
+   "signal": 210,
+   "discussion": "https://news.ycombinator.com/item?id=50729675",
+   "score": 3.63,
+   "also": [],
+   "ai_summary": "GameMaker a officiellement adopté la charte de contribution IA du moteur Godot pour encadrer l'usage des LLM dans le développement de son code source. La politique exige une supervision humaine intégrale de l'architecture et des revues de code, tout en interdisant le texte généré par IA dans les échanges entre contributeurs. Pour les praticiens open source, cela illustre la normalisation de règles strictes visant à préserver la qualité des codebases face au déluge de contributions automatisées.",
+   "ai_summary_en": "GameMaker adopted Godot's AI contribution guidelines to govern the use of LLMs across its source-available codebase. The policy mandates human oversight for architecture, bug fixing, and reviews, while forbidding AI-generated text in human-to-human communications. For practitioners contributing to open source, this reflects an emerging standard to prevent low-effort automated pull requests and maintain repository quality."
+  },
+  {
+   "id": "13a779a92103",
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "source": "Hacker News",
+   "published": "2026-12-02T14:34:39+00:00",
+   "summary": "471 points · 689 commentaires",
+   "image": null,
+   "signal": 471,
+   "discussion": "https://news.ycombinator.com/item?id=50729515",
+   "score": 4.26,
+   "also": [],
+   "ai_summary": "Le créateur de Mastodon expose ses objections éthiques, environnementales et sociétales relatives aux modèles de langage (LLM). Il dénonce l'entraînement sur des œuvres non consenties, l'empreinte énergétique disproportionnée, la concentration du pouvoir économique chez une poignée d'acteurs et la pollution de l'écosystème informationnel par des données synthétiques peu fiables. Pour un data scientist, cette critique synthétise les risques d'impact externe et de dégradation de la qualité des données d'entraînement web.",
+   "ai_summary_en": "The creator of Mastodon outlines a critique of LLMs, detailing ethical concerns around scraped intellectual property, heavy energy footprints, economic power concentration, and digital information pollution. The piece highlights how unreliable generated content risks drowning out authentic real-world signal. For data scientists, this summarizes common structural concerns regarding synthetic web data degradation and the broader externalities of generative models."
+  },
+  {
+   "id": "a545ac3dd2f0",
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "source": "Hacker News",
+   "published": "2026-12-02T11:52:13+00:00",
+   "summary": "354 points · 273 commentaires",
+   "image": null,
+   "signal": 354,
+   "discussion": "https://news.ycombinator.com/item?id=50727922",
+   "score": 3.9,
+   "also": [],
+   "ai_summary": "L'auteur revisite la « leçon amère » de Sutton, soutenant que les frameworks d'ingénierie complexes (prompting poussé, spec-driven development, usines logicielles d'IA) deviennent obsolètes dès qu'un modèle de fondation plus grand et plus capable émerge. Les benchmarks montrent que des modèles comme Opus ou GPT récents surpassent souvent les agents bardés de contraintes et de règles manuelles. Pour les praticiens, cela conseille d'éviter le sur-développement de wrappers fragiles et de miser sur les capacités natives de raisonnement des modèles.",
+   "ai_summary_en": "The author argues that Sutton's 'bitter lesson' continually renders complex scaffolding—such as spec-driven development, rigid test harnesses, and workflow factories—obsolete as underlying foundation models improve. Benchmarks indicate that newer reasoning models perform better with minimal constraints than with heavily engineered skill pipelines. For practitioners, this warns against over-investing in brittle wrapper frameworks that native model advances inevitably displace."
+  },
+  {
+   "id": "c50262e81591",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "source": "Hacker News",
+   "published": "2026-12-02T08:41:23+00:00",
+   "summary": "568 points · 113 commentaires",
+   "image": null,
+   "signal": 568,
+   "discussion": "https://news.ycombinator.com/item?id=50726701",
+   "score": 4.12,
+   "also": [],
+   "ai_summary": "Google DeepMind a dévoilé CellGemma, un modèle de fondation biologique basé sur Gemma 4 conçu pour prédire la réaction des cellules humaines aux médicaments sur un seul GPU de station de travail. Le modèle utilise un vocabulaire dédié de 20 000 gènes sous forme de « phrases cellulaires » et se concentre uniquement sur les variations d'expression génique spécifiques au traitement. Pour les bio-informaticiens et praticiens IA, cet outil permet un criblage virtuel de thérapies à grande échelle sans dépendre de clusters d'entraînement massifs.",
+   "ai_summary_en": "Google DeepMind introduced CellGemma, a biology foundation model based on Gemma 4 designed to predict human cellular responses to therapeutics directly on a single modern workstation GPU. It uses a dedicated 20,000-token human gene vocabulary to represent cells as 'cell sentences' and focuses exclusively on treatment-specific gene expression shifts. For practitioners in computational biology and bioinformatics, this enables accessible, large-scale virtual drug screening on local hardware."
+  }
+ ],
+ "videos": [
+  {
+   "id": "qDpU-JsDfz4",
+   "title": "DeepMind Just Showed Us What AI Was Made For",
+   "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-02T09:36:15+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg",
+   "views": 148678,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ 🙏 We would like to thank our generous Patreon…",
+   "relevance": 0
+  },
+  {
+   "id": "OMJP67YRNXc",
+   "title": "CellGemma: Simulating how cells respond to drugs",
+   "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+   "channel": "Google DeepMind",
+   "published": "2026-12-01T17:05:42+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+   "views": 111466,
+   "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.02442",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang et al.",
+   "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "pdf": "https://arxiv.org/pdf/2612.02442",
+   "upvotes": 147,
+   "github": "https://github.com/microsoft/FreeHand",
+   "origin": "hf",
+   "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02428",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "authors": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo et al.",
+   "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02428",
+   "pdf": "https://arxiv.org/pdf/2612.02428",
+   "upvotes": 122,
+   "github": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.41901",
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang et al.",
+   "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated…",
+   "published": "2026-11-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.41901",
+   "pdf": "https://arxiv.org/pdf/2611.41901",
+   "upvotes": 90,
+   "github": "https://github.com/microsoft/EnvOpt",
+   "origin": "hf",
+   "ai_summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02431",
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang et al.",
+   "abstract": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets.…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02431",
+   "pdf": "https://arxiv.org/pdf/2612.02431",
+   "upvotes": 65,
+   "github": "https://github.com/microsoft/EvalOpt",
+   "origin": "hf",
+   "ai_summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02356",
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "authors": "Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang et al.",
+   "abstract": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02356",
+   "pdf": "https://arxiv.org/pdf/2612.02356",
+   "upvotes": 58,
+   "github": "https://github.com/uni-medical/Sage-Med-Harness",
+   "origin": "hf",
+   "ai_summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02084",
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "authors": "Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang et al.",
+   "abstract": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02084",
+   "pdf": "https://arxiv.org/pdf/2612.02084",
+   "upvotes": 57,
+   "github": "https://github.com/InternLM/Sage-Interaction",
+   "origin": "hf",
+   "ai_summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.38151",
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "authors": "Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo et al.",
+   "abstract": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.38151",
+   "pdf": "https://arxiv.org/pdf/2611.38151",
+   "upvotes": 50,
+   "github": "https://github.com/Steller-Chen/VideoRSI-code",
+   "origin": "hf",
+   "ai_summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.02452",
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "authors": "Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou et al.",
+   "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up to cross-action training and then loop training, with no reward evaluation or optimization at inference. We further introduce CohereBench and the accompanying CohereData to support consistency…",
+   "published": "2026-12-01T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.02452",
+   "pdf": "https://arxiv.org/pdf/2612.02452",
+   "upvotes": 34,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.39353",
+   "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+   "authors": "Hangui Lin, Yan Shu, Zequn Yang, Xuanming Shang et al.",
+   "abstract": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) during formation, earlier decoder layers retain stronger visual alignment and often outperform the default final layer as state sources; (2) during evolution, cross-step state variation is not required, whereas preserving visual focus improves accuracy even as state diversity decreases; and (3) during readout, task information is retained in latent states yet underutilized for answer prediction, creating a critical bottleneck alongside visual recovery. Guided by these findings, we propose a unified training procedure that combines visually aligned layer selection, visual subspace grounding,…",
+   "published": "2026-11-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.39353",
+   "pdf": "https://arxiv.org/pdf/2611.39353",
+   "upvotes": 33,
+   "github": "https://github.com/Sammy20207109/LIFE-VLR",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.40699",
+   "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+   "authors": "Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang et al.",
+   "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion…",
+   "published": "2026-11-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.40699",
+   "pdf": "https://arxiv.org/pdf/2611.40699",
+   "upvotes": 28,
+   "github": "https://github.com/SHAILAB-IPEC/EZCAM",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03355",
+   "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+   "authors": "Yicheng Tao, Yitian Wang, Haotian Liu, Hongteng Xu",
+   "abstract": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce \\textbf{LatentCommBench}, an evaluation benchmark with targeted mechanism analyses that compares seven representative training-free and learned latent communication methods. Experiments are conducted in two distinct settings: \\textbf{shared-input collaboration} and \\textbf{private-evidence transfer}. Specifically, we report task performance together with end-to-end latency and communication payload, thereby placing accuracy and efficiency under a unified accounting. Under these controlled comparisons, no latent method surpasses the single-model or text-based baselines in average score in either…",
+   "published": "2026-12-02T08:03:36Z",
+   "url": "https://arxiv.org/abs/2612.03355",
+   "pdf": "https://arxiv.org/pdf/2612.03355",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03246",
+   "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
+   "authors": "Jisu Shin, Yuho Lee, Taewon Yun, Seunghwan Bang et al.",
+   "abstract": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long videos using retrieved segments. Existing studies largely focus on retrieval. Yet generation remains challenging even when the ground-truth evidence is retrieved, as visually similar distractors from the same video inevitably come with it. In a controlled Video-RAG setup that always includes the evidence and varies only the number of distractors, single-pass accuracy declines as more chunks are retrieved, while sampling several responses often recovers the correct answer. The correct answer is thus often among the generator's candidates but is not the one it prefers. We propose ANCHOR, an evidence-grounded preference calibration framework that ranks the candidates sampled for the same input by outcome-level correctness and by their grounding in the annotated evidence, and reinforces the higher-ranked ones. On two backbones, ANCHOR consistently improves accuracy under distractors without extra inference cost, and its gains extend to an out-of-distribution benchmark…",
+   "published": "2026-12-02T06:25:53Z",
+   "url": "https://arxiv.org/abs/2612.03246",
+   "pdf": "https://arxiv.org/pdf/2612.03246",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03651",
+   "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+   "authors": "Chi-Chih Chang, Chien-Yu Lin, Yahya Emara, Ziang Song et al.",
+   "abstract": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable prefixes grow, however, limited cache capacity forces evictions and expensive recomputation, making storage efficiency critical. This challenge is further complicated by modern hybrid architectures that maintain recurrent and sliding-window states in addition to KV caches, requiring compression strategies that account for model architecture, workload characteristics, and reconstruction cost. We present AutoCache, an agent-driven framework that automatically discovers compression and reconstruction programs for prefix caches. Given a model, dataset, and accuracy target, AutoCache explores a large combinatorial space of compression techniques to compose effective cache-compression recipes, refine existing methods, and discover data- and model-architecture-specific compression opportunities. On the RULER benchmark with 32K context, AutoCache achieves 291.1x KV-cache compression on…",
+   "published": "2026-12-02T11:32:12Z",
+   "url": "https://arxiv.org/abs/2612.03651",
+   "pdf": "https://arxiv.org/pdf/2612.03651",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03618",
+   "title": "PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval",
+   "authors": "Kun Wang, Yongkang Wong, Zongyao Li, Satoshi Yamazaki et al.",
+   "abstract": "Video moment retrieval aims to localize the specific temporal segment in an untrimmed video described by a natural-language query. While recent multimodal large language models (MLLMs) generate intermediate reasoning steps prior to answering, their training objectives primarily reward the final predicted moment, leaving the reasoning indirectly supervised, hard to control, and weakly coupled to the prediction. To supervise it directly, we turn to learning using privileged information (LUPI), which suggests an ideal teacher: the world model behind the video, which knows why each answer is right and how it would change. In practice, however, real videos rarely support this ideal, as their events are neither precisely observable nor controllable at will. We therefore propose Privileged-Information Learning Over Textual Simulation (PILOT), which trains MLLMs on simulated textual videos rendered from LLM-generated event timelines. Each timeline provides two forms of supervision: (1) knowledge transfer, which supervises the supporting evidence and rewards predictions grounded in the…",
+   "published": "2026-12-02T11:04:22Z",
+   "url": "https://arxiv.org/abs/2612.03618",
+   "pdf": "https://arxiv.org/pdf/2612.03618",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.03586",
+   "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+   "authors": "Ridwan Amure, Precious Sanni",
+   "abstract": "An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token issuance which tools a client may call and never sees the task the user asked for. We bind each call to that task. A trusted issuer signs a per-task passport listing the permitted tools and resources; SemFW, an MCP proxy, rejects any call outside the passport, asks a local model, the inspector, whether the remaining calls serve the task, and sends flagged high-risk calls to an authenticated human. On a fixed corpus, the passport checks stopped every tested scope and resource escalation, and the inspector cut attack success on in-scope misuse from 100% to at most 4.2% while passing 85.3-88.2% of benign calls. Two prior defenses were either too strict or too permissive. In multi-step sessions from the AgentDojo benchmark, the Gemma inspector's false alarms fell from 32.4% to 6.9% once the proxy tracked where destination arguments came from. A model in the Tamarin protocol verifier proves…",
+   "published": "2026-12-02T10:41:49Z",
+   "url": "https://arxiv.org/abs/2612.03586",
+   "pdf": "https://arxiv.org/pdf/2612.03586",
+   "upvotes": 0,
+   "github": "https://github.com/instabaines/semantic-firewall-mcp",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2210.03629",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "year": 2022,
+   "authors": "Shun-Yu Yao, Jeffrey Zhao, Dian Yu et al.",
+   "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional…",
+   "citations": 14767,
+   "url": "https://arxiv.org/abs/2210.03629",
+   "cited_by": [
+    "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2408.08435",
+   "title": "Automated Design of Agentic Systems",
+   "year": 2024,
+   "authors": "Sheng-Ran Hu, Cong Lu, J. Clune",
+   "abstract": "Researchers are investing substantial effort in developing powerful general-purpose agents, wherein Foundation Models are used as modules within agentic systems (e.g. Chain-of-Thought, Self-Reflection, Toolformer). However, the history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions. We describe a newly forming research area, Automated Design of Agentic Systems (ADAS), which aims to automatically create powerful agentic system designs, including inventing novel building blocks and/or combining them in new ways. We further demonstrate that there is an unexplored yet promising approach within ADAS where agents can be defined in code and…",
+   "citations": 581,
+   "url": "https://arxiv.org/abs/2408.08435",
+   "cited_by": [
+    "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2407.16741",
+   "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+   "year": 2024,
+   "authors": "Xingyao Wang, Bo-Xuan Li, Yufan Song et al.",
+   "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation…",
+   "citations": 1468,
+   "url": "https://arxiv.org/abs/2407.16741",
+   "cited_by": [
+    "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.07193",
+   "title": "DINOv2: Learning Robust Visual Features without Supervision",
+   "year": 2023,
+   "authors": "M. Oquab, Timothée Darcet, Théo Moutakanni et al.",
+   "abstract": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enough curated data from diverse sources. We revisit existing approaches and combine different techniques to scale our pretraining in terms of data and model size. Most of the technical contributions aim…",
+   "citations": 12999,
+   "url": "https://arxiv.org/abs/2304.07193",
+   "cited_by": [
+    "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2104.14294",
+   "title": "Emerging Properties in Self-Supervised Vision Transformers",
+   "year": 2021,
+   "authors": "Mathilde Caron, Hugo Touvron, Ishan Misra et al.",
+   "abstract": "In this paper, we question if self-supervised learning provides new properties to Vision Transformer (ViT) [16] that stand out compared to convolutional networks (convnets). Beyond the fact that adapting self-supervised methods to this architecture works particularly well, we make the following observations: first, self-supervised ViT features contain explicit information about the semantic segmentation of an image, which does not emerge as clearly with supervised ViTs, nor with convnets. Second, these features are also excellent k-NN classifiers, reaching 78.3% top-1 on ImageNet with a small ViT. Our study also underlines the importance of momentum encoder [26], multi-crop training [9],…",
+   "citations": 11331,
+   "url": "https://arxiv.org/abs/2104.14294",
+   "cited_by": [
+    "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2309.06180",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "year": 2023,
+   "authors": "Woosuk Kwon, Zhuo-Han Li, Si-Yuan Zhuang et al.",
+   "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within…",
+   "citations": 10785,
+   "url": "https://arxiv.org/abs/2309.06180",
+   "cited_by": [
+    "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1904.09675",
+   "title": "BERTScore: Evaluating Text Generation with BERT",
+   "year": 2019,
+   "authors": "Tianyi Zhang, Varsha Kishore, Felix Wu et al.",
+   "abstract": "We propose BERTScore, an automatic evaluation metric for text generation. Analogously to common metrics, BERTScore computes a similarity score for each token in the candidate sentence with each token in the reference sentence. However, instead of exact matches, we compute token similarity using contextual embeddings. We evaluate using the outputs of 363 machine translation and image captioning systems. BERTScore correlates better with human judgments and provides stronger model selection performance than existing metrics. Finally, we use an adversarial paraphrase detection task to show that BERTScore is more robust to challenging examples when compared to existing metrics.",
+   "citations": 10520,
+   "url": "https://arxiv.org/abs/1904.09675",
+   "cited_by": [
+    "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2212.04356",
+   "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "year": 2022,
+   "authors": "A. Radford, Jong Wook Kim, Tao Xu et al.",
+   "abstract": "We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. When scaled to 680,000 hours of multilingual and multitask supervision, the resulting models generalize well to standard benchmarks and are often competitive with prior fully supervised results but in a zero-shot transfer setting without the need for any fine-tuning. When compared to humans, the models approach their accuracy and robustness. We are releasing models and inference code to serve as a foundation for further work on robust speech processing.",
+   "citations": 9859,
+   "url": "https://arxiv.org/abs/2212.04356",
+   "cited_by": [
+    "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 38,
+  "stories": 10,
+  "videos": 2,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 319
+ }
+}

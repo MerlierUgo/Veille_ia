@@ -1,0 +1,622 @@
+{
+ "generated_at": "2026-12-23T11:33:55.875233+00:00",
+ "date": "2026-12-23",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "text": "270 points · 93 commentaires",
+    "ref": "news:1dbe473a8056"
+   },
+   {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "text": "152 points · 115 commentaires",
+    "ref": "news:921f33a44e66"
+   },
+   {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "text": "566 points · 61 commentaires",
+    "ref": "news:1f2a872a86ba"
+   },
+   {
+    "title": "Google got Gemini back to the frontier",
+    "text": "433 points · 213 commentaires",
+    "ref": "news:5bc965fbf3e5"
+   },
+   {
+    "title": "I do not consent to be governed by AI corporations",
+    "text": "454 points · 226 commentaires",
+    "ref": "news:9013f2b20586"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "text": "270 points · 93 commentaires",
+    "ref": "news:1dbe473a8056"
+   },
+   {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "text": "152 points · 115 commentaires",
+    "ref": "news:921f33a44e66"
+   },
+   {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "text": "566 points · 61 commentaires",
+    "ref": "news:1f2a872a86ba"
+   },
+   {
+    "title": "Google got Gemini back to the frontier",
+    "text": "433 points · 213 commentaires",
+    "ref": "news:5bc965fbf3e5"
+   },
+   {
+    "title": "I do not consent to be governed by AI corporations",
+    "text": "454 points · 226 commentaires",
+    "ref": "news:9013f2b20586"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "1dbe473a8056",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "source": "Hacker News",
+   "published": "2026-12-23T08:07:08+00:00",
+   "summary": "270 points · 93 commentaires",
+   "image": null,
+   "signal": 270,
+   "discussion": "https://news.ycombinator.com/item?id=51019938",
+   "score": 4.31,
+   "also": []
+  },
+  {
+   "id": "921f33a44e66",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "Hacker News",
+   "published": "2026-12-23T06:40:37+00:00",
+   "summary": "152 points · 115 commentaires",
+   "image": null,
+   "signal": 152,
+   "discussion": "https://news.ycombinator.com/item?id=51019266",
+   "score": 5.28,
+   "also": []
+  },
+  {
+   "id": "1f2a872a86ba",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "published": "2026-12-23T00:28:03+00:00",
+   "summary": "566 points · 61 commentaires",
+   "image": null,
+   "signal": 566,
+   "discussion": "https://news.ycombinator.com/item?id=51016411",
+   "score": 4.52,
+   "also": []
+  },
+  {
+   "id": "5bc965fbf3e5",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "Hacker News",
+   "published": "2026-12-22T19:47:35+00:00",
+   "summary": "433 points · 213 commentaires",
+   "image": null,
+   "signal": 433,
+   "discussion": "https://news.ycombinator.com/item?id=51012173",
+   "score": 4.07,
+   "also": []
+  },
+  {
+   "id": "9013f2b20586",
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "Hacker News",
+   "published": "2026-12-22T19:28:08+00:00",
+   "summary": "454 points · 226 commentaires",
+   "image": null,
+   "signal": 454,
+   "discussion": "https://news.ycombinator.com/item?id=51011848",
+   "score": 4.09,
+   "also": []
+  },
+  {
+   "id": "a3020c32e904",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "source": "Hacker News",
+   "published": "2026-12-22T18:13:58+00:00",
+   "summary": "507 points · 513 commentaires",
+   "image": null,
+   "signal": 507,
+   "discussion": "https://news.ycombinator.com/item?id=51010756",
+   "score": 4.12,
+   "also": []
+  },
+  {
+   "id": "3497d17adf44",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "source": "Hacker News",
+   "published": "2026-12-22T17:56:45+00:00",
+   "summary": "235 points · 93 commentaires",
+   "image": null,
+   "signal": 235,
+   "discussion": "https://news.ycombinator.com/item?id=51010508",
+   "score": 4.99,
+   "also": []
+  },
+  {
+   "id": "817f3317d116",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Hacker News",
+   "published": "2026-12-22T17:21:32+00:00",
+   "summary": "652 points · 273 commentaires",
+   "image": null,
+   "signal": 652,
+   "discussion": "https://news.ycombinator.com/item?id=51009951",
+   "score": 4.28,
+   "also": []
+  },
+  {
+   "id": "5ac4b853eee3",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Hacker News",
+   "published": "2026-12-22T15:58:09+00:00",
+   "summary": "1511 points · 310 commentaires",
+   "image": null,
+   "signal": 1511,
+   "discussion": "https://news.ycombinator.com/item?id=51008586",
+   "score": 4.88,
+   "also": []
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "image": null,
+   "signal": 0,
+   "score": 5.27,
+   "also": [
+    {
+     "source": "Hacker News",
+     "url": "https://openai.com/index/openai-safety-cases-update/"
+    }
+   ],
+   "discussion": "https://news.ycombinator.com/item?id=51015090"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VkgAyJrsYdA",
+   "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+   "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+   "channel": "Yannic Kilcher",
+   "published": "2026-12-22T20:26:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+   "views": 12871,
+   "description": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of…",
+   "relevance": 0
+  },
+  {
+   "id": "DUvM458rSL4",
+   "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-22T17:09:08+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+   "views": 77478,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.34628",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "authors": "Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo et al.",
+   "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "pdf": "https://arxiv.org/pdf/2612.34628",
+   "upvotes": 199,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18102",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "authors": "Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang et al.",
+   "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "pdf": "https://arxiv.org/pdf/2612.18102",
+   "upvotes": 168,
+   "github": "https://github.com/cyberplayground-bench/cyberplayground",
+   "origin": "hf",
+   "ai_summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.33656",
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "authors": "Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev",
+   "abstract": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive…",
+   "published": "2026-12-20T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.33656",
+   "pdf": "https://arxiv.org/pdf/2612.33656",
+   "upvotes": 94,
+   "github": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+   "origin": "hf",
+   "ai_summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.36899",
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "authors": "DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma et al.",
+   "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We…",
+   "published": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "pdf": "https://arxiv.org/pdf/2612.36899",
+   "upvotes": 87,
+   "github": "https://github.com/AMAP-ML/WorkX",
+   "origin": "hf",
+   "ai_summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35514",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
+   "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "pdf": "https://arxiv.org/pdf/2612.35514",
+   "upvotes": 74,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35593",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong et al.",
+   "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35593",
+   "pdf": "https://arxiv.org/pdf/2612.35593",
+   "upvotes": 73,
+   "github": "https://github.com/MiG-NJU/MiniSkydive",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.34550",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "authors": "The Ichnia Project Team",
+   "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34550",
+   "pdf": "https://arxiv.org/pdf/2612.34550",
+   "upvotes": 51,
+   "github": "https://github.com/AQ-MedAI/Ichnia",
+   "origin": "hf",
+   "ai_summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.30173",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "authors": "Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin et al.",
+   "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from…",
+   "published": "2026-12-18T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "pdf": "https://arxiv.org/pdf/2612.30173",
+   "upvotes": 46,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.34577",
+   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "authors": "Yuheng Liu, Yuelin Xin, Baihan Yang, Chen Wang et al.",
+   "abstract": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34577",
+   "pdf": "https://arxiv.org/pdf/2612.34577",
+   "upvotes": 44,
+   "github": "https://github.com/lllab-org/llscenes",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.35234",
+   "title": "Keep Moving, Robot",
+   "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen et al.",
+   "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35234",
+   "pdf": "https://arxiv.org/pdf/2612.35234",
+   "upvotes": 43,
+   "github": "https://github.com/SuhZhang/AsyncRUA",
+   "origin": "hf",
+   "ai_summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37545",
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas et al.",
+   "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy,…",
+   "published": "2026-12-22T17:32:39Z",
+   "url": "https://arxiv.org/abs/2612.37545",
+   "pdf": "https://arxiv.org/pdf/2612.37545",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG"
+   ],
+   "relevance": 5,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37651",
+   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+   "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li et al.",
+   "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and…",
+   "published": "2026-12-22T18:21:19Z",
+   "url": "https://arxiv.org/abs/2612.37651",
+   "pdf": "https://arxiv.org/pdf/2612.37651",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG",
+    "cs.SE"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37097",
+   "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+   "authors": "Zhengyi Lu, Aswini Sivakumar, Yao Qiang",
+   "abstract": "Multimodal large language models still struggle with spatial reasoning from video, most of all with direction. Existing video-based models typically reprocess frames for each query. Models that read world-frame scene descriptions must transform coordinates into the query's reference frame themselves, often confusing left and right. We propose RayCode, a training-free agent that leverages the representation passed from perception to reasoning. Perception builds a Ray World once per scene, encoding each detected object as a ray in the coordinate frame of its own viewpoint. For each query, a general-purpose LLM reads a compact ray record and calls calibrated ray tools to compute directions, distances, sizes, and spatial ordering in the query's reference frame, without accessing images or world coordinates. Compared with the same model processing video frames directly, RayCode gains 5.5 points on VSI-Bench and 10.0 points on STI-Bench while using fewer than half as many input tokens, with a particularly notable gain of 29.1 points on relative-direction tasks.",
+   "published": "2026-12-22T13:58:37Z",
+   "url": "https://arxiv.org/abs/2612.37097",
+   "pdf": "https://arxiv.org/pdf/2612.37097",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37607",
+   "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+   "authors": "Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu et al.",
+   "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring both receiver time to first token (TTFT) and memory below dense prefill. AttuneKV forwards only the first receiver-side token after the message, before any recomputation. Its layerwise attention ranks message positions for recomputation, while the attention-output change induced by removing each entry ranks positions for retention. The same observation supports both decisions without forwarding the incoming message positions for selection or maintaining a persistent KV reference pool. At 12,288…",
+   "published": "2026-12-22T18:01:23Z",
+   "url": "https://arxiv.org/abs/2612.37607",
+   "pdf": "https://arxiv.org/pdf/2612.37607",
+   "upvotes": 0,
+   "github": "https://github.com/hungchun0201/attunekv-release",
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37536",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "authors": "Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu et al.",
+   "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the…",
+   "published": "2026-12-22T17:26:59Z",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "pdf": "https://arxiv.org/pdf/2612.37536",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2307.15818",
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "year": 2023,
+   "authors": "Anthony Brohan, Noah Brown, Justice Carbajal et al.",
+   "abstract": "We study how vision-language models trained on Internet-scale data can be incorporated directly into end-to-end robotic control to boost generalization and enable emergent semantic reasoning. Our goal is to enable a single end-to-end trained model to both learn to map robot observations to actions and enjoy the benefits of large-scale pretraining on language and vision-language data from the web. To this end, we propose to co-fine-tune state-of-the-art vision-language models on both robotic trajectory data and Internet-scale vision-language tasks, such as visual question answering. In contrast to other approaches, we propose a simple, general recipe to achieve this goal: in order to fit…",
+   "citations": 6060,
+   "url": "https://arxiv.org/abs/2307.15818",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2209.07753",
+   "title": "Code as Policies: Language Model Programs for Embodied Control",
+   "year": 2022,
+   "authors": "Jacky Liang, Wen-Long Huang, F. Xia et al.",
+   "abstract": "Large language models (LLMs) trained on code-completion have been shown to be capable of synthesizing simple Python programs from docstrings [1]. We find that these code-writing LLMs can be re-purposed to write robot policy code, given natural language commands. Specifically, policy code can express functions or feedback loops that process perception outputs (e.g., from object detectors [2], [3]) and parameterize control primitive APIs. When provided as input several example language commands (formatted as comments) followed by corresponding policy code (via few-shot prompting), LLMs can take in new commands and autonomously re-compose API calls to generate new policy code respectively. By…",
+   "citations": 2777,
+   "url": "https://arxiv.org/abs/2209.07753",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2207.05608",
+   "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+   "year": 2022,
+   "authors": "Wen-Long Huang, F. Xia, Ted Xiao et al.",
+   "abstract": "Recent works have shown how the reasoning capabilities of Large Language Models (LLMs) can be applied to domains beyond natural language processing, such as planning and interaction for robots. These embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. LLMs planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. In this work, we investigate to what extent LLMs used in such embodied contexts can reason over…",
+   "citations": 2074,
+   "url": "https://arxiv.org/abs/2207.05608",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2303.04137",
+   "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+   "year": 2023,
+   "authors": "Cheng Chi, Zhen-Jia Xu, Si-Yuan Feng et al.",
+   "abstract": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot’s visuomotor policy as a conditional denoising diffusion process. We benchmark Diffusion Policy across 15 different tasks from 4 different robot manipulation benchmarks and find that it consistently outperforms existing state-of-the-art robot learning methods with an average improvement of 46.9%. Diffusion Policy learns the gradient of the action-distribution score function and iteratively optimizes with respect to this gradient field during inference via a series of stochastic Langevin dynamics steps. We find that the diffusion formulation yields powerful advantages when used for robot…",
+   "citations": 6112,
+   "url": "https://arxiv.org/abs/2303.04137",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.09246",
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "year": 2024,
+   "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti et al.",
+   "abstract": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on…",
+   "citations": 5406,
+   "url": "https://arxiv.org/abs/2406.09246",
+   "cited_by": [
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2204.01691",
+   "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+   "year": 2022,
+   "authors": "Brian Ichter, Anthony Brohan, Yevgen Chebotar et al.",
+   "abstract": "Large language models can encode a wealth of semantic knowledge about the world. Such knowledge could be extremely useful to robots aiming to act upon high-level, temporally extended instructions expressed in natural language. However, a significant weakness of language models is that they lack real-world experience, which makes it difficult to leverage them for decision making within a given embodiment. For example, asking a language model to describe how to clean a spill might result in a reasonable narrative, but it may not be applicable to a particular agent, such as a robot, that needs to perform this task in a particular environment. We propose to provide real-world grounding by means…",
+   "citations": 4653,
+   "url": "https://arxiv.org/abs/2204.01691",
+   "cited_by": [
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.13705",
+   "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+   "year": 2023,
+   "authors": "Tony Zhao, Vikash Kumar, S. Levine et al.",
+   "abstract": "Fine manipulation tasks, such as threading cable ties or slotting a battery, are notoriously difficult for robots because they require precision, careful coordination of contact forces, and closed-loop visual feedback. Performing these tasks typically requires high-end robots, accurate sensors, or careful calibration, which can be expensive and difficult to set up. Can learning enable low-cost and imprecise hardware to perform these fine manipulation tasks? We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface. Imitation learning, however, presents its own challenges, particularly in…",
+   "citations": 3538,
+   "url": "https://arxiv.org/abs/2304.13705",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "Keep Moving, Robot"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2305.16291",
+   "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+   "year": 2023,
+   "authors": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang et al.",
+   "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are…",
+   "citations": 3308,
+   "url": "https://arxiv.org/abs/2305.16291",
+   "cited_by": [
+    "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 42,
+  "stories": 10,
+  "videos": 2,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 219
+ }
+}

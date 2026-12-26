@@ -1,0 +1,625 @@
+{
+ "generated_at": "2026-12-14T20:59:21.417350+00:00",
+ "date": "2026-12-14",
+ "tldr": {
+  "headline": "Entre le déploiement grand public des agents de Google et la montée en puissance de la génération pilotée par le code, les applications concrètes de l'IA s'affinent.",
+  "points": [
+   {
+    "title": "Google lance son agent Gemini",
+    "text": "Google déploie son nouvel agent Gemini auprès des utilisateurs aux États-Unis, au Canada, en Australie et en Corée du Sud. Ce nouvel outil se positionne en concurrence directe avec des solutions comme Muse et Instinct.",
+    "ref": "news:9c625edf745d"
+   },
+   {
+    "title": "LingSante-3.1-flash : un MoE médical ouvert",
+    "text": "Ce modèle ouvert en mélange d'experts (MoE) cumule 560 milliards de paramètres totaux pour 25 milliards de paramètres actifs par jeton. Il est spécifiquement entraîné pour le raisonnement clinique et l'analyse de preuves médicales évolutives tout en conservant ses capacités généralistes.",
+    "ref": "paper:2612.16318"
+   },
+   {
+    "title": "La programmation au service de la 3D",
+    "text": "Pour remédier au manque de structure éditable des maillages et champs de radiance génératifs, ce travail formalise le concept de « 3D coding ». Le contenu spatial et dynamique y est représenté sous forme de programmes exécutables directement exploitables pour la simulation et la fabrication.",
+    "ref": "paper:2612.17181"
+   },
+   {
+    "title": "PyRUA-Coder : agents robotiques via le code",
+    "text": "Ce projet cherche à concilier exécution en temps réel et généralisation en environnement ouvert pour les agents robotiques. Les auteurs montrent que le passage à des représentations d'actions sous forme de code permet de s'affranchir des limites du raisonnement textuel et des commandes d'effecteurs classiques.",
+    "ref": "paper:2612.17172"
+   },
+   {
+    "title": "Comprendre les connaissances latentes des modèles fondation",
+    "text": "Une étude se penche sur le décalage entre les connaissances acquises par les grands modèles et ce qu'ils expriment concrètement. Les chercheurs analysent pourquoi une reformulation peut bloquer le rappel d'un fait ou comment un modèle peut résoudre une tâche visuelle sans réellement exploiter l'image fournie.",
+    "ref": "paper:2612.17246"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "From Google's Gemini agent rollout to code-driven representations, AI focuses on actionable and structured execution.",
+  "points": [
+   {
+    "title": "Google rolls out Gemini agent",
+    "text": "Google has begun rolling out its new Gemini agent to users across the U.S., Canada, Australia, and South Korea. The tool enters direct competition with existing agents such as Muse and Instinct.",
+    "ref": "news:9c625edf745d"
+   },
+   {
+    "title": "LingSante-3.1-flash: Open medical MoE",
+    "text": "This open-weight mixture-of-experts model features 560B total parameters with 25B activated per token. It is tailored to clinical reasoning and evolving healthcare workflows while maintaining strong general performance.",
+    "ref": "paper:2612.16318"
+   },
+   {
+    "title": "3D coding for structured generation",
+    "text": "To address the lack of editable structures in generative meshes and radiance fields, this survey formalizes 3D coding. It represents spatial and dynamic content as executable programs that standard software can turn into geometry, physics, and behavior.",
+    "ref": "paper:2612.17181"
+   },
+   {
+    "title": "PyRUA-Coder: Code representations for robots",
+    "text": "This paper tackles both real-time execution and open-world generalization in autonomous robot agents. By using code-based action representations instead of text reasoning or traditional end-effector commands, it streamlines agent control.",
+    "ref": "paper:2612.17172"
+   },
+   {
+    "title": "Understanding latent knowledge in foundation models",
+    "text": "A new paper investigates the gap between knowledge acquired by foundation models and their ability to reliably express it. It explores issues such as factual recall failures caused by query rephrasing and visual tasks solved without inspecting the input image.",
+    "ref": "paper:2612.17246"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "b9456b2e0643",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "source": "Hacker News",
+   "published": "2026-12-14T17:12:31+00:00",
+   "summary": "240 points · 127 commentaires",
+   "image": null,
+   "signal": 240,
+   "discussion": "https://news.ycombinator.com/item?id=50893169",
+   "score": 5.7,
+   "also": [],
+   "ai_summary": "Google a présenté son nouvel agent Gemini, qui centralise les requêtes, la planification et l'exécution de tâches en arrière-plan au sein d'une conversation continue connectée aux services Google. L'outil peut agir de manière proactive à partir des données de Workspace, comme Gmail et Calendar, tout en acceptant des flux multimodaux via la caméra ou l'écran. Pour les praticiens, cela illustre le déploiement à grande échelle d'architectures agentiques asynchrones capables d'interagir nativement avec des applications tierces.",
+   "ai_summary_en": "Google introduced its new Gemini agent, which consolidates queries, planning, and background task execution into a single continuous conversation connected to Google services. The tool operates proactively using Workspace data like Gmail and Calendar while accepting multimodal camera and screen feeds. For practitioners, this illustrates the production deployment of asynchronous agentic workflows natively integrated with core productivity apps."
+  },
+  {
+   "id": "9c625edf745d",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "TechCrunch",
+   "published": "2026-12-14T17:00:00+00:00",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "image": null,
+   "signal": 0,
+   "score": 1.3,
+   "also": [],
+   "ai_summary": "Google déploie un nouvel agent Gemini doté d'une mémoire contextuelle persistante dans un fil de discussion unique, capable d'effectuer des tâches complexes telles que passer des appels téléphoniques et commander des produits via le protocole UCP. La fonctionnalité Gemini Live s'enrichit également d'analyses vidéo en temps réel pour l'inventaire ou le commerce dans plus de 70 langues. Pour un data scientist, cette annonce met en avant la convergence des modèles de voix en temps réel et des protocoles d'action standardisés au sein des systèmes agentiques.",
+   "ai_summary_en": "Google is rolling out a new Gemini agent with persistent context in a single thread, capable of executing complex external actions such as phone calls and product orders via the Universal Commerce Protocol (UCP). Gemini Live is also gaining real-time video analysis capabilities for inventory and retail tasks across 70+ languages. For data scientists, this highlights the convergence of real-time voice models and standardized tool-use protocols in agentic architectures."
+  },
+  {
+   "id": "25173f5158b6",
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "source": "Hacker News",
+   "published": "2026-12-14T16:45:03+00:00",
+   "summary": "76 points · 49 commentaires",
+   "image": null,
+   "signal": 76,
+   "discussion": "https://news.ycombinator.com/item?id=50892628",
+   "score": 4.77,
+   "also": [],
+   "ai_summary": "Une étude menée sur plus de 300 000 vétérans du Vietnam montre que l'exposition à l'Agent Orange est corrélée à une hausse d'environ 30 % des risques de développer des syndromes myélodysplasiques. Ces résultats renforcent les observations antérieures reliant cet herbicide à des anomalies génétiques et à des hémopathies malignes plus sévères. Pour les praticiens de la data en santé, ces travaux illustrent la robustesse de l'analyse observationnelle sur de très grandes cohortes épidémiologiques après ajustement des variables confondantes.",
+   "ai_summary_en": "A study of over 300,000 Vietnam veterans demonstrates that Agent Orange exposure is associated with an approximately 30% increase in the odds of developing myelodysplastic syndromes. These findings reinforce prior evidence linking the herbicide to specific genetic mutations and higher disease severity. For healthcare data scientists, this study exemplifies the power of observational analysis on large-scale epidemiological cohorts after adjusting for confounding factors."
+  },
+  {
+   "id": "6811c85ccd44",
+   "title": "Tell Congress: No ID Checks for Open Models",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "source": "Hacker News",
+   "published": "2026-12-14T16:32:17+00:00",
+   "summary": "240 points · 38 commentaires",
+   "image": null,
+   "signal": 240,
+   "discussion": "https://news.ycombinator.com/item?id=50892409",
+   "score": 4.17,
+   "also": [],
+   "ai_summary": "Une proposition de loi américaine, le TRACE Act, vise à imposer la collecte de données d'identité pour le téléchargement et le téléversement de modèles open source provenant de juridictions étrangères désignées, ainsi que de leurs dérivés. Les obligations couvriraient les modèles affinés, fusionnés ou quantifiés, et obligeraient les plateformes d'hébergement à enregistrer ces transactions. Pour les praticiens, cela soulève d'importantes contraintes de conformité et des risques de restriction d'accès aux poids ouverts et aux déclinaisons communautaires.",
+   "ai_summary_en": "A proposed US bill, the TRACE Act, aims to mandate identity verification for uploading and downloading open AI models originating from designated foreign entities, including their derivative works. The requirement would extend to fine-tuned, merged, or quantized models, requiring hosts to maintain access records. For practitioners, this introduces potential compliance hurdles and risks restricting access to open model weights and downstream community adaptations."
+  },
+  {
+   "id": "97f25e66a3f9",
+   "title": "Force People to Form Models",
+   "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+   "source": "Hacker News",
+   "published": "2026-12-14T15:00:08+00:00",
+   "summary": "63 points · 28 commentaires",
+   "image": null,
+   "signal": 63,
+   "discussion": "https://news.ycombinator.com/item?id=50890881",
+   "score": 3.03,
+   "also": [],
+   "ai_summary": "Cet article traite de l'incitation ou de l'obligation faite aux individus de concevoir et structurer des modèles.",
+   "ai_summary_en": "This article discusses the concept of compelling or encouraging individuals to formulate models."
+  },
+  {
+   "id": "b0864f3f4110",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "source": "Hacker News",
+   "published": "2026-12-14T14:50:12+00:00",
+   "summary": "437 points · 545 commentaires",
+   "image": null,
+   "signal": 437,
+   "discussion": "https://news.ycombinator.com/item?id=50890747",
+   "score": 4.56,
+   "also": [],
+   "ai_summary": "Un utilisateur de Hacker News partage son anxiété face aux avancées rapides de l'IA et aux risques perçus d'obsolescence massive des emplois de bureau. Le message souligne la difficulté de dissocier les effets d'annonce spéculatifs des gains de productivité réels des modèles actuels. Pour les data scientists, ce débat reflète l'impact psychologique et les questionnements professionnels suscités par la trajectoire d'automatisation des métiers techniques.",
+   "ai_summary_en": "A Hacker News user shares feelings of anxiety regarding rapid AI advancements and the perceived risk of widespread white-collar job obsolescence. The post highlights the difficulty of separating marketing hype from real-world model capabilities. For data scientists, this thread reflects the ongoing professional and psychological debate surrounding the automation of technical roles."
+  },
+  {
+   "id": "cbcbf5576f1b",
+   "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+   "source": "Hacker News",
+   "published": "2026-12-14T12:20:10+00:00",
+   "summary": "64 points · 46 commentaires",
+   "image": null,
+   "signal": 64,
+   "discussion": "https://news.ycombinator.com/item?id=50888828",
+   "score": 2.91,
+   "also": [],
+   "ai_summary": "Des chercheurs de Harvard ont conçu « Radio Ga Ga », un appareil matériel sans écran utilisant des potentiomètres analogiques, du e-ink et des jetons NFC pour diffuser des flux audio générés par IA. Le système repose sur un Raspberry Pi 5 orchestrant l'API de Claude pour les scripts, ElevenLabs pour la synthèse vocale et Deepgram pour la transcription en temps réel. Pour les praticiens, cela montre une application concrète de pipelines multimodaux asynchrones déployés sur du matériel edge pour créer des interfaces physiques sans écran.",
+   "ai_summary_en": "Harvard researchers created 'Radio Ga Ga,' a screenless physical device using analog dials, e-ink, and NFC tokens to deliver AI-generated live audio streams. Powered by a Raspberry Pi 5, the architecture coordinates the Claude API for scripting, ElevenLabs for voice synthesis, and Deepgram for real-time transcription. For practitioners, this demonstrates how asynchronous multimodal pipelines can be deployed on edge hardware to power screen-free physical interfaces."
+  },
+  {
+   "id": "e7d93eb0202b",
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "source": "Hacker News",
+   "published": "2026-12-14T11:52:31+00:00",
+   "summary": "1538 points · 236 commentaires",
+   "image": null,
+   "signal": 1538,
+   "discussion": "https://news.ycombinator.com/item?id=50888574",
+   "score": 6.92,
+   "also": [],
+   "ai_summary": "Un contributeur rapporte que des défaillances récurrentes sur GitHub Sponsors bloquent le versement de fonds aux développeurs open source pendant plusieurs mois, nécessitant des réclamations manuelles. L'auteur signale plusieurs milliers de dollars retenus sans explication proactive malgré les conditions d'utilisation de la plateforme. Pour les développeurs et data scientists dépendant du mécénat logiciel, cela met en évidence les vulnérabilités de trésorerie liées aux plateformes de rétribution centralisées.",
+   "ai_summary_en": "A contributor reports that persistent bugs in GitHub Sponsors have withheld payouts to open-source developers for months, requiring manual support interventions to release funds. The author identifies thousands of unpaid dollars despite established terms of service. For open-source developers and data scientists relying on community funding, this underscores the cash-flow and operational risks of centralized sponsorship platforms."
+  },
+  {
+   "id": "1a4e79a5012f",
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "source": "Hacker News",
+   "published": "2026-12-14T01:37:28+00:00",
+   "summary": "563 points · 772 commentaires",
+   "image": null,
+   "signal": 563,
+   "discussion": "https://news.ycombinator.com/item?id=50883914",
+   "score": 4.1,
+   "also": [],
+   "ai_summary": "D'après ce titre, les jeunes spectateurs se désintéresseraient progressivement des contenus créés par intelligence artificielle.",
+   "ai_summary_en": "According to this headline, young audiences are losing interest in AI-generated content."
+  },
+  {
+   "id": "b4412a361374",
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "source": "Hacker News",
+   "published": "2026-12-13T23:31:19+00:00",
+   "summary": "593 points · 155 commentaires",
+   "image": null,
+   "signal": 593,
+   "discussion": "https://news.ycombinator.com/item?id=50882876",
+   "score": 5.54,
+   "also": [],
+   "ai_summary": "Le directeur de l'ingénierie et responsable de la documentation chez Canonical annonce son départ après cinq ans pour se consacrer au soutien de l'open source en Namibie. L'auteur revient sur la croissance de son équipe, passée de 4 à 40 personnes, et sur l'intégration réussie de rédacteurs techniques au sein des cycles de développement logiciel. Pour les ingénieurs logiciels, ce retour d'expérience met en valeur le rôle stratégique de la documentation structurée dans la réussite des projets complexes.",
+   "ai_summary_en": "Canonical's director of engineering and head of documentation announced his departure after five years to support open-source software in Namibia. The author recounts expanding the team from 4 to 40 members and embedding technical writers into engineering workflows. For software practitioners, this account underscores the strategic importance of well-structured documentation in large-scale engineering organizations."
+  }
+ ],
+ "videos": [
+  {
+   "id": "pcAHBLaR3jY",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-14T08:23:10+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+   "views": 141548,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.16318",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "authors": "LingSante Team",
+   "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "pdf": "https://arxiv.org/pdf/2612.16318",
+   "upvotes": 126,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17181",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu et al.",
+   "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17181",
+   "pdf": "https://arxiv.org/pdf/2612.17181",
+   "upvotes": 106,
+   "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "origin": "hf",
+   "ai_summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17172",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang et al.",
+   "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "pdf": "https://arxiv.org/pdf/2612.17172",
+   "upvotes": 98,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.14777",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "authors": "Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen et al.",
+   "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.14777",
+   "pdf": "https://arxiv.org/pdf/2612.14777",
+   "upvotes": 95,
+   "github": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17246",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "authors": "Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui et al.",
+   "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17246",
+   "pdf": "https://arxiv.org/pdf/2612.17246",
+   "upvotes": 90,
+   "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+   "origin": "hf",
+   "ai_summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15631",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan et al.",
+   "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer…",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "pdf": "https://arxiv.org/pdf/2612.15631",
+   "upvotes": 79,
+   "github": "https://github.com/QwenLM/Qwen-SVG",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17072",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang et al.",
+   "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "pdf": "https://arxiv.org/pdf/2612.17072",
+   "upvotes": 65,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang et al.",
+   "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "pdf": "https://arxiv.org/pdf/2612.18627",
+   "upvotes": 51,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.15910",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": "Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang",
+   "abstract": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
+   "published": "2026-12-09T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.15910",
+   "pdf": "https://arxiv.org/pdf/2612.15910",
+   "upvotes": 45,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17346",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong et al.",
+   "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17346",
+   "pdf": "https://arxiv.org/pdf/2612.17346",
+   "upvotes": 43,
+   "github": "https://github.com/Hongyang-Du/code_as_pixels",
+   "origin": "hf",
+   "ai_summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18954",
+   "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+   "authors": "Ilia Mahrooghi, Emmanuel Abbe, Antoine Bosselut",
+   "abstract": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent…",
+   "published": "2026-12-11T18:20:30Z",
+   "url": "https://arxiv.org/abs/2612.18954",
+   "pdf": "https://arxiv.org/pdf/2612.18954",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.19034",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "authors": "Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen et al.",
+   "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our…",
+   "published": "2026-12-11T18:59:41Z",
+   "url": "https://arxiv.org/abs/2612.19034",
+   "pdf": "https://arxiv.org/pdf/2612.19034",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.19018",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG…",
+   "published": "2026-12-11T18:56:09Z",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "pdf": "https://arxiv.org/pdf/2612.19018",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18837",
+   "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+   "authors": "Yi-Kai Yang, Pei-Cing Huang, Ci-Siang Chen, Chan-Tung Ku et al.",
+   "abstract": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting…",
+   "published": "2026-12-11T17:04:23Z",
+   "url": "https://arxiv.org/abs/2612.18837",
+   "pdf": "https://arxiv.org/pdf/2612.18837",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18709",
+   "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+   "authors": "Michael Theologitis, Brooke Fisher, Haemin Choi, Hoda Ayad et al.",
+   "abstract": "AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes domains: physicians can use them to better advise patients, lawyers to build legal arguments for clients, and journalists to report on matters of public interest. Yet, understanding how these systems combine or discard information to arrive at an answer requires considerable technical expertise. In this work, we introduce R3Trace, an AI tool that combines strong reasoning and evidence attribution capabilities over large corpora with an interactive interface that makes the intermediate steps inspectable to non-technical professionals. R3Trace builds on recent advances in context organization with a novel multi-stage evidence attribution pipeline that decomposes attribution into smaller, per-document tasks. We evaluate R3Trace against deep research agents, coding agents, and RAG baselines on a QA benchmark over 1.4M tokens of news articles. Across four…",
+   "published": "2026-12-11T15:41:54Z",
+   "url": "https://arxiv.org/abs/2612.18709",
+   "pdf": "https://arxiv.org/pdf/2612.18709",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2307.15818",
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "year": 2023,
+   "authors": "Anthony Brohan, Noah Brown, Justice Carbajal et al.",
+   "abstract": "We study how vision-language models trained on Internet-scale data can be incorporated directly into end-to-end robotic control to boost generalization and enable emergent semantic reasoning. Our goal is to enable a single end-to-end trained model to both learn to map robot observations to actions and enjoy the benefits of large-scale pretraining on language and vision-language data from the web. To this end, we propose to co-fine-tune state-of-the-art vision-language models on both robotic trajectory data and Internet-scale vision-language tasks, such as visual question answering. In contrast to other approaches, we propose a simple, general recipe to achieve this goal: in order to fit…",
+   "citations": 5838,
+   "url": "https://arxiv.org/abs/2307.15818",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.09246",
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "year": 2024,
+   "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti et al.",
+   "abstract": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on…",
+   "citations": 5188,
+   "url": "https://arxiv.org/abs/2406.09246",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2306.03310",
+   "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+   "year": 2023,
+   "authors": "Bo Liu, Yi-Feng Zhu, Chongkai Gao et al.",
+   "abstract": "Lifelong learning offers a promising paradigm of building a generalist agent that learns and adapts over its lifespan. Unlike traditional lifelong learning problems in image and text domains, which primarily involve the transfer of declarative knowledge of entities and concepts, lifelong learning in decision-making (LLDM) also necessitates the transfer of procedural knowledge, such as actions and behaviors. To advance research in LLDM, we introduce LIBERO, a novel benchmark of lifelong learning for robot manipulation. Specifically, LIBERO highlights five key research topics in LLDM: 1) how to efficiently transfer declarative knowledge, procedural knowledge, or the mixture of both; 2) how to…",
+   "citations": 2841,
+   "url": "https://arxiv.org/abs/2306.03310",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2207.05608",
+   "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+   "year": 2022,
+   "authors": "Wen-Long Huang, F. Xia, Ted Xiao et al.",
+   "abstract": "Recent works have shown how the reasoning capabilities of Large Language Models (LLMs) can be applied to domains beyond natural language processing, such as planning and interaction for robots. These embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. LLMs planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. In this work, we investigate to what extent LLMs used in such embodied contexts can reason over…",
+   "citations": 2008,
+   "url": "https://arxiv.org/abs/2207.05608",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2204.01691",
+   "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+   "year": 2022,
+   "authors": "Brian Ichter, Anthony Brohan, Yevgen Chebotar et al.",
+   "abstract": "Large language models can encode a wealth of semantic knowledge about the world. Such knowledge could be extremely useful to robots aiming to act upon high-level, temporally extended instructions expressed in natural language. However, a significant weakness of language models is that they lack real-world experience, which makes it difficult to leverage them for decision making within a given embodiment. For example, asking a language model to describe how to clean a spill might result in a reasonable narrative, but it may not be applicable to a particular agent, such as a robot, that needs to perform this task in a particular environment. We propose to provide real-world grounding by means…",
+   "citations": 4534,
+   "url": "https://arxiv.org/abs/2204.01691",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2410.24164",
+   "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "year": 2024,
+   "authors": "Kevin Black, Noah Brown, Danny Driess et al.",
+   "abstract": "Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how we can design effective generalist robot policies for complex and highly dexterous tasks. We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to…",
+   "citations": 4384,
+   "url": "https://arxiv.org/abs/2410.24164",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2405.15793",
+   "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+   "year": 2024,
+   "authors": "John Yang, Carlos E. Jimenez, Alexander Wettig et al.",
+   "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom…",
+   "citations": 2928,
+   "url": "https://arxiv.org/abs/2405.15793",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2211.17192",
+   "title": "Fast Inference from Transformers via Speculative Decoding",
+   "year": 2022,
+   "authors": "Yaniv Leviathan, Matan Kalman, Yossi Matias",
+   "abstract": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating…",
+   "citations": 2651,
+   "url": "https://arxiv.org/abs/2211.17192",
+   "cited_by": [
+    "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 30,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 226
+ }
+}

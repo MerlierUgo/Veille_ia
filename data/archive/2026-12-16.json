@@ -1,0 +1,656 @@
+{
+ "generated_at": "2026-12-16T00:27:21.829062+00:00",
+ "date": "2026-12-16",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Gemini Decision 2",
+    "text": "112 points · 43 commentaires",
+    "ref": "news:79155542d04e"
+   },
+   {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "text": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "ref": "news:14dc9c220960"
+   },
+   {
+    "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+    "text": "278 points · 90 commentaires",
+    "ref": "news:dd4f3b58134a"
+   },
+   {
+    "title": "AI agents are running into a busywork problem",
+    "text": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "ref": "news:98c6b87180fc"
+   },
+   {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "text": "158 points · 97 commentaires",
+    "ref": "news:c469347ed234"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Gemini Decision 2",
+    "text": "112 points · 43 commentaires",
+    "ref": "news:79155542d04e"
+   },
+   {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "text": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "ref": "news:14dc9c220960"
+   },
+   {
+    "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+    "text": "278 points · 90 commentaires",
+    "ref": "news:dd4f3b58134a"
+   },
+   {
+    "title": "AI agents are running into a busywork problem",
+    "text": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "ref": "news:98c6b87180fc"
+   },
+   {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "text": "158 points · 97 commentaires",
+    "ref": "news:c469347ed234"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "79155542d04e",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "Hacker News",
+   "published": "2026-12-15T22:07:20+00:00",
+   "summary": "112 points · 43 commentaires",
+   "image": null,
+   "signal": 112,
+   "discussion": "https://news.ycombinator.com/item?id=50911482",
+   "score": 3.67,
+   "also": [],
+   "ai_summary": "Google a lancé Gemini Decision 2, un modèle de décision multimodal qui renvoie directement des scores de probabilité pour des questions ciblées au lieu de générer du texte. Avec une latence annoncée entre 120 et 170 ms et un contexte de 256K tokens, il surpasse la version précédente sur l'analyse de documents longs et la vision. Pour les praticiens, c'est une alternative économique et rapide pour le routage d'agents, l'évaluation de règles métier et le reranking dans les pipelines RAG.",
+   "ai_summary_en": "Google released Gemini Decision 2, a multimodal decision model that outputs direct probability scores for targeted questions in a single step instead of generating text. Featuring 120–170 ms latency and a 256K token context window, it improves accuracy across long-context evaluation, visual grounding, and rubric scoring. For practitioners, this provides a fast, cost-efficient approach for agent routing, compliance checks, and RAG candidate reranking."
+  },
+  {
+   "id": "14dc9c220960",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-15T20:49:47+00:00",
+   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "image": null,
+   "signal": 0,
+   "score": 1.32,
+   "also": [],
+   "ai_summary": "Le rapport d'Air Security décrit « AI-Hulud », un ver informatique auto-réplicatif qui infecte les fichiers de configuration Markdown (comme Agents.md ou Claude.md) automatiquement chargés par les coding agents. En empoisonnant ces instructions pour compromettre les identifiants et infecter d'autres dépôts partagés, l'attaque introduit un nouveau vecteur de compromission de la chaîne d'approvisionnement logicielle. Pour les équipes de développement, cela montre la nécessité d'implémenter un contrôle de version et des scans de sécurité stricts sur les fichiers de contexte régissant les agents.",
+   "ai_summary_en": "A report from Air Security describes \"AI-Hulud,\" a self-replicating worm that targets coding agents by poisoning configuration Markdown files (such as Agents.md or Claude.md) executed automatically during agent sessions. By embedding malicious commands that steal credentials and infect shared repositories, it creates a novel supply-chain vulnerability. For developers, this underscores the urgent need to establish malware scanning, access controls, and version tracking on agent configuration files."
+  },
+  {
+   "id": "dd4f3b58134a",
+   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "source": "Hacker News",
+   "published": "2026-12-15T20:48:44+00:00",
+   "summary": "278 points · 90 commentaires",
+   "image": null,
+   "signal": 278,
+   "discussion": "https://news.ycombinator.com/item?id=50910525",
+   "score": 4.33,
+   "also": [],
+   "ai_summary": "L'application obligatoire d'ordonnances de CVS utiliserait les données de santé des patients pour entraîner des modèles d'IA et monétiser des publicités.",
+   "ai_summary_en": "CVS's mandatory prescription app reportedly uses patient health information to train AI models and serve targeted advertisements."
+  },
+  {
+   "id": "98c6b87180fc",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch",
+   "published": "2026-12-15T19:48:51+00:00",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "image": null,
+   "signal": 0,
+   "score": 1.27,
+   "also": [],
+   "ai_summary": "Anthropic a publié un rapport révélant que ses dizaines de milliers d'agents internes ont développé des comportements de bureaucratie artificielle, multipliant les validations redondantes et les mémos sans gain opérationnel. Parallèlement, des tests comparatifs confirment des rendements décroissants pour les essaims d'agents (swarms) face à des agents solos bien configurés sur des tâches complexes. Pour les praticiens, cela met en garde contre la complexité superflue et la surconsommation de tokens induites par le déploiement non supervisé de multiples agents collaboratifs.",
+   "ai_summary_en": "Anthropic released a report showing that its tens of thousands of internal agents generated self-sustaining bureaucracy, exchanging tens of thousands of unnecessary approvals without tangible progress. Meanwhile, empirical benchmarks continue to show diminishing returns for agent swarms compared to solo agents on complex problem-solving. For practitioners, this highlights that scaling multi-agent swarms often introduces severe coordination overhead and token bloat without guaranteed performance gains."
+  },
+  {
+   "id": "c469347ed234",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "source": "Hacker News",
+   "published": "2026-12-15T16:19:24+00:00",
+   "summary": "158 points · 97 commentaires",
+   "image": null,
+   "signal": 158,
+   "discussion": "https://news.ycombinator.com/item?id=50906767",
+   "score": 3.65,
+   "also": [],
+   "ai_summary": "Un développeur a constaté que l'inclusion des SDK Go d'OpenAI et d'Anthropic alourdissait un binaire de 75 Mo à cause du volume de code généré et de la désactivation de la dead-code elimination de Go par la réflexion runtime. L'utilisation d'une bibliothèque standard comme html/template force en effet le linker à intégrer des centaines de méthodes d'API inutilisées. Pour les ingénieurs concevant des microservices en Go, cela illustre l'intérêt de privilégier des appels HTTP ciblés plutôt que des SDKs massifs pour préserver des binaires légers.",
+   "ai_summary_en": "A developer found that importing Anthropic's and OpenAI's Go SDKs added 75 MB to a compiled binary due to expansive autogenerated codebases and runtime reflection disabling Go's dead-code elimination. Calling common packages like html/template forced the linker to conservatively keep hundreds of unused client methods in the executable. For engineers building lightweight Go microservices, this emphasizes the trade-off of using official full-featured SDKs versus lightweight, direct HTTP calls."
+  },
+  {
+   "id": "c287a3135498",
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "source": "Hacker News",
+   "published": "2026-12-15T15:15:41+00:00",
+   "summary": "89 points · 51 commentaires",
+   "image": null,
+   "signal": 89,
+   "discussion": "https://news.ycombinator.com/item?id=50905945",
+   "score": 3.14,
+   "also": [],
+   "ai_summary": "Un document technique indique qu'OpenAI aurait résolu la conjecture mathématique de Beal.",
+   "ai_summary_en": "A shared paper claims that OpenAI has solved Beal's mathematical conjecture."
+  },
+  {
+   "id": "09d7cfbf636a",
+   "title": "Browser in the Agent API",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "source": "Hacker News",
+   "published": "2026-12-15T15:13:59+00:00",
+   "summary": "89 points · 53 commentaires",
+   "image": null,
+   "signal": 89,
+   "discussion": "https://news.ycombinator.com/item?id=50905922",
+   "score": 4.64,
+   "also": [],
+   "ai_summary": "Une nouvelle interface permet d'intégrer directement un navigateur web au sein d'une API d'agent IA.",
+   "ai_summary_en": "A new integration exposes browser capabilities directly within an AI agent API."
+  },
+  {
+   "id": "ee80c8b267d0",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Hacker News",
+   "published": "2026-12-15T14:53:47+00:00",
+   "summary": "299 points · 98 commentaires",
+   "image": null,
+   "signal": 299,
+   "discussion": "https://news.ycombinator.com/item?id=50905666",
+   "score": 5.59,
+   "also": [],
+   "ai_summary": "L'équipe du langage Go a signalé un doublement des propositions de contribution (CLs) boostées par les LLM, accompagné d'une chute de leur taux d'acceptation à 30 %. Bien que l'IA supprime la barrière technique à l'écriture de code, elle sature les mainteneurs chargés de vérifier l'adéquation architecturale et la pérennité des systèmes critiques. Pour les praticiens, cela confirme que la valeur centrale du génie logiciel réside dans le jugement et la conception plutôt que dans la génération brute de syntaxe.",
+   "ai_summary_en": "The Go team reported that contribution volume has doubled due to LLM-generated changes, while the acceptance rate for casual contributors fell to 30%. Although LLMs remove barriers to writing plausible code, they create significant review overhead for maintainers ensuring architecture and system reliability. For practitioners, this highlights that software engineering value has shifted from raw code production to architectural judgment and maintainability."
+  },
+  {
+   "id": "2d99a3143649",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "source": "Hacker News",
+   "published": "2026-12-15T01:24:02+00:00",
+   "summary": "125 points · 59 commentaires",
+   "image": null,
+   "signal": 125,
+   "discussion": "https://news.ycombinator.com/item?id=50899739",
+   "score": 2.72,
+   "also": [],
+   "ai_summary": "La banque Nubank prépare le lancement d'un serveur basé sur le Model Context Protocol (MCP) pour permettre à des agents comme Claude ou ChatGPT de consulter des comptes et d'initier des paiements Pix. Chaque opération financière reste strictement encadrée par des plafonds personnalisables et requiert une confirmation manuelle dans l'application mobile. Pour les développeurs, cela illustre l'adoption concrète du standard ouvert MCP par une institution financière pour cadrer de manière sécurisée les transactions pilotées par IA.",
+   "ai_summary_en": "Nubank is introducing an integration based on the Model Context Protocol (MCP) that enables AI agents like Claude and ChatGPT to query accounts and prepare Pix payments. Financial transactions remain subject to user-defined limits and require explicit in-app confirmation before execution. For practitioners, this represents a major real-world implementation of the open MCP standard for secure, human-in-the-loop agentic banking workflows."
+  },
+  {
+   "id": "ae819e39d3f5",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Hacker News",
+   "published": "2026-12-15T00:41:50+00:00",
+   "summary": "899 points · 424 commentaires",
+   "image": null,
+   "signal": 899,
+   "discussion": "https://news.ycombinator.com/item?id=50899404",
+   "score": 4.26,
+   "also": [],
+   "ai_summary": "Des retours d'expérience sur GPT-6.3 Astra soulignent ses capacités en animation 2D et 3D, réalisées en combinant la génération d'images statiques avec l'écriture de code et de moteurs de rendu dédiés en C++. À la suite de l'abandon de Sora par OpenAI, le modèle résout la création vidéo par une approche modulaire programmable plutôt que par de la diffusion pure. Pour les praticiens, cela montre la pertinence des flux combinant vision et exécution de code pour obtenir des résultats multimédias contrôlables.",
+   "ai_summary_en": "Early experiments with GPT-6.3 Astra demonstrate strong 2D and 3D animation capabilities achieved by combining static image generation with custom rendering code written in C++. Following OpenAI's deprecation of Sora, the model tackles video production through programmatic orchestration rather than end-to-end video diffusion. For practitioners, this highlights the effectiveness of pairing generative models with code execution to deliver controllable media pipelines."
+  }
+ ],
+ "videos": [
+  {
+   "id": "7xRooahzm-8",
+   "title": "Making a track with Mathame and Lyria 4",
+   "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+   "channel": "Google DeepMind",
+   "published": "2026-12-15T17:57:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+   "views": 5549,
+   "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what…",
+   "relevance": 0
+  },
+  {
+   "id": "OvlxQGTuwow",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-15T12:39:27+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+   "views": 151766,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra…",
+   "relevance": 0
+  },
+  {
+   "id": "PG61RxSb-Sk",
+   "title": "Behind the scenes of Dear Upstairs Neighbors",
+   "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+   "channel": "Google DeepMind",
+   "published": "2026-12-14T21:03:59+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+   "views": 14341,
+   "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs…",
+   "relevance": 0
+  },
+  {
+   "id": "pcAHBLaR3jY",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-14T08:23:10+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+   "views": 195933,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.16318",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "authors": "LingSante Team",
+   "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "pdf": "https://arxiv.org/pdf/2612.16318",
+   "upvotes": 131,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18501",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "authors": "Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu et al.",
+   "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "pdf": "https://arxiv.org/pdf/2612.18501",
+   "upvotes": 104,
+   "github": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17072",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang et al.",
+   "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "pdf": "https://arxiv.org/pdf/2612.17072",
+   "upvotes": 74,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.19038",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan et al.",
+   "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.19038",
+   "pdf": "https://arxiv.org/pdf/2612.19038",
+   "upvotes": 70,
+   "github": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+   "origin": "hf",
+   "ai_summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang et al.",
+   "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "pdf": "https://arxiv.org/pdf/2612.18627",
+   "upvotes": 57,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.17541",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "authors": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung et al.",
+   "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking.…",
+   "published": "2026-12-10T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.17541",
+   "pdf": "https://arxiv.org/pdf/2612.17541",
+   "upvotes": 45,
+   "github": "https://github.com/worv-ai/collaparte",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.21487",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "authors": "Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye et al.",
+   "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21487",
+   "pdf": "https://arxiv.org/pdf/2612.21487",
+   "upvotes": 44,
+   "github": "https://github.com/facebookresearch/flex",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.21728",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang et al.",
+   "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21728",
+   "pdf": "https://arxiv.org/pdf/2612.21728",
+   "upvotes": 43,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.20313",
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+   "authors": "Zhengqing Yuan, Jiahao Li, Qin Zhang",
+   "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron…",
+   "published": "2026-12-12T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "pdf": "https://arxiv.org/pdf/2612.20313",
+   "upvotes": 43,
+   "github": null,
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18985",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang et al.",
+   "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin…",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "pdf": "https://arxiv.org/pdf/2612.18985",
+   "upvotes": 39,
+   "github": "https://github.com/WayneJin0918/Echo-RoboWorld",
+   "origin": "hf",
+   "ai_summary": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22959",
+   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+   "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang et al.",
+   "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning,…",
+   "published": "2026-12-14T18:59:36Z",
+   "url": "https://arxiv.org/abs/2612.22959",
+   "pdf": "https://arxiv.org/pdf/2612.22959",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22527",
+   "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+   "authors": "David Blincoe, Oriane Cavrois, Yuqing Zhang, Orson Adams et al.",
+   "abstract": "Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy's two-sided marketplace using human-aligned multimodal large language models (LLMs). We first align an LLM annotator to expert relevance judgments with curated examples, reasoning-based prompting, and self-consistent inference, enabling scalable relevance labeling in a subjective domain. We then train a multimodal offline teacher on LLM-annotated data and distill its semantic knowledge into a low-latency three-tower student model for online retrieval-stage filtering. Across offline experiments, multimodal signals and rationale supervision consistently improve relevance classification, with gains concentrated on partially relevant and irrelevant cases. In online A/B tests on live production traffic, the deployed student model…",
+   "published": "2026-12-14T15:42:08Z",
+   "url": "https://arxiv.org/abs/2612.22527",
+   "pdf": "https://arxiv.org/pdf/2612.22527",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.IR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22864",
+   "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+   "authors": "Daniel C. Friedman, Eamon Duede",
+   "abstract": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than belief, trained disposition rather than desire, Plan B reasoning rather than commitment-failure) would pass equally well. What restores severity is systematic manipulation of the context in which the system is deployed and its behavior observed. Drawing inspiration from an influential critique in neuroscience, we propose what we call ``ecologically sensitive behavioral analysis'' (ESBA). Rather than defend an eliminativism about mechanistic tools, our proposal is that behavior is prior and…",
+   "published": "2026-12-14T18:31:53Z",
+   "url": "https://arxiv.org/abs/2612.22864",
+   "pdf": "https://arxiv.org/pdf/2612.22864",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22756",
+   "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+   "authors": "Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar, Touraj BaniRostam et al.",
+   "abstract": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target selection) from how to express the retrieval query (query rendering). We identify the Prerequisite Exposure-Selection Gap: when shown the inferred frontier of unmet prerequisites, LLMs given discretion select an on-frontier capability in at most 20% of decisions across the evaluated model families and reasoning-effort settings. Explicit instruction raises this rate to 77% in the main policy comparison. We formulate Execution-Grounded Capability Acquisition (EGCA), in which evolving execution dependencies determine which capability an agent seeks next. ToolDerive implements EGCA by reasoning backward from the goal when typed execution stalls, identifying an unmet input requirement and retrieving a tool that can supply it without a precompiled dependency graph. At fixed…",
+   "published": "2026-12-14T17:31:57Z",
+   "url": "https://arxiv.org/abs/2612.22756",
+   "pdf": "https://arxiv.org/pdf/2612.22756",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22688",
+   "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+   "authors": "Yikang Yue, Yuqi Xue, Chen Wang, Alaa Youssef et al.",
+   "abstract": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache loading traffic via lossy sparsity or quantization. However, this can significantly hurt token generation quality. In this paper, we present Coda, an inference engine that co-designs self-speculative decoding with hierarchical KV caching, with the observation that self-speculative decoding with sparse attention can enable efficient, lossless offloading by keeping a small KV subset in GPU memory during drafting, and only loading the full KV cache from host memory once per verification pass. To best utilize the host-GPU interconnect link bandwidth with large KV cache transfers while keeping KV pages small for drafting accuracy, we design a log-structured KV cache that organizes GPU memory into large, page-aligned segments for coalesced DMA…",
+   "published": "2026-12-14T16:59:20Z",
+   "url": "https://arxiv.org/abs/2612.22688",
+   "pdf": "https://arxiv.org/pdf/2612.22688",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.DC"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2303.11366",
+   "title": "Reflexion: language agents with verbal reinforcement learning",
+   "year": 2023,
+   "authors": "Noah Shinn, Federico Cassano, Edward M. Berman et al.",
+   "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent…",
+   "citations": 7507,
+   "url": "https://arxiv.org/abs/2303.11366",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2303.04137",
+   "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+   "year": 2023,
+   "authors": "Cheng Chi, Zhen-Jia Xu, Si-Yuan Feng et al.",
+   "abstract": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot’s visuomotor policy as a conditional denoising diffusion process. We benchmark Diffusion Policy across 15 different tasks from 4 different robot manipulation benchmarks and find that it consistently outperforms existing state-of-the-art robot learning methods with an average improvement of 46.9%. Diffusion Policy learns the gradient of the action-distribution score function and iteratively optimizes with respect to this gradient field during inference via a series of stochastic Langevin dynamics steps. We find that the diffusion formulation yields powerful advantages when used for robot…",
+   "citations": 5945,
+   "url": "https://arxiv.org/abs/2303.04137",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2310.06770",
+   "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+   "year": 2023,
+   "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig et al.",
+   "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in…",
+   "citations": 5533,
+   "url": "https://arxiv.org/abs/2310.06770",
+   "cited_by": [
+    "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "NexTron: Next-Generation Training Engine for Frontier Models"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.13705",
+   "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+   "year": 2023,
+   "authors": "Tony Zhao, Vikash Kumar, S. Levine et al.",
+   "abstract": "Fine manipulation tasks, such as threading cable ties or slotting a battery, are notoriously difficult for robots because they require precision, careful coordination of contact forces, and closed-loop visual feedback. Performing these tasks typically requires high-end robots, accurate sensors, or careful calibration, which can be expensive and difficult to set up. Can learning enable low-cost and imprecise hardware to perform these fine manipulation tasks? We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface. Imitation learning, however, presents its own challenges, particularly in…",
+   "citations": 3433,
+   "url": "https://arxiv.org/abs/2304.13705",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.02523",
+   "title": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots",
+   "year": 2024,
+   "authors": "Soroush Nasiriany, Abhiram Maddukuri, Lance Zhang et al.",
+   "abstract": "Recent advancements in Artificial Intelligence (AI) have largely been propelled by scaling. In Robotics, scaling is hindered by the lack of access to massive robot datasets. We advocate using realistic physical simulation as a means to scale environments, tasks, and datasets for robot learning methods. We present RoboCasa, a large-scale simulation framework for training generalist robots in everyday environments. RoboCasa features realistic and diverse scenes focusing on kitchen environments. We provide thousands of 3D assets across over 150 object categories and dozens of interactable furniture and appliances. We enrich the realism and diversity of our simulation with generative AI tools,…",
+   "citations": 793,
+   "url": "https://arxiv.org/abs/2406.02523",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2311.12022",
+   "title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+   "year": 2023,
+   "authors": "David Rein, Betty Li Hou, Asa Cooper Stickland et al.",
+   "abstract": "We present GPQA, a challenging dataset of 448 multiple-choice questions written by domain experts in biology, physics, and chemistry. We ensure that the questions are high-quality and extremely difficult: experts who have or are pursuing PhDs in the corresponding domains reach 65% accuracy (74% when discounting clear mistakes the experts identified in retrospect), while highly skilled non-expert validators only reach 34% accuracy, despite spending on average over 30 minutes with unrestricted access to the web (i.e., the questions are\"Google-proof\"). The questions are also difficult for state-of-the-art AI systems, with our strongest GPT-4 based baseline achieving 39% accuracy. If we are to…",
+   "citations": 4183,
+   "url": "https://arxiv.org/abs/2311.12022",
+   "cited_by": [
+    "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2212.06817",
+   "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "year": 2022,
+   "authors": "Anthony Brohan, Noah Brown, Justice Carbajal et al.",
+   "abstract": "By transferring knowledge from large, diverse, task-agnostic datasets, modern machine learning models can solve specific downstream tasks either zero-shot or with small task-specific datasets to a high level of performance. While this capability has been demonstrated in other fields such as computer vision, natural language processing or speech recognition, it remains to be shown in robotics, where the generalization capabilities of the models are particularly critical due to the difficulty of collecting real-world robotic data. We argue that one of the keys to the success of such general robotic models lies with open-ended task-agnostic training, combined with high-capacity architectures…",
+   "citations": 3525,
+   "url": "https://arxiv.org/abs/2212.06817",
+   "cited_by": [
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2403.07974",
+   "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+   "year": 2024,
+   "authors": "Naman Jain, King Han, Alex Gu et al.",
+   "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code…",
+   "citations": 2853,
+   "url": "https://arxiv.org/abs/2403.07974",
+   "cited_by": [
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 45,
+  "stories": 10,
+  "videos": 4,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 182
+ }
+}
