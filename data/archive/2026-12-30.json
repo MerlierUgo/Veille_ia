@@ -1,0 +1,596 @@
+{
+ "generated_at": "2026-12-30T12:04:03.267609+00:00",
+ "date": "2026-12-30",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Beating Neural Nets with Code",
+    "text": "139 points · 55 commentaires",
+    "ref": "news:4b5e18e36cc9"
+   },
+   {
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "text": "614 points · 252 commentaires",
+    "ref": "news:5d15ba3af120"
+   },
+   {
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "text": "99 points · 109 commentaires",
+    "ref": "news:677072b70fbe"
+   },
+   {
+    "title": "Why Anthropic is a bad company",
+    "text": "727 points · 340 commentaires",
+    "ref": "news:316265e313d8"
+   },
+   {
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "text": "275 points · 35 commentaires",
+    "ref": "news:c1761349393f"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Beating Neural Nets with Code",
+    "text": "139 points · 55 commentaires",
+    "ref": "news:4b5e18e36cc9"
+   },
+   {
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "text": "614 points · 252 commentaires",
+    "ref": "news:5d15ba3af120"
+   },
+   {
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "text": "99 points · 109 commentaires",
+    "ref": "news:677072b70fbe"
+   },
+   {
+    "title": "Why Anthropic is a bad company",
+    "text": "727 points · 340 commentaires",
+    "ref": "news:316265e313d8"
+   },
+   {
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "text": "275 points · 35 commentaires",
+    "ref": "news:c1761349393f"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "4b5e18e36cc9",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "source": "Hacker News",
+   "published": "2026-12-30T06:35:19+00:00",
+   "summary": "139 points · 55 commentaires",
+   "image": null,
+   "signal": 139,
+   "discussion": "https://news.ycombinator.com/item?id=51115249",
+   "score": 3.69,
+   "also": []
+  },
+  {
+   "id": "5d15ba3af120",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "source": "Hacker News",
+   "published": "2026-12-30T04:39:27+00:00",
+   "summary": "614 points · 252 commentaires",
+   "image": null,
+   "signal": 614,
+   "discussion": "https://news.ycombinator.com/item?id=51114459",
+   "score": 4.77,
+   "also": []
+  },
+  {
+   "id": "677072b70fbe",
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "source": "Hacker News",
+   "published": "2026-12-30T02:47:06+00:00",
+   "summary": "99 points · 109 commentaires",
+   "image": null,
+   "signal": 99,
+   "discussion": "https://news.ycombinator.com/item?id=51113632",
+   "score": 3.23,
+   "also": []
+  },
+  {
+   "id": "316265e313d8",
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source": "Hacker News",
+   "published": "2026-12-29T18:35:08+00:00",
+   "summary": "727 points · 340 commentaires",
+   "image": null,
+   "signal": 727,
+   "discussion": "https://news.ycombinator.com/item?id=51107845",
+   "score": 4.41,
+   "also": []
+  },
+  {
+   "id": "c1761349393f",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "source": "Hacker News",
+   "published": "2026-12-29T16:30:26+00:00",
+   "summary": "275 points · 35 commentaires",
+   "image": null,
+   "signal": 275,
+   "discussion": "https://news.ycombinator.com/item?id=51106023",
+   "score": 3.53,
+   "also": []
+  },
+  {
+   "id": "ba1488b8e819",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "Hacker News",
+   "published": "2026-12-29T15:45:09+00:00",
+   "summary": "545 points · 135 commentaires",
+   "image": null,
+   "signal": 545,
+   "discussion": "https://news.ycombinator.com/item?id=51105330",
+   "score": 4.03,
+   "also": []
+  },
+  {
+   "id": "616dace46c4c",
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "source": "Hacker News",
+   "published": "2026-12-29T15:20:13+00:00",
+   "summary": "254 points · 184 commentaires",
+   "image": null,
+   "signal": 254,
+   "discussion": "https://news.ycombinator.com/item?id=51104927",
+   "score": 4.9,
+   "also": []
+  },
+  {
+   "id": "48e01467d680",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "source": "Hacker News",
+   "published": "2026-12-29T15:18:47+00:00",
+   "summary": "213 points · 27 commentaires",
+   "image": null,
+   "signal": 213,
+   "discussion": "https://news.ycombinator.com/item?id=51104907",
+   "score": 3.26,
+   "also": []
+  },
+  {
+   "id": "f343a8a2fbad",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "source": "Hacker News",
+   "published": "2026-12-29T14:34:56+00:00",
+   "summary": "232 points · 80 commentaires",
+   "image": null,
+   "signal": 232,
+   "discussion": "https://news.ycombinator.com/item?id=51104266",
+   "score": 3.29,
+   "also": []
+  },
+  {
+   "id": "267d9a2dafc2",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "source": "Hacker News",
+   "published": "2026-12-29T14:26:54+00:00",
+   "summary": "964 points · 426 commentaires",
+   "image": null,
+   "signal": 964,
+   "discussion": "https://news.ycombinator.com/item?id=51104148",
+   "score": 4.42,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "lLYHbagSFko",
+   "title": "Traditional X-Mas Stream",
+   "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+   "channel": "Yannic Kilcher",
+   "published": "2026-12-28T07:37:41+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
+   "views": 12147,
+   "description": "Letsgooo",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.41450",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie et al.",
+   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score…",
+   "published": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "pdf": "https://arxiv.org/pdf/2612.41450",
+   "upvotes": 204,
+   "github": "https://github.com/AgentExams/RSIBench",
+   "origin": "hf",
+   "ai_summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.41456",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu et al.",
+   "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture…",
+   "published": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41456",
+   "pdf": "https://arxiv.org/pdf/2612.41456",
+   "upvotes": 100,
+   "github": "https://github.com/H-EmbodVis/Uspace",
+   "origin": "hf",
+   "ai_summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.44721",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "authors": "Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui et al.",
+   "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "pdf": "https://arxiv.org/pdf/2612.44721",
+   "upvotes": 76,
+   "github": "https://github.com/inclusionAI/LLaDA3.0-Live",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.44245",
+   "title": "When Agents Can Rewrite Model Weights",
+   "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+   "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "pdf": "https://arxiv.org/pdf/2612.44245",
+   "upvotes": 71,
+   "github": "https://github.com/Xxxxxsun/weight-space-programming",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45408",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "authors": "Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang et al.",
+   "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45408",
+   "pdf": "https://arxiv.org/pdf/2612.45408",
+   "upvotes": 64,
+   "github": "https://github.com/OpenGWM/GWM-Elysium",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.34357",
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu et al.",
+   "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and…",
+   "published": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34357",
+   "pdf": "https://arxiv.org/pdf/2612.34357",
+   "upvotes": 61,
+   "github": "https://github.com/AMAP-ML/ASM",
+   "origin": "hf",
+   "ai_summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45409",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "authors": "Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang et al.",
+   "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "pdf": "https://arxiv.org/pdf/2612.45409",
+   "upvotes": 56,
+   "github": "https://github.com/YiMu-VidGen/YiMu",
+   "origin": "hf",
+   "ai_summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.43788",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu et al.",
+   "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains,…",
+   "published": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "pdf": "https://arxiv.org/pdf/2612.43788",
+   "upvotes": 43,
+   "github": "https://github.com/zmli6/ruler-si",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45387",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung et al.",
+   "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D features, and derives corresponding guidance for each Action Expert. The frozen Brain then guides independently adapted single-robot policies, enabling coordinated action while preserving their modularity. Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45387",
+   "pdf": "https://arxiv.org/pdf/2612.45387",
+   "upvotes": 36,
+   "github": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+   "origin": "hf",
+   "ai_summary": "A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently adapted single-robot Action Experts, achieving high success while preserving modularity.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.37610",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang et al.",
+   "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines…",
+   "published": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "pdf": "https://arxiv.org/pdf/2612.37610",
+   "upvotes": 33,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.46785",
+   "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+   "authors": "Yang Liu, Junhao Hu, Hongyan Chen, Huayi Jin et al.",
+   "abstract": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.",
+   "published": "2026-12-29T15:20:04Z",
+   "url": "https://arxiv.org/abs/2612.46785",
+   "pdf": "https://arxiv.org/pdf/2612.46785",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.SE"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47121",
+   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+   "authors": "Akshit Srivastava, Pin-Yu Chen",
+   "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding…",
+   "published": "2026-12-29T18:27:29Z",
+   "url": "https://arxiv.org/abs/2612.47121",
+   "pdf": "https://arxiv.org/pdf/2612.47121",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47105",
+   "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+   "authors": "Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang et al.",
+   "abstract": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding, EchoCUA merges candidate continuations retrieved from earlier responses with those from a lightweight draft model into a speculation tree verified in a single forward pass. After each action, EchoCUA uses adaptive visual stabilization to release screenshots promptly while concurrently prefilling shared context and launching speculative inference on candidate screenshots. Experiments on OSWorld and MobileWorld show that EchoCUA achieves a 1.55x-3.09x decoding speedup and reduces end-to-end task time by 39.7-53.8% over the autoregressive baseline while preserving task success rate.",
+   "published": "2026-12-29T18:18:49Z",
+   "url": "https://arxiv.org/abs/2612.47105",
+   "pdf": "https://arxiv.org/pdf/2612.47105",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.46852",
+   "title": "Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations",
+   "authors": "Riccardo Lunardi, Stefano Civelli, Kevin Roitero, Gianluca Demartini",
+   "abstract": "Large language models (LLMs) have been shown to encode information about the difficulty of the problems they process. However, it remains unclear whether these representations capture the difficulty of the underlying problem or are sensitive to how that problem is formulated. In this work, we investigate the robustness of difficulty representations in LLMs under meaning-preserving paraphrases. Using 3,975 mathematical questions from the AMC subset of the Easy2Hard benchmark, we generate ten paraphrases per problem and train linear probes on layer-wise representations from eight instruction-tuned LLMs to predict ground-truth difficulty. We evaluate probe generalization across original and paraphrased formulations of the same problems. Our results show that difficulty remains decodable across formulations but is not formulation-invariant, despite the underlying problem remaining unchanged. We further investigate this sensitivity through semantic and lexical similarity, accuracy, and controlled benchmark exposure through fine-tuning. These findings imply that difficulty estimates…",
+   "published": "2026-12-29T16:01:27Z",
+   "url": "https://arxiv.org/abs/2612.46852",
+   "pdf": "https://arxiv.org/pdf/2612.46852",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.46789",
+   "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+   "authors": "Jiujiu Chen, Yazheng Liu, Sihong Xie, Hui Xiong",
+   "abstract": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation choices while leaving ambiguous ones insufficiently inspected. Reusing execution feedback poses another challenge: agents must avoid repeating verified failures without excluding actions that may be valid in a changed context. To address these challenges, we introduce \\method, a training-free reasoning agent over knowledge graphs that couples on-demand evidence acquisition with retry-scoped exact traversal exclusions. It uses uncertainty to switch relation exploration policy and bounded graph inspection. Verified local failures are retained in the current retry state as exact traversal exclusions. The key is scoped to the current query and chain fingerprint and does not encode all semantic…",
+   "published": "2026-12-29T15:24:14Z",
+   "url": "https://arxiv.org/abs/2612.46789",
+   "pdf": "https://arxiv.org/pdf/2612.46789",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2406.09246",
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "year": 2024,
+   "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti et al.",
+   "abstract": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on…",
+   "citations": 5527,
+   "url": "https://arxiv.org/abs/2406.09246",
+   "cited_by": [
+    "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2410.10762",
+   "title": "AFlow: Automating Agentic Workflow Generation",
+   "year": 2024,
+   "authors": "Jiayi Zhang, Jin-Yu Xiang, Zhao-Yang Yu et al.",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable potential in solving complex tasks across diverse domains, typically by employing agentic workflows that follow detailed instructions and operational sequences. However, constructing these workflows requires significant human effort, limiting scalability and generalizability. Recent research has sought to automate the generation and optimization of these workflows, but existing methods still rely on initial manual setup and fall short of achieving fully automated and effective workflow generation. To address this challenge, we reformulate workflow optimization as a search problem over code-represented workflows, where LLM-invoking…",
+   "citations": 665,
+   "url": "https://arxiv.org/abs/2410.10762",
+   "cited_by": [
+    "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "authors": "Jonathan Ho, Ajay Jain, P. Abbeel",
+   "abstract": "We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding. On the unconditional CIFAR10 dataset, we obtain an Inception score of 9.46 and a state-of-the-art FID score of 3.17. On 256x256 LSUN, we obtain sample quality…",
+   "citations": 40191,
+   "url": "https://arxiv.org/abs/2006.11239",
+   "cited_by": [
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2112.10752",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2021,
+   "authors": "Robin Rombach, A. Blattmann, Dominik Lorenz et al.",
+   "abstract": "By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models (DMs) achieve state-of-the-art synthesis results on image data and beyond. Additionally, their formulation allows for a guiding mechanism to control the image generation process without retraining. However, since these models typically operate directly in pixel space, optimization of powerful DMs often consumes hundreds of GPU days and inference is expensive due to sequential evaluations. To enable DM training on limited computational resources while retaining their quality and flexibility, we apply them in the latent space of powerful pretrained autoencoders. In contrast to…",
+   "citations": 30797,
+   "url": "https://arxiv.org/abs/2112.10752",
+   "cited_by": [
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.07193",
+   "title": "DINOv2: Learning Robust Visual Features without Supervision",
+   "year": 2023,
+   "authors": "M. Oquab, Timothée Darcet, Théo Moutakanni et al.",
+   "abstract": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enough curated data from diverse sources. We revisit existing approaches and combine different techniques to scale our pretraining in terms of data and model size. Most of the technical contributions aim…",
+   "citations": 14396,
+   "url": "https://arxiv.org/abs/2304.07193",
+   "cited_by": [
+    "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2011.13456",
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "year": 2020,
+   "authors": "Yang Song, Jascha Narain Sohl-Dickstein, Diederik P. Kingma et al.",
+   "abstract": "Creating noise from data is easy; creating data from noise is generative modeling. We present a stochastic differential equation (SDE) that smoothly transforms a complex data distribution to a known prior distribution by slowly injecting noise, and a corresponding reverse-time SDE that transforms the prior distribution back into the data distribution by slowly removing the noise. Crucially, the reverse-time SDE depends only on the time-dependent gradient field (\\aka, score) of the perturbed data distribution. By leveraging advances in score-based generative modeling, we can accurately estimate these scores with neural networks, and use numerical SDE solvers to generate samples. We show that…",
+   "citations": 13866,
+   "url": "https://arxiv.org/abs/2011.13456",
+   "cited_by": [
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1706.04599",
+   "title": "On Calibration of Modern Neural Networks",
+   "year": 2017,
+   "authors": "Chuan Guo, Geoff Pleiss, Yu Sun et al.",
+   "abstract": "Confidence calibration -- the problem of predicting probability estimates representative of the true correctness likelihood -- is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple…",
+   "citations": 13254,
+   "url": "https://arxiv.org/abs/1706.04599",
+   "cited_by": [
+    "When Agents Can Rewrite Model Weights"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1608.03983",
+   "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+   "year": 2016,
+   "authors": "Ilya Loshchilov, F. Hutter",
+   "abstract": "Restart techniques are common in gradient-free optimization to deal with multimodal functions. Partial warm restarts are also gaining popularity in gradient-based optimization to improve the rate of convergence in accelerated gradient schemes to deal with ill-conditioned functions. In this paper, we propose a simple warm restart technique for stochastic gradient descent to improve its anytime performance when training deep neural networks. We empirically study its performance on the CIFAR-10 and CIFAR-100 datasets, where we demonstrate new state-of-the-art results at 3.14% and 16.21%, respectively. We also demonstrate its advantages on a dataset of EEG recordings and on a downsampled…",
+   "citations": 12553,
+   "url": "https://arxiv.org/abs/1608.03983",
+   "cited_by": [
+    "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 29,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 571
+ }
+}

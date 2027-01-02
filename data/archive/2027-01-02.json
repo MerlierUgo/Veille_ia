@@ -1,0 +1,610 @@
+{
+ "generated_at": "2027-01-02T11:36:02.905257+00:00",
+ "date": "2027-01-02",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "text": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+    "ref": "news:e95e6495008e"
+   },
+   {
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "text": "244 points · 46 commentaires",
+    "ref": "news:16424d3f7c68"
+   },
+   {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "text": "314 points · 112 commentaires",
+    "ref": "news:511a81fa11bc"
+   },
+   {
+    "title": "Crusader Kings III and AI Use",
+    "text": "114 points · 154 commentaires",
+    "ref": "news:03cbff67b851"
+   },
+   {
+    "title": "The frustrations of Show HN in the AI age",
+    "text": "402 points · 240 commentaires",
+    "ref": "news:0d418c92aa20"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "text": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+    "ref": "news:e95e6495008e"
+   },
+   {
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "text": "244 points · 46 commentaires",
+    "ref": "news:16424d3f7c68"
+   },
+   {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "text": "314 points · 112 commentaires",
+    "ref": "news:511a81fa11bc"
+   },
+   {
+    "title": "Crusader Kings III and AI Use",
+    "text": "114 points · 154 commentaires",
+    "ref": "news:03cbff67b851"
+   },
+   {
+    "title": "The frustrations of Show HN in the AI age",
+    "text": "402 points · 240 commentaires",
+    "ref": "news:0d418c92aa20"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "e95e6495008e",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison",
+   "published": "2027-01-01T23:58:18+00:00",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+   "image": null,
+   "signal": 286,
+   "discussion": "https://news.ycombinator.com/item?id=51154827",
+   "score": 3.95,
+   "also": []
+  },
+  {
+   "id": "16424d3f7c68",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source": "Hacker News",
+   "published": "2027-01-01T20:54:03+00:00",
+   "summary": "244 points · 46 commentaires",
+   "image": null,
+   "signal": 244,
+   "discussion": "https://news.ycombinator.com/item?id=51152038",
+   "score": 3.67,
+   "also": []
+  },
+  {
+   "id": "511a81fa11bc",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source": "Hacker News",
+   "published": "2027-01-01T16:38:30+00:00",
+   "summary": "314 points · 112 commentaires",
+   "image": null,
+   "signal": 314,
+   "discussion": "https://news.ycombinator.com/item?id=51148557",
+   "score": 3.66,
+   "also": []
+  },
+  {
+   "id": "03cbff67b851",
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "published": "2027-01-01T16:24:32+00:00",
+   "summary": "114 points · 154 commentaires",
+   "image": null,
+   "signal": 114,
+   "discussion": "https://news.ycombinator.com/item?id=51148392",
+   "score": 2.84,
+   "also": []
+  },
+  {
+   "id": "0d418c92aa20",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "source": "Hacker News",
+   "published": "2027-01-01T15:42:20+00:00",
+   "summary": "402 points · 240 commentaires",
+   "image": null,
+   "signal": 402,
+   "discussion": "https://news.ycombinator.com/item?id=51147905",
+   "score": 3.81,
+   "also": []
+  },
+  {
+   "id": "685864ff4a58",
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "source": "Hacker News",
+   "published": "2027-01-01T15:29:57+00:00",
+   "summary": "90 points · 6 commentaires",
+   "image": null,
+   "signal": 90,
+   "discussion": "https://news.ycombinator.com/item?id=51147777",
+   "score": 2.61,
+   "also": []
+  },
+  {
+   "id": "6f442c8be207",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source": "Hacker News",
+   "published": "2027-01-01T15:04:49+00:00",
+   "summary": "459 points · 403 commentaires",
+   "image": null,
+   "signal": 459,
+   "discussion": "https://news.ycombinator.com/item?id=51147543",
+   "score": 3.88,
+   "also": []
+  },
+  {
+   "id": "0cd76b46ab14",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "published": "2027-01-01T14:12:19+00:00",
+   "summary": "584 points · 513 commentaires",
+   "image": null,
+   "signal": 584,
+   "discussion": "https://news.ycombinator.com/item?id=51147014",
+   "score": 4.03,
+   "also": []
+  },
+  {
+   "id": "a4b09ac8ea2b",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "source": "Hacker News",
+   "published": "2027-01-01T13:04:49+00:00",
+   "summary": "566 points · 1107 commentaires",
+   "image": null,
+   "signal": 566,
+   "discussion": "https://news.ycombinator.com/item?id=51146328",
+   "score": 3.95,
+   "also": []
+  },
+  {
+   "id": "21f74f94fecf",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "source": "Hacker News",
+   "published": "2027-01-01T12:02:37+00:00",
+   "summary": "426 points · 290 commentaires",
+   "image": null,
+   "signal": 426,
+   "discussion": "https://news.ycombinator.com/item?id=51145835",
+   "score": 3.67,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "4WIcjTNSbVw",
+   "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+   "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+   "channel": "Machine Learning Street Talk",
+   "published": "2027-01-01T13:21:24+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4WIcjTNSbVw/hqdefault.jpg",
+   "views": 36630,
+   "description": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney. He…",
+   "relevance": 0
+  },
+  {
+   "id": "wcggb08BiX4",
+   "title": "What Anthropic Just Slipped Onto Your Computer",
+   "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-31T10:15:08+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+   "views": 248284,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong et al.",
+   "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO…",
+   "published": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "pdf": "https://arxiv.org/pdf/2612.47164",
+   "upvotes": 121,
+   "github": "https://github.com/worv-ai/WoRV-0",
+   "origin": "hf",
+   "ai_summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48821",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji et al.",
+   "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "pdf": "https://arxiv.org/pdf/2612.48821",
+   "upvotes": 108,
+   "github": "https://github.com/Accio-org/SkyCUA",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48994",
+   "title": "Omni Agents' Last Exam",
+   "authors": "Jiahao Wang, Yize Zhang, Yukai Huang, Tong Wu et al.",
+   "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "pdf": "https://arxiv.org/pdf/2612.48994",
+   "upvotes": 107,
+   "github": "https://github.com/NJU-LINK/OmniALE",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.44245",
+   "title": "When Agents Can Rewrite Model Weights",
+   "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+   "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "pdf": "https://arxiv.org/pdf/2612.44245",
+   "upvotes": 100,
+   "github": "https://github.com/Xxxxxsun/weight-space-programming",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45391",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang et al.",
+   "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "pdf": "https://arxiv.org/pdf/2612.45391",
+   "upvotes": 80,
+   "github": "https://github.com/merrick-lei/reelvolve",
+   "origin": "hf",
+   "ai_summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47620",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "authors": "The LYNIC Project Team",
+   "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47620",
+   "pdf": "https://arxiv.org/pdf/2612.47620",
+   "upvotes": 72,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.39189",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "authors": "Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei et al.",
+   "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience…",
+   "published": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39189",
+   "pdf": "https://arxiv.org/pdf/2612.39189",
+   "upvotes": 49,
+   "github": "https://github.com/Violet24K/MetaEnv",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47191",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu et al.",
+   "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges…",
+   "published": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47191",
+   "pdf": "https://arxiv.org/pdf/2612.47191",
+   "upvotes": 49,
+   "github": "https://github.com/luo0207/PreciseGen",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48633",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "authors": "Zhixiang Wei, Yongxiang Hua, Yunhang Shen, Zhangquan Chen et al.",
+   "abstract": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48633",
+   "pdf": "https://arxiv.org/pdf/2612.48633",
+   "upvotes": 46,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48539",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "authors": "Yingbo Xiao, Zhenyu Li, Bin Hu, Liujia Ma et al.",
+   "abstract": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48539",
+   "pdf": "https://arxiv.org/pdf/2612.48539",
+   "upvotes": 42,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.50728",
+   "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+   "authors": "Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi",
+   "abstract": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3…",
+   "published": "2026-12-31T15:43:03Z",
+   "url": "https://arxiv.org/abs/2612.50728",
+   "pdf": "https://arxiv.org/pdf/2612.50728",
+   "upvotes": 0,
+   "github": "https://github.com/katsushi-ikeuchi/LFO-BTG",
+   "origin": "arxiv",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.51130",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "authors": "Oliver Zahn",
+   "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered…",
+   "published": "2026-12-31T18:45:25Z",
+   "url": "https://arxiv.org/abs/2612.51130",
+   "pdf": "https://arxiv.org/pdf/2612.51130",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.51000",
+   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+   "authors": "Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue et al.",
+   "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin…",
+   "published": "2026-12-31T17:52:14Z",
+   "url": "https://arxiv.org/abs/2612.51000",
+   "pdf": "https://arxiv.org/pdf/2612.51000",
+   "upvotes": 0,
+   "github": "https://github.com/LHRLAB/SuperMem",
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.50970",
+   "title": "Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing",
+   "authors": "Shansi Han, Richard Qi, Chongji Chang",
+   "abstract": "Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity. In this paper, we present \\textbf{Forgedit-XL}, a unified diffusion editing framework built on Stable Diffusion XL (SDXL) that resolves the tension between reconstruction fidelity and editability. Rather than fine-tuning the full denoising backbone or sampling from uninformative Gaussian noise, Forgedit-XL learns lightweight reference cross-attention projections across all cross-attention layers of a frozen SDXL UNet, then applies selective cross-attention forgetting at inference by pruning deep intermediate blocks while retaining asymmetric weights across shallow encoder and decoder layers. During reverse diffusion, trajectories are initialized from a noised latent of the source image to anchor spatial layout and steered via per-token vector interpolation between source and target text embeddings. Comprehensive evaluations on TEdBench demonstrate that Forgedit-XL delivers faithful identity retention, precise prompt…",
+   "published": "2026-12-31T17:36:48Z",
+   "url": "https://arxiv.org/abs/2612.50970",
+   "pdf": "https://arxiv.org/pdf/2612.50970",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.50827",
+   "title": "AMIS: Advanced Metadata Intelligent System",
+   "authors": "Ala Eddine Laouir, Fatiha Idmhand, Sabine Loudcher, Melanie Bouland et al.",
+   "abstract": "A key step in ensuring that a document is findable on the Web, in accordance with the FAIR principles, is to describe it using rich metadata. In the field of digital humanities, producing such descriptions remains largely manual and time consuming. Existing work on automating this task treats the target vocabulary as an output schema to be filled, and assumes that the document contains the metadata to be extracted, an assumption that holds for scientific articles but rarely for literary and historical objects. To address these challenges, we present AMIS (Advanced Metadata Intelligent System), an LLM-based assistant designed to help humanities researchers create rich metadata. AMIS builds on the CAO\\_CRM ontology, and uses it as the structure of the reasoning itself: the formal definition of each semantic entity, its properties and the chronological order of the life cycle it describes determine what the language model is asked, in which order, and with what context. AMIS keeps the human in the loop, so that every decision remains with the user, and incorporates various RAG…",
+   "published": "2026-12-31T16:28:43Z",
+   "url": "https://arxiv.org/abs/2612.50827",
+   "pdf": "https://arxiv.org/pdf/2612.50827",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.IR",
+    "cs.AI",
+    "cs.DL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2405.14573",
+   "title": "AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents",
+   "year": 2024,
+   "authors": "Christopher Rawles, Sarah Clinckemaillie, Yifan Chang et al.",
+   "abstract": "Autonomous agents that execute human tasks by controlling computers can enhance human productivity and application accessibility. However, progress in this field will be driven by realistic and reproducible benchmarks. We present AndroidWorld, a fully functional Android environment that provides reward signals for 116 programmatic tasks across 20 real-world Android apps. Unlike existing interactive environments, which provide a static test set, AndroidWorld dynamically constructs tasks that are parameterized and expressed in natural language in unlimited ways, thus enabling testing on a much larger and more realistic suite of tasks. To ensure reproducibility, each task includes dedicated…",
+   "citations": 642,
+   "url": "https://arxiv.org/abs/2405.14573",
+   "cited_by": [
+    "MetaEnv: Learning to Build an Agent-Native World",
+    "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2305.15393",
+   "title": "LayoutGPT: Compositional Visual Planning and Generation with Large Language Models",
+   "year": 2023,
+   "authors": "Weixi Feng, Wanrong Zhu, Tsu-Jui Fu et al.",
+   "abstract": "Attaining a high degree of user controllability in visual generation often requires intricate, fine-grained inputs like layouts. However, such inputs impose a substantial burden on users when compared to simple text inputs. To address the issue, we study how Large Language Models (LLMs) can serve as visual planners by generating layouts from text conditions, and thus collaborate with visual generative models. We propose LayoutGPT, a method to compose in-context visual demonstrations in style sheet language to enhance the visual planning skills of LLMs. LayoutGPT can generate plausible layouts in multiple domains, ranging from 2D images to 3D indoor scenes. LayoutGPT also shows superior…",
+   "citations": 596,
+   "url": "https://arxiv.org/abs/2305.15393",
+   "cited_by": [
+    "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.14161",
+   "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+   "year": 2024,
+   "authors": "Frank F. Xu, Yufan Song, Bo-Xuan Li et al.",
+   "abstract": "We interact with computers on an everyday basis, be it in everyday life or work, and many aspects of work can be done entirely with access to a computer and the Internet. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. But how performant are AI agents at accelerating or even autonomously performing work-related tasks? The answer to this question has important implications both for industry looking to adopt AI into their workflows and for economic policy to understand the effects that adoption of AI may have on the labor market. To measure the…",
+   "citations": 507,
+   "url": "https://arxiv.org/abs/2412.14161",
+   "cited_by": [
+    "Omni Agents' Last Exam",
+    "MetaEnv: Learning to Build an Agent-Native World"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2307.13854",
+   "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+   "year": 2023,
+   "authors": "Shuyan Zhou, Frank F. Xu, Hao Zhu et al.",
+   "abstract": "With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external…",
+   "citations": 2940,
+   "url": "https://arxiv.org/abs/2307.13854",
+   "cited_by": [
+    "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "Omni Agents' Last Exam",
+    "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1606.03498",
+   "title": "Improved Techniques for Training GANs",
+   "year": 2016,
+   "authors": "T. Salimans, I. Goodfellow, W. Zaremba et al.",
+   "abstract": "We present a variety of new architectural features and training procedures that we apply to the generative adversarial networks (GANs) framework. We focus on two applications of GANs: semi-supervised learning, and the generation of images that humans find visually realistic. Unlike most work on generative models, our primary goal is not to train a model that assigns high likelihood to test data, nor do we require the model to be able to learn well without using any labels. Using our new techniques, we achieve state-of-the-art results in semi-supervised classification on MNIST, CIFAR-10 and SVHN. The generated images are of high quality as confirmed by a visual Turing test: our model…",
+   "citations": 11182,
+   "url": "https://arxiv.org/abs/1606.03498",
+   "cited_by": [
+    "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2407.19056",
+   "title": "OfficeBench: Benchmarking Language Agents across Multiple Applications for Office Automation",
+   "year": 2024,
+   "authors": "Zi-Long Wang, Yuedong Cui, Li Zhong et al.",
+   "abstract": "Office automation significantly enhances human productivity by automatically finishing routine tasks in the workflow. Beyond the basic information extraction studied in much of the prior document AI literature, the office automation research should be extended to more realistic office tasks which require to integrate various information sources in the office system and produce outputs through a series of decision-making processes. We introduce OfficeBench, one of the first office automation benchmarks for evaluating current LLM agents' capability to address office tasks in realistic office workflows. OfficeBench requires LLM agents to perform feasible long-horizon planning, proficiently…",
+   "citations": 98,
+   "url": "https://arxiv.org/abs/2407.19056",
+   "cited_by": [
+    "MetaEnv: Learning to Build an Agent-Native World",
+    "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2022,
+   "authors": "Y. Lipman, Ricky T. Q. Chen, Heli Ben-Hamu et al.",
+   "abstract": "We introduce a new paradigm for generative modeling built on Continuous Normalizing Flows (CNFs), allowing us to train CNFs at unprecedented scale. Specifically, we present the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths. Flow Matching is compatible with a general family of Gaussian probability paths for transforming between noise and data samples -- which subsumes existing diffusion paths as specific instances. Interestingly, we find that employing FM with diffusion paths results in a more robust and stable alternative for training diffusion models. Furthermore, Flow Matching opens the…",
+   "citations": 9596,
+   "url": "https://arxiv.org/abs/2210.02747",
+   "cited_by": [
+    "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2404.07972",
+   "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+   "year": 2024,
+   "authors": "Tianbao Xie, Danyang Zhang, Ji-Xuan Chen et al.",
+   "abstract": "Autonomous agents that accomplish complex computer tasks with minimal human interventions have the potential to transform human-computer interaction, significantly enhancing accessibility and productivity. However, existing benchmarks either lack an interactive environment or are limited to environments specific to certain applications or domains, failing to reflect the diverse and complex nature of real-world computer use, thereby limiting the scope of tasks and agent scalability. To address this issue, we introduce OSWorld, the first-of-its-kind scalable, real computer environment for multimodal agents, supporting task setup, execution-based evaluation, and interactive learning across…",
+   "citations": 1863,
+   "url": "https://arxiv.org/abs/2404.07972",
+   "cited_by": [
+    "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "Omni Agents' Last Exam",
+    "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 19,
+  "stories": 10,
+  "videos": 2,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 318
+ }
+}

@@ -1,0 +1,609 @@
+{
+ "generated_at": "2026-12-08T15:36:42.084435+00:00",
+ "date": "2026-12-08",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+    "text": "74 points · 71 commentaires",
+    "ref": "news:39eb54304f5d"
+   },
+   {
+    "title": "Local LLM Development is here?",
+    "text": "79 points · 127 commentaires",
+    "ref": "news:719fb748b2d4"
+   },
+   {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "text": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "ref": "news:d225005933e1"
+   },
+   {
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "text": "120 points · 17 commentaires",
+    "ref": "news:ea46cd47175c"
+   },
+   {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "text": "151 points · 20 commentaires",
+    "ref": "news:dfa41f005002"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+    "text": "74 points · 71 commentaires",
+    "ref": "news:39eb54304f5d"
+   },
+   {
+    "title": "Local LLM Development is here?",
+    "text": "79 points · 127 commentaires",
+    "ref": "news:719fb748b2d4"
+   },
+   {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "text": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "ref": "news:d225005933e1"
+   },
+   {
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "text": "120 points · 17 commentaires",
+    "ref": "news:ea46cd47175c"
+   },
+   {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "text": "151 points · 20 commentaires",
+    "ref": "news:dfa41f005002"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "39eb54304f5d",
+   "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+   "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+   "source": "Hacker News",
+   "published": "2026-12-08T12:56:20+00:00",
+   "summary": "74 points · 71 commentaires",
+   "image": null,
+   "signal": 74,
+   "discussion": "https://news.ycombinator.com/item?id=50807583",
+   "score": 3.32,
+   "also": []
+  },
+  {
+   "id": "719fb748b2d4",
+   "title": "Local LLM Development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "source": "Hacker News",
+   "published": "2026-12-08T11:43:29+00:00",
+   "summary": "79 points · 127 commentaires",
+   "image": null,
+   "signal": 79,
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "score": 4.82,
+   "also": []
+  },
+  {
+   "id": "d225005933e1",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T11:00:00+00:00",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+   "image": null,
+   "signal": 0,
+   "score": 1.27,
+   "also": []
+  },
+  {
+   "id": "ea46cd47175c",
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "source": "Hacker News",
+   "published": "2026-12-08T07:54:20+00:00",
+   "summary": "120 points · 17 commentaires",
+   "image": null,
+   "signal": 120,
+   "discussion": "https://news.ycombinator.com/item?id=50805459",
+   "score": 3.46,
+   "also": []
+  },
+  {
+   "id": "dfa41f005002",
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/",
+   "source": "Hacker News",
+   "published": "2026-12-08T02:03:23+00:00",
+   "summary": "151 points · 20 commentaires",
+   "image": null,
+   "signal": 151,
+   "discussion": "https://news.ycombinator.com/item?id=50803387",
+   "score": 3.35,
+   "also": []
+  },
+  {
+   "id": "a941d232ddf2",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "published": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display…",
+   "image": null,
+   "signal": 0,
+   "score": 2.22,
+   "also": []
+  },
+  {
+   "id": "b9c85b8a1882",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch",
+   "published": "2026-12-07T23:21:34+00:00",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "image": null,
+   "signal": 0,
+   "score": 0.69,
+   "also": []
+  },
+  {
+   "id": "9b4ea3bd6d90",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "published": "2026-12-07T21:23:35+00:00",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "image": null,
+   "signal": 0,
+   "score": 0.59,
+   "also": []
+  },
+  {
+   "id": "eae7c6ad72be",
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "source": "Hacker News",
+   "published": "2026-12-07T18:47:02+00:00",
+   "summary": "118 points · 77 commentaires",
+   "image": null,
+   "signal": 118,
+   "discussion": "https://news.ycombinator.com/item?id=50798847",
+   "score": 2.79,
+   "also": []
+  },
+  {
+   "id": "d4327896f5ce",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "source": "Hacker News",
+   "published": "2026-12-07T15:39:06+00:00",
+   "summary": "440 points · 392 commentaires",
+   "image": null,
+   "signal": 440,
+   "discussion": "https://news.ycombinator.com/item?id=50796504",
+   "score": 3.68,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "9cAkSBXcPUk",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-08T14:23:44+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
+   "views": 7455,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047…",
+   "relevance": 0
+  },
+  {
+   "id": "phJuX__-a5Q",
+   "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+   "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+   "channel": "Machine Learning Street Talk",
+   "published": "2026-12-07T21:14:08+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/phJuX__-a5Q/hqdefault.jpg",
+   "views": 11885,
+   "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification…",
+   "relevance": 0
+  },
+  {
+   "id": "S402tNrNeg4",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "channel": "AI Explained",
+   "published": "2026-12-07T15:40:40+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
+   "views": 100158,
+   "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.05429",
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "authors": "Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu et al.",
+   "abstract": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05429",
+   "pdf": "https://arxiv.org/pdf/2612.05429",
+   "upvotes": 149,
+   "github": "https://github.com/shengshu-ai/Vidu-S3",
+   "origin": "hf",
+   "ai_summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05701",
+   "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "authors": "Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu et al.",
+   "abstract": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05701",
+   "pdf": "https://arxiv.org/pdf/2612.05701",
+   "upvotes": 110,
+   "github": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+   "origin": "hf",
+   "ai_summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11222",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "authors": "Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung et al.",
+   "abstract": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world.…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11222",
+   "pdf": "https://arxiv.org/pdf/2612.11222",
+   "upvotes": 98,
+   "github": "https://github.com/naver-ai/seoul-drive-model",
+   "origin": "hf",
+   "ai_summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.04464",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen et al.",
+   "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action…",
+   "published": "2026-12-02T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.04464",
+   "pdf": "https://arxiv.org/pdf/2612.04464",
+   "upvotes": 87,
+   "github": "https://github.com/SecondAct-AI/ORGWorld",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07395",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu et al.",
+   "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07395",
+   "pdf": "https://arxiv.org/pdf/2612.07395",
+   "upvotes": 55,
+   "github": null,
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11533",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "authors": "Haiquan Lu, Zigeng Chen, Xinchao Wang",
+   "abstract": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11533",
+   "pdf": "https://arxiv.org/pdf/2612.11533",
+   "upvotes": 54,
+   "github": "https://github.com/haiquanlu/LoopMax",
+   "origin": "hf",
+   "ai_summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.10935",
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "authors": "Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung et al.",
+   "abstract": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.10935",
+   "pdf": "https://arxiv.org/pdf/2612.10935",
+   "upvotes": 44,
+   "github": "https://github.com/cvlab-kaist/ManyUp",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07890",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang et al.",
+   "abstract": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07890",
+   "pdf": "https://arxiv.org/pdf/2612.07890",
+   "upvotes": 41,
+   "github": "https://github.com/robingg1/CodeV",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07628",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "authors": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
+   "abstract": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07628",
+   "pdf": "https://arxiv.org/pdf/2612.07628",
+   "upvotes": 35,
+   "github": "https://github.com/SNU-VGILab/pokeworld",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07585",
+   "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+   "authors": "Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao et al.",
+   "abstract": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragment, naming it requires the same object-level context that decides what comes next. A per-cell readout therefore predicts categories after each feature token in the shared causal state, adding no tokens. To prevent hollow objects, complete targets and 3D attribute supervision preserve surfaces rendering rarely sees. On 3D-FRONT, UniGaussianGPT achieves state-of-the-art semantic segmentation, visual fidelity, and layout coherence, surpassing dedicated 3D and multi-view segmenters. Ablations further confirm that semantic supervision improves generated layouts.",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07585",
+   "pdf": "https://arxiv.org/pdf/2612.07585",
+   "upvotes": 34,
+   "github": "https://github.com/AresCheah/UniGaussianGPT",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11687",
+   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+   "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+   "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit…",
+   "published": "2026-12-07T18:53:35Z",
+   "url": "https://arxiv.org/abs/2612.11687",
+   "pdf": "https://arxiv.org/pdf/2612.11687",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11686",
+   "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+   "authors": "Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge et al.",
+   "abstract": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning…",
+   "published": "2026-12-07T18:53:34Z",
+   "url": "https://arxiv.org/abs/2612.11686",
+   "pdf": "https://arxiv.org/pdf/2612.11686",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11435",
+   "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+   "authors": "Sanghwan Kim, Kristiyan Sakalyan, Leo Schwinn, Quentin Bouniot et al.",
+   "abstract": "Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one. These evaluations target pretrained or instruction-tuned LLMs, whereas deployed models undergo a longer training pipeline that adds multimodal continual pretraining, supervised fine-tuning, and reinforcement learning. We investigate whether the recursive structure that these methods rely on survives this pipeline. We measure a recursion budget, the fraction of instances that the default forward pass gets wrong but some recursion route gets right, by exhaustively evaluating every route in a small, closed recursion family. Tracking it across the training stages of several LLM and multimodal LLM (MLLM) families, we find that the budget is large in pretrained models and shrinks along the pipeline, and what remains becomes harder to reach. Test-time routing methods that improve the pretrained LLM…",
+   "published": "2026-12-07T16:36:41Z",
+   "url": "https://arxiv.org/abs/2612.11435",
+   "pdf": "https://arxiv.org/pdf/2612.11435",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11715",
+   "title": "LoopViM: Looped Visual Memory Transformer",
+   "authors": "Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma et al.",
+   "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a…",
+   "published": "2026-12-07T18:59:47Z",
+   "url": "https://arxiv.org/abs/2612.11715",
+   "pdf": "https://arxiv.org/pdf/2612.11715",
+   "upvotes": 0,
+   "github": "https://github.com/Inception3D/LoopViM",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11712",
+   "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+   "authors": "Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang et al.",
+   "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that…",
+   "published": "2026-12-07T18:59:32Z",
+   "url": "https://arxiv.org/abs/2612.11712",
+   "pdf": "https://arxiv.org/pdf/2612.11712",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "1011.0686",
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "year": 2010,
+   "authors": "Stéphane Ross, G. Gordon, J. Bagnell",
+   "abstract": "Sequential prediction problems such as imitation learning, where future observations depend on previous predictions (actions), violate the common i.i.d. assumptions made in statistical learning. This leads to poor performance in theory and often in practice. Some recent approaches provide stronger guarantees in this setting, but remain somewhat unsatisfactory as they train either non-stationary or stochastic policies and require a large number of iterations. In this paper, we propose a new iterative algorithm, which trains a stationary deterministic policy, that can be seen as a no regret algorithm in an online learning setting. We show that any such no regret algorithm, combined with…",
+   "citations": 5421,
+   "url": "https://arxiv.org/abs/1011.0686",
+   "cited_by": [
+    "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2305.15334",
+   "title": "Gorilla: Large Language Model Connected with Massive APIs",
+   "year": 2023,
+   "authors": "Shishir G. Patil, Tianjun Zhang, Xin Wang et al.",
+   "abstract": "Large Language Models (LLMs) have seen an impressive wave of advances recently, with models now excelling in a variety of tasks, such as mathematical reasoning and program synthesis. However, their potential to effectively use tools via API calls remains unfulfilled. This is a challenging task even for today's state-of-the-art LLMs such as GPT-4, largely due to their inability to generate accurate input arguments and their tendency to hallucinate the wrong usage of an API call. We release Gorilla, a finetuned LLaMA-based model that surpasses the performance of GPT-4 on writing API calls. When combined with a document retriever, Gorilla demonstrates a strong capability to adapt to test-time…",
+   "citations": 1988,
+   "url": "https://arxiv.org/abs/2305.15334",
+   "cited_by": [
+    "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "authors": "Ashish Vaswani, Noam Shazeer, N. Parmar et al.",
+   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including…",
+   "citations": 207863,
+   "url": "https://arxiv.org/abs/1706.03762",
+   "cited_by": [
+    "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.14161",
+   "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+   "year": 2024,
+   "authors": "Frank F. Xu, Yufan Song, Bo-Xuan Li et al.",
+   "abstract": "We interact with computers on an everyday basis, be it in everyday life or work, and many aspects of work can be done entirely with access to a computer and the Internet. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. But how performant are AI agents at accelerating or even autonomously performing work-related tasks? The answer to this question has important implications both for industry looking to adopt AI into their workflows and for economic policy to understand the effects that adoption of AI may have on the labor market. To measure the…",
+   "citations": 445,
+   "url": "https://arxiv.org/abs/2412.14161",
+   "cited_by": [
+    "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1703.03400",
+   "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+   "year": 2017,
+   "authors": "C. Finn, P. Abbeel, S. Levine",
+   "abstract": "We propose an algorithm for meta-learning that is model-agnostic, in the sense that it is compatible with any model trained with gradient descent and applicable to a variety of different learning problems, including classification, regression, and reinforcement learning. The goal of meta-learning is to train a model on a variety of learning tasks, such that it can solve new learning tasks using only a small number of training samples. In our approach, the parameters of the model are explicitly trained such that a small number of gradient steps with a small amount of training data from a new task will produce good generalization performance on that task. In effect, our method trains the…",
+   "citations": 15924,
+   "url": "https://arxiv.org/abs/1703.03400",
+   "cited_by": [
+    "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1612.00796",
+   "title": "Overcoming catastrophic forgetting in neural networks",
+   "year": 2016,
+   "authors": "J. Kirkpatrick, Razvan Pascanu, N. Rabinowitz et al.",
+   "abstract": "Significance Deep neural networks are currently the most successful machine-learning technique for solving a variety of tasks, including language translation, image classification, and image generation. One weakness of such models is that, unlike humans, they are unable to learn multiple tasks sequentially. In this work we propose a practical solution to train such models sequentially by protecting the weights important for previous tasks. This approach, inspired by synaptic consolidation in neuroscience, enables state of the art results on multiple reinforcement learning problems experienced sequentially. The ability to learn tasks in a sequential fashion is crucial to the development of…",
+   "citations": 12144,
+   "url": "https://arxiv.org/abs/1612.00796",
+   "cited_by": [
+    "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2009.03300",
+   "title": "Measuring Massive Multitask Language Understanding",
+   "year": 2020,
+   "authors": "Dan Hendrycks, Collin Burns, Steven Basart et al.",
+   "abstract": "We propose a new test to measure a text model's multitask accuracy. The test covers 57 tasks including elementary mathematics, US history, computer science, law, and more. To attain high accuracy on this test, models must possess extensive world knowledge and problem solving ability. We find that while most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average. However, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy. Models also have lopsided performance and frequently do not know when they are wrong. Worse, they still…",
+   "citations": 10879,
+   "url": "https://arxiv.org/abs/2009.03300",
+   "cited_by": [
+    "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2303.11366",
+   "title": "Reflexion: language agents with verbal reinforcement learning",
+   "year": 2023,
+   "authors": "Noah Shinn, Federico Cassano, Edward M. Berman et al.",
+   "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent…",
+   "citations": 7308,
+   "url": "https://arxiv.org/abs/2303.11366",
+   "cited_by": [
+    "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 24,
+  "stories": 10,
+  "videos": 3,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 308
+ }
+}

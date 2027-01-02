@@ -1,0 +1,689 @@
+{
+ "generated_at": "2026-12-17T11:02:35.632382+00:00",
+ "date": "2026-12-17",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "text": "271 points · 261 commentaires",
+    "ref": "news:1243c73f5074"
+   },
+   {
+    "title": "I don't want your goddamn Claude output",
+    "text": "1574 points · 708 commentaires",
+    "ref": "news:ae943c8f3d36"
+   },
+   {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "text": "317 points · 79 commentaires",
+    "ref": "news:7ae2946bb0aa"
+   },
+   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "text": "",
+    "ref": "news:1b0d3f6ab7d7"
+   },
+   {
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "text": "228 points · 92 commentaires",
+    "ref": "news:c0248bc46773"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "text": "271 points · 261 commentaires",
+    "ref": "news:1243c73f5074"
+   },
+   {
+    "title": "I don't want your goddamn Claude output",
+    "text": "1574 points · 708 commentaires",
+    "ref": "news:ae943c8f3d36"
+   },
+   {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "text": "317 points · 79 commentaires",
+    "ref": "news:7ae2946bb0aa"
+   },
+   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "text": "",
+    "ref": "news:1b0d3f6ab7d7"
+   },
+   {
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "text": "228 points · 92 commentaires",
+    "ref": "news:c0248bc46773"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "1243c73f5074",
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "source": "Hacker News",
+   "published": "2026-12-17T04:20:49+00:00",
+   "summary": "271 points · 261 commentaires",
+   "image": null,
+   "signal": 271,
+   "discussion": "https://news.ycombinator.com/item?id=50930674",
+   "score": 4.15,
+   "also": []
+  },
+  {
+   "id": "ae943c8f3d36",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "source": "Hacker News",
+   "published": "2026-12-16T23:28:40+00:00",
+   "summary": "1574 points · 708 commentaires",
+   "image": null,
+   "signal": 1574,
+   "discussion": "https://news.ycombinator.com/item?id=50927814",
+   "score": 5.31,
+   "also": []
+  },
+  {
+   "id": "7ae2946bb0aa",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "published": "2026-12-16T23:02:25+00:00",
+   "summary": "317 points · 79 commentaires",
+   "image": null,
+   "signal": 317,
+   "discussion": "https://news.ycombinator.com/item?id=50927560",
+   "score": 4.01,
+   "also": []
+  },
+  {
+   "id": "1b0d3f6ab7d7",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "published": "2026-12-16T20:03:38+00:00",
+   "summary": "",
+   "image": null,
+   "signal": 0,
+   "score": 6.88,
+   "also": [
+    {
+     "source": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "discussion": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
+   "id": "c0248bc46773",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:53:55+00:00",
+   "summary": "228 points · 92 commentaires",
+   "image": null,
+   "signal": 228,
+   "discussion": "https://news.ycombinator.com/item?id=50922254",
+   "score": 4.94,
+   "also": []
+  },
+  {
+   "id": "a86a87e2bac1",
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:23:17+00:00",
+   "summary": "525 points · 216 commentaires",
+   "image": null,
+   "signal": 525,
+   "discussion": "https://news.ycombinator.com/item?id=50921804",
+   "score": 4.08,
+   "also": []
+  },
+  {
+   "id": "bc9e82c2ed0c",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:22:03+00:00",
+   "summary": "506 points · 375 commentaires",
+   "image": null,
+   "signal": 506,
+   "discussion": "https://news.ycombinator.com/item?id=50921788",
+   "score": 4.05,
+   "also": []
+  },
+  {
+   "id": "49d14c1f92e5",
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:03:28+00:00",
+   "summary": "710 points · 323 commentaires",
+   "image": null,
+   "signal": 710,
+   "discussion": "https://news.ycombinator.com/item?id=50921547",
+   "score": 4.31,
+   "also": []
+  },
+  {
+   "id": "418de61b1f0c",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "published": "2026-12-16T15:54:59+00:00",
+   "summary": "599 points · 234 commentaires",
+   "image": null,
+   "signal": 599,
+   "discussion": "https://news.ycombinator.com/item?id=50921426",
+   "score": 4.16,
+   "also": []
+  },
+  {
+   "id": "07fc61cf5d9f",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "Hacker News",
+   "published": "2026-12-16T15:19:06+00:00",
+   "summary": "526 points · 136 commentaires",
+   "image": null,
+   "signal": 526,
+   "discussion": "https://news.ycombinator.com/item?id=50920909",
+   "score": 4.03,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "j2OwxOGwadU",
+   "title": "This solution defies* expectations",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "channel": "3Blue1Brown",
+   "published": "2026-12-16T22:51:55+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+   "views": 448381,
+   "description": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form…",
+   "relevance": 0
+  },
+  {
+   "id": "a22ukUDFHgY",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T18:15:50+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+   "views": 5502,
+   "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how…",
+   "relevance": 0
+  },
+  {
+   "id": "kqsnjxIbCTg",
+   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T12:05:24+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+   "views": 7028,
+   "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your…",
+   "relevance": 0
+  },
+  {
+   "id": "gDcIGyv1BKI",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T10:28:33+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+   "views": 224567,
+   "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores…",
+   "relevance": 0
+  },
+  {
+   "id": "WsdgTvE8N4A",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-16T10:26:22+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+   "views": 272544,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664…",
+   "relevance": 0
+  },
+  {
+   "id": "7xRooahzm-8",
+   "title": "Making a track with Mathame and Lyria 4",
+   "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+   "channel": "Google DeepMind",
+   "published": "2026-12-15T17:57:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+   "views": 19478,
+   "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what…",
+   "relevance": 0
+  },
+  {
+   "id": "OvlxQGTuwow",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-15T12:39:27+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+   "views": 222512,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra…",
+   "relevance": 0
+  },
+  {
+   "id": "PG61RxSb-Sk",
+   "title": "Behind the scenes of Dear Upstairs Neighbors",
+   "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+   "channel": "Google DeepMind",
+   "published": "2026-12-14T21:03:59+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+   "views": 17209,
+   "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs…",
+   "relevance": 0
+  },
+  {
+   "id": "pcAHBLaR3jY",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-14T08:23:10+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+   "views": 206549,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper:…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.22573",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "authors": "Yao Zhang, Shijie Lian, Bin Yu, Haishan Liu et al.",
+   "abstract": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "pdf": "https://arxiv.org/pdf/2612.22573",
+   "upvotes": 250,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22396",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "authors": "Hao Ai, Qi Cai, Jingwen Chen, Yang Chen et al.",
+   "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "pdf": "https://arxiv.org/pdf/2612.22396",
+   "upvotes": 145,
+   "github": "https://github.com/HiDream-ai/API-World",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11568",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "authors": "Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin et al.",
+   "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "pdf": "https://arxiv.org/pdf/2612.11568",
+   "upvotes": 84,
+   "github": "https://github.com/Linxi000/attention-misalignment",
+   "origin": "hf",
+   "ai_summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.22951",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu et al.",
+   "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.22951",
+   "pdf": "https://arxiv.org/pdf/2612.22951",
+   "upvotes": 73,
+   "github": "https://github.com/TencentARC/JiT-World",
+   "origin": "hf",
+   "ai_summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.21728",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang et al.",
+   "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21728",
+   "pdf": "https://arxiv.org/pdf/2612.21728",
+   "upvotes": 49,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen et al.",
+   "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality.…",
+   "published": "2026-12-16T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "pdf": "https://arxiv.org/pdf/2612.25958",
+   "upvotes": 46,
+   "github": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.11004",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "authors": "Yijing Chen, Shaojie Zhang, Kaipeng Huang, Wenhui Tan et al.",
+   "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation…",
+   "published": "2026-12-15T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11004",
+   "pdf": "https://arxiv.org/pdf/2612.11004",
+   "upvotes": 41,
+   "github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+   "origin": "hf",
+   "ai_summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.18082",
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+   "authors": "CAMEL-AI. org, Guohao Li, Wendong Fan, Ziyi Yang et al.",
+   "abstract": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces designed for both autonomous coding agents and human developers. We empirically evaluate the framework on 30+ benchmarks and applications across several domains, demonstrating its generality and effectiveness. CAMEL is open-sourced under the Apache-2.0 license and has received over 18,000 stars and 2,200 forks.",
+   "published": "2026-12-11T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.18082",
+   "pdf": "https://arxiv.org/pdf/2612.18082",
+   "upvotes": 41,
+   "github": "https://github.com/camel-ai/camel",
+   "origin": "hf",
+   "ai_summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.21257",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "authors": "Tianle Niu, Junjie Chen, Yuhang Han, Qinming Zhou et al.",
+   "abstract": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21257",
+   "pdf": "https://arxiv.org/pdf/2612.21257",
+   "upvotes": 38,
+   "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.24800",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "authors": "Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong et al.",
+   "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to…",
+   "published": "2026-12-15T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.24800",
+   "pdf": "https://arxiv.org/pdf/2612.24800",
+   "upvotes": 37,
+   "github": "https://github.com/InternLM/Sage-Evolve",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27067",
+   "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+   "authors": "Peter Sushko, Guang Yang, Mingqian Zheng, Shakti Senthil et al.",
+   "abstract": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous…",
+   "published": "2026-12-16T17:54:57Z",
+   "url": "https://arxiv.org/abs/2612.27067",
+   "pdf": "https://arxiv.org/pdf/2612.27067",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27210",
+   "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+   "authors": "Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao et al.",
+   "abstract": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, in which coding agents generate images through structured scene construction, physical rendering, and iterative refinement. Despite its interpretability, editability, and verifiability, code-based image generation exhibits a substantial photorealism gap. We argue that much of this realism gap is a harness gap. To bridge it, we introduce a photographic agentic harness integrating three essential components: a physical world, a photographic camera, and a critical eye. The harness enables physically grounded scene construction, photographic rendering, and feedback-driven code refinement, without generative models or external assets. Across four frontier coding agents and 12,790 real photographs…",
+   "published": "2026-12-16T18:56:20Z",
+   "url": "https://arxiv.org/abs/2612.27210",
+   "pdf": "https://arxiv.org/pdf/2612.27210",
+   "upvotes": 0,
+   "github": "https://github.com/Jiacheng8/CEVR",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27115",
+   "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+   "authors": "Xinkun Wang, Linjie Li, Jiawei Gu, Ranjay Krishna",
+   "abstract": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%.…",
+   "published": "2026-12-16T18:20:35Z",
+   "url": "https://arxiv.org/abs/2612.27115",
+   "pdf": "https://arxiv.org/pdf/2612.27115",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27110",
+   "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+   "authors": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk",
+   "abstract": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine…",
+   "published": "2026-12-16T18:16:10Z",
+   "url": "https://arxiv.org/abs/2612.27110",
+   "pdf": "https://arxiv.org/pdf/2612.27110",
+   "upvotes": 0,
+   "github": "https://github.com/gdiaz95/Synthetic_data_generation_llm",
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27085",
+   "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+   "authors": "Dai Ba Nguyen, Tin Van Huynh, Kiet Van Nguyen, Ngan Luu-Thuy Nguyen",
+   "abstract": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain. ViOMuRe contains 5,452 LLM-generated items in six domains. All scores are computed on a human-audited gold set of 188 items (121 answerable items from 53 question clusters, 29 distractor-only and 38 no-context items), and the remaining items form a silver release for development and training. Our results also suggest that the LLM verifier we tested is not sufficient on its own for such items, because it missed most errors that require reasoning across passages. Evaluating 13 models, we find that correct answers often do not cite their support statement by statement. Exploratory analyses suggest that, for the most…",
+   "published": "2026-12-16T18:04:13Z",
+   "url": "https://arxiv.org/abs/2612.27085",
+   "pdf": "https://arxiv.org/pdf/2612.27085",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2203.02155",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "authors": "Long Ouyang, Jeff Wu, Xu Jiang et al.",
+   "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model…",
+   "citations": 26889,
+   "url": "https://arxiv.org/abs/2203.02155",
+   "cited_by": [
+    "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2408.06072",
+   "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
+   "year": 2024,
+   "authors": "Zhuo-Yi Yang, Jia-Yan Teng, Wen-Di Zheng et al.",
+   "abstract": "We present CogVideoX, a large-scale text-to-video generation model based on diffusion transformer, which can generate 10-second continuous videos aligned with text prompt, with a frame rate of 16 fps and resolution of 768 * 1360 pixels. Previous video generation models often had limited movement and short durations, and is difficult to generate videos with coherent narratives based on text. We propose several designs to address these issues. First, we propose a 3D Variational Autoencoder (VAE) to compress videos along both spatial and temporal dimensions, to improve both compression rate and video fidelity. Second, to improve the text-video alignment, we propose an expert transformer with…",
+   "citations": 2991,
+   "url": "https://arxiv.org/abs/2408.06072",
+   "cited_by": [
+    "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2402.15391",
+   "title": "Genie: Generative Interactive Environments",
+   "year": 2024,
+   "authors": "Jake Bruce, Michael D. Dennis, Ashley Edwards et al.",
+   "abstract": "We introduce Genie, the first generative interactive environment trained in an unsupervised manner from unlabelled Internet videos. The model can be prompted to generate an endless variety of action-controllable virtual worlds described through text, synthetic images, photographs, and even sketches. At 11B parameters, Genie can be considered a foundation world model. It is comprised of a spatiotemporal video tokenizer, an autoregressive dynamics model, and a simple and scalable latent action model. Genie enables users to act in the generated environments on a frame-by-frame basis despite training without any ground-truth action labels or other domain-specific requirements typically found in…",
+   "citations": 1277,
+   "url": "https://arxiv.org/abs/2402.15391",
+   "cited_by": [
+    "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "authors": "A. Dosovitskiy, L. Beyer, Alexander Kolesnikov et al.",
+   "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional networks while keeping their overall structure in place. We show that this reliance on CNNs is not necessary and a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data and transferred to multiple mid-sized or small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision…",
+   "citations": 77361,
+   "url": "https://arxiv.org/abs/2010.11929",
+   "cited_by": [
+    "360°-JEPA: Latent Prediction Is All You Need"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2002.05709",
+   "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+   "year": 2020,
+   "authors": "Ting Chen, Simon Kornblith, Mohammad Norouzi et al.",
+   "abstract": "This paper presents SimCLR: a simple framework for contrastive learning of visual representations. We simplify recently proposed contrastive self-supervised learning algorithms without requiring specialized architectures or a memory bank. In order to understand what enables the contrastive prediction tasks to learn useful representations, we systematically study the major components of our framework. We show that (1) composition of data augmentations plays a critical role in defining effective predictive tasks, (2) introducing a learnable nonlinear transformation between the representation and the contrastive loss substantially improves the quality of the learned representations, and (3)…",
+   "citations": 28097,
+   "url": "https://arxiv.org/abs/2002.05709",
+   "cited_by": [
+    "360°-JEPA: Latent Prediction Is All You Need"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.02643",
+   "title": "Segment Anything",
+   "year": 2023,
+   "authors": "A. Kirillov, Eric Mintun, Nikhila Ravi et al.",
+   "abstract": "We introduce the Segment Anything (SA) project: a new task, model, and dataset for image segmentation. Using our efficient model in a data collection loop, we built the largest segmentation dataset to date (by far), with over 1 billion masks on 11M licensed and privacy respecting images. The model is designed and trained to be promptable, so it can transfer zero-shot to new image distributions and tasks. We evaluate its capabilities on numerous tasks and find that its zero-shot performance is impressive – often competitive with or even superior to prior fully supervised results. We are releasing the Segment Anything Model (SAM) and corresponding dataset (SA-1B) of 1B masks and 11M images at…",
+   "citations": 17894,
+   "url": "https://arxiv.org/abs/2304.02643",
+   "cited_by": [
+    "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1911.05722",
+   "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+   "year": 2019,
+   "authors": "Kaiming He, Haoqi Fan, Yuxin Wu et al.",
+   "abstract": "We present Momentum Contrast (MoCo) for unsupervised visual representation learning. From a perspective on contrastive learning as dictionary look-up, we build a dynamic dictionary with a queue and a moving-averaged encoder. This enables building a large and consistent dictionary on-the-fly that facilitates contrastive unsupervised learning. MoCo provides competitive results under the common linear protocol on ImageNet classification. More importantly, the representations learned by MoCo transfer well to downstream tasks. MoCo can outperform its supervised pre-training counterpart in 7 detection/segmentation tasks on PASCAL VOC, COCO, and other datasets, sometimes surpassing it by large…",
+   "citations": 16639,
+   "url": "https://arxiv.org/abs/1911.05722",
+   "cited_by": [
+    "360°-JEPA: Latent Prediction Is All You Need"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2306.05685",
+   "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+   "year": 2023,
+   "authors": "Lian-Min Zheng, Wei-Lin Chiang, Ying Sheng et al.",
+   "abstract": "Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results…",
+   "citations": 14380,
+   "url": "https://arxiv.org/abs/2306.05685",
+   "cited_by": [
+    "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 52,
+  "stories": 10,
+  "videos": 9,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 219
+ }
+}

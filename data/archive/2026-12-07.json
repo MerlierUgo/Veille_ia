@@ -1,0 +1,591 @@
+{
+ "generated_at": "2026-12-07T15:27:41.289002+00:00",
+ "date": "2026-12-07",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "text": "147 points · 43 commentaires",
+    "ref": "news:c23e5b105743"
+   },
+   {
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "text": "136 points · 108 commentaires",
+    "ref": "news:68ad145706fc"
+   },
+   {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "text": "521 points · 155 commentaires",
+    "ref": "news:597141b7e5cc"
+   },
+   {
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "text": "220 points · 74 commentaires",
+    "ref": "news:84a18174b9ec"
+   },
+   {
+    "title": "StudyBolt – Every AI study tool combined into one platform",
+    "text": "103 points · 0 commentaires",
+    "ref": "news:2603d008b7ae"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "text": "147 points · 43 commentaires",
+    "ref": "news:c23e5b105743"
+   },
+   {
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "text": "136 points · 108 commentaires",
+    "ref": "news:68ad145706fc"
+   },
+   {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "text": "521 points · 155 commentaires",
+    "ref": "news:597141b7e5cc"
+   },
+   {
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "text": "220 points · 74 commentaires",
+    "ref": "news:84a18174b9ec"
+   },
+   {
+    "title": "StudyBolt – Every AI study tool combined into one platform",
+    "text": "103 points · 0 commentaires",
+    "ref": "news:2603d008b7ae"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "c23e5b105743",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "source": "Hacker News",
+   "published": "2026-12-07T07:08:03+00:00",
+   "summary": "147 points · 43 commentaires",
+   "image": null,
+   "signal": 147,
+   "discussion": "https://news.ycombinator.com/item?id=50792109",
+   "score": 3.58,
+   "also": []
+  },
+  {
+   "id": "68ad145706fc",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "source": "Hacker News",
+   "published": "2026-12-07T03:10:45+00:00",
+   "summary": "136 points · 108 commentaires",
+   "image": null,
+   "signal": 136,
+   "discussion": "https://news.ycombinator.com/item?id=50790538",
+   "score": 3.32,
+   "also": []
+  },
+  {
+   "id": "597141b7e5cc",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source": "Hacker News",
+   "published": "2026-12-06T22:53:09+00:00",
+   "summary": "521 points · 155 commentaires",
+   "image": null,
+   "signal": 521,
+   "discussion": "https://news.ycombinator.com/item?id=50788769",
+   "score": 4.18,
+   "also": []
+  },
+  {
+   "id": "84a18174b9ec",
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "source": "Hacker News",
+   "published": "2026-12-06T21:33:36+00:00",
+   "summary": "220 points · 74 commentaires",
+   "image": null,
+   "signal": 220,
+   "discussion": "https://news.ycombinator.com/item?id=50788025",
+   "score": 4.93,
+   "also": []
+  },
+  {
+   "id": "2603d008b7ae",
+   "title": "StudyBolt – Every AI study tool combined into one platform",
+   "url": "https://studybolt.ai/",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:59:31+00:00",
+   "summary": "103 points · 0 commentaires",
+   "image": null,
+   "signal": 103,
+   "discussion": "https://news.ycombinator.com/item?id=50787683",
+   "score": 2.79,
+   "also": []
+  },
+  {
+   "id": "2fd1b547f226",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:29:13+00:00",
+   "summary": "416 points · 414 commentaires",
+   "image": null,
+   "signal": 416,
+   "discussion": "https://news.ycombinator.com/item?id=50787397",
+   "score": 3.88,
+   "also": []
+  },
+  {
+   "id": "9365393c5cb8",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:21:36+00:00",
+   "summary": "696 points · 380 commentaires",
+   "image": null,
+   "signal": 696,
+   "discussion": "https://news.ycombinator.com/item?id=50787332",
+   "score": 4.28,
+   "also": []
+  },
+  {
+   "id": "4b3fac51bd36",
+   "title": "Learnings from running an LLM honeypot network",
+   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:02:17+00:00",
+   "summary": "113 points · 21 commentaires",
+   "image": null,
+   "signal": 113,
+   "discussion": "https://news.ycombinator.com/item?id=50787125",
+   "score": 4.32,
+   "also": []
+  },
+  {
+   "id": "cc1f9018dde7",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Hacker News",
+   "published": "2026-12-06T17:08:35+00:00",
+   "summary": "99 points · 34 commentaires",
+   "image": null,
+   "signal": 99,
+   "discussion": "https://news.ycombinator.com/item?id=50785466",
+   "score": 2.57,
+   "also": []
+  },
+  {
+   "id": "f2d94beae2b6",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "source": "Hacker News",
+   "published": "2026-12-06T16:04:41+00:00",
+   "summary": "954 points · 334 commentaires",
+   "image": null,
+   "signal": 954,
+   "discussion": "https://news.ycombinator.com/item?id=50784883",
+   "score": 4.32,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "XIuZWuY_MB0",
+   "title": "AI, jobs and the future of the economy",
+   "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+   "channel": "Google DeepMind",
+   "published": "2026-12-03T18:09:58+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+   "views": 278908,
+   "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.06322",
+   "title": "Agentic Geometric Perception",
+   "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su et al.",
+   "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.06322",
+   "pdf": "https://arxiv.org/pdf/2612.06322",
+   "upvotes": 85,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.04464",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen et al.",
+   "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action…",
+   "published": "2026-12-02T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.04464",
+   "pdf": "https://arxiv.org/pdf/2612.04464",
+   "upvotes": 75,
+   "github": "https://github.com/SecondAct-AI/ORGWorld",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05524",
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "authors": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu et al.",
+   "abstract": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05524",
+   "pdf": "https://arxiv.org/pdf/2612.05524",
+   "upvotes": 52,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07395",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu et al.",
+   "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07395",
+   "pdf": "https://arxiv.org/pdf/2612.07395",
+   "upvotes": 43,
+   "github": null,
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.05163",
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu et al.",
+   "abstract": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.05163",
+   "pdf": "https://arxiv.org/pdf/2612.05163",
+   "upvotes": 42,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06137",
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao et al.",
+   "abstract": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these signals, letting operators tune blocking strictness or append questions for unseen domains without retraining. Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and…",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.06137",
+   "pdf": "https://arxiv.org/pdf/2612.06137",
+   "upvotes": 41,
+   "github": null,
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07890",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang et al.",
+   "abstract": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07890",
+   "pdf": "https://arxiv.org/pdf/2612.07890",
+   "upvotes": 35,
+   "github": "https://github.com/robingg1/CodeV",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.06310",
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "authors": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
+   "abstract": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.",
+   "published": "2026-12-03T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.06310",
+   "pdf": "https://arxiv.org/pdf/2612.06310",
+   "upvotes": 35,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.35062",
+   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "authors": "Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang et al.",
+   "abstract": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.35062",
+   "pdf": "https://arxiv.org/pdf/2611.35062",
+   "upvotes": 29,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07628",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "authors": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
+   "abstract": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require…",
+   "published": "2026-12-04T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.07628",
+   "pdf": "https://arxiv.org/pdf/2612.07628",
+   "upvotes": 27,
+   "github": "https://github.com/SNU-VGILab/pokeworld",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07498",
+   "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+   "authors": "Xunlan Zhou, Chang Xu, Kaixin Wang, Xianliang Yang et al.",
+   "abstract": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberates, often rendering its decisions outdated. We introduce JOYTWIN, an asynchronous dual-system agent that separates high-level reasoning from reactive visuomotor control. A deliberative Planner reasons about the task and formulates subgoals, while a fast multimodal Executor continuously observes and acts in the game during deliberation. The Planner can also directly interact with the game when necessary, allowing the two systems to handle complementary aspects of complex tasks. Without game-specific training, JOYTWIN outperforms the current state-of-the-art game agent VISTA, winning 20 out of 28 matchups across 20 real-time 3D games under the same deliberative backbone. Despite introducing an additional control loop, JOYTWIN reduces overall inference costs by 32.7% across the benchmark (30.8% in single-agent games and 34.6% in competitive matches).",
+   "published": "2026-12-04T13:54:03Z",
+   "url": "https://arxiv.org/abs/2612.07498",
+   "pdf": "https://arxiv.org/pdf/2612.07498",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 5,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07885",
+   "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+   "authors": "Yi-Chia Chen, Simon Frieder",
+   "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure…",
+   "published": "2026-12-04T17:55:23Z",
+   "url": "https://arxiv.org/abs/2612.07885",
+   "pdf": "https://arxiv.org/pdf/2612.07885",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07862",
+   "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+   "authors": "José-María Gutiérrez-Martínez, Luis de-Marcos, Manuel Goyanes",
+   "abstract": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among…",
+   "published": "2026-12-04T17:40:19Z",
+   "url": "https://arxiv.org/abs/2612.07862",
+   "pdf": "https://arxiv.org/pdf/2612.07862",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07644",
+   "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+   "authors": "Xiaoning Yu, Lei Liu, Wuyang Zhang, Jiahui Huang et al.",
+   "abstract": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision,…",
+   "published": "2026-12-04T15:24:39Z",
+   "url": "https://arxiv.org/abs/2612.07644",
+   "pdf": "https://arxiv.org/pdf/2612.07644",
+   "upvotes": 0,
+   "github": "https://github.com/USTC-AI4EEE/StormDesk",
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.07926",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "authors": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+   "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18…",
+   "published": "2026-12-04T18:31:24Z",
+   "url": "https://arxiv.org/abs/2612.07926",
+   "pdf": "https://arxiv.org/pdf/2612.07926",
+   "upvotes": 0,
+   "github": "https://github.com/Xinyu-XC/underpar",
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2304.03442",
+   "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+   "year": 2023,
+   "authors": "J. Park, Joseph O'Brien, C. Cai et al.",
+   "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent’s experiences using natural…",
+   "citations": 6872,
+   "url": "https://arxiv.org/abs/2304.03442",
+   "cited_by": [
+    "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2310.06770",
+   "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+   "year": 2023,
+   "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig et al.",
+   "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in…",
+   "citations": 5353,
+   "url": "https://arxiv.org/abs/2310.06770",
+   "cited_by": [
+    "Agentic Geometric Perception",
+    "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2405.15793",
+   "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+   "year": 2024,
+   "authors": "John Yang, Carlos E. Jimenez, Alexander Wettig et al.",
+   "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom…",
+   "citations": 2802,
+   "url": "https://arxiv.org/abs/2405.15793",
+   "cited_by": [
+    "Agentic Geometric Perception",
+    "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.07772",
+   "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models",
+   "year": 2024,
+   "authors": "Tianwei Yin, Qiang Zhang, Richard Zhang et al.",
+   "abstract": "Current video diffusion models achieve impressive generation quality but struggle in interactive applications due to bidirectional attention dependencies. The generation of a single frame requires the model to process the entire sequence, including the future. We address this limitation by adapting a pretrained bidirectional diffusion transformer to an autoregressive transformer that generates frames on-the-fly. To further reduce latency, we extend distribution matching distillation (DMD) to videos, distilling 50-step diffusion model into a 4-step generator. To enable stable and high-quality distillation, we introduce a student initialization scheme based on teacher’s ODE trajectories, as…",
+   "citations": 649,
+   "url": "https://arxiv.org/abs/2412.07772",
+   "cited_by": [
+    "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1706.04599",
+   "title": "On Calibration of Modern Neural Networks",
+   "year": 2017,
+   "authors": "Chuan Guo, Geoff Pleiss, Yu Sun et al.",
+   "abstract": "Confidence calibration -- the problem of predicting probability estimates representative of the true correctness likelihood -- is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple…",
+   "citations": 12154,
+   "url": "https://arxiv.org/abs/1706.04599",
+   "cited_by": [
+    "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2302.04761",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "year": 2023,
+   "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì et al.",
+   "abstract": "Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for…",
+   "citations": 7101,
+   "url": "https://arxiv.org/abs/2302.04761",
+   "cited_by": [
+    "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2307.15043",
+   "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+   "year": 2023,
+   "authors": "Andy Zou, Zifan Wang, Nicholas Carlini et al.",
+   "abstract": "Because\"out-of-the-box\"large language models are capable of generating a great deal of objectionable content, recent work has focused on aligning these models in an attempt to prevent undesirable generation. While there has been some success at circumventing these measures -- so-called\"jailbreaks\"against LLMs -- these attacks have required significant human ingenuity and are brittle in practice. In this paper, we propose a simple and effective attack method that causes aligned language models to generate objectionable behaviors. Specifically, our approach finds a suffix that, when attached to a wide range of queries for an LLM to produce objectionable content, aims to maximize the…",
+   "citations": 4272,
+   "url": "https://arxiv.org/abs/2307.15043",
+   "cited_by": [
+    "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1606.05830",
+   "title": "Past, Present, and Future of Simultaneous Localization and Mapping: Toward the Robust-Perception Age",
+   "year": 2016,
+   "authors": "César Cadena, Luca Carlone, Henry Carrillo et al.",
+   "abstract": "Simultaneous localization and mapping (SLAM) consists in the concurrent construction of a model of the environment (the map), and the estimation of the state of the robot moving within it. The SLAM community has made astonishing progress over the last 30 years, enabling large-scale real-world applications and witnessing a steady transition of this technology to industry. We survey the current state of SLAM and consider future directions. We start by presenting what is now the de-facto standard formulation for SLAM. We then review related work, covering a broad set of topics including robustness and scalability in long-term mapping, metric and semantic representations for mapping,…",
+   "citations": 3835,
+   "url": "https://arxiv.org/abs/1606.05830",
+   "cited_by": [
+    "Agentic Geometric Perception"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 24,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 151
+ }
+}

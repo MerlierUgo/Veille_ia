@@ -1,0 +1,592 @@
+{
+ "generated_at": "2026-11-30T15:32:20.031403+00:00",
+ "date": "2026-11-30",
+ "tldr": {
+  "headline": "Les titres du jour",
+  "points": [
+   {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+    "text": "206 points · 53 commentaires",
+    "ref": "news:aaf7a170ff7e"
+   },
+   {
+    "title": "AI is Now Smarter than Me",
+    "text": "74 points · 50 commentaires",
+    "ref": "news:aca57ea8df87"
+   },
+   {
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "text": "216 points · 185 commentaires",
+    "ref": "news:bb62c582697b"
+   },
+   {
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "text": "512 points · 172 commentaires",
+    "ref": "news:d84740a09530"
+   },
+   {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "text": "247 points · 212 commentaires",
+    "ref": "news:bff1c51cc215"
+   }
+  ],
+  "generated": false
+ },
+ "tldr_en": {
+  "headline": "Today's headlines",
+  "points": [
+   {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+    "text": "206 points · 53 commentaires",
+    "ref": "news:aaf7a170ff7e"
+   },
+   {
+    "title": "AI is Now Smarter than Me",
+    "text": "74 points · 50 commentaires",
+    "ref": "news:aca57ea8df87"
+   },
+   {
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "text": "216 points · 185 commentaires",
+    "ref": "news:bb62c582697b"
+   },
+   {
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "text": "512 points · 172 commentaires",
+    "ref": "news:d84740a09530"
+   },
+   {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "text": "247 points · 212 commentaires",
+    "ref": "news:bff1c51cc215"
+   }
+  ],
+  "generated": false
+ },
+ "news": [
+  {
+   "id": "aaf7a170ff7e",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "url": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "published": "2026-11-30T13:00:19+00:00",
+   "summary": "206 points · 53 commentaires",
+   "image": null,
+   "signal": 206,
+   "discussion": "https://news.ycombinator.com/item?id=50699217",
+   "score": 5.64,
+   "also": []
+  },
+  {
+   "id": "aca57ea8df87",
+   "title": "AI is Now Smarter than Me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "source": "Hacker News",
+   "published": "2026-11-30T12:56:40+00:00",
+   "summary": "74 points · 50 commentaires",
+   "image": null,
+   "signal": 74,
+   "discussion": "https://news.ycombinator.com/item?id=50699176",
+   "score": 3.33,
+   "also": []
+  },
+  {
+   "id": "bb62c582697b",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "source": "Hacker News",
+   "published": "2026-11-30T12:24:47+00:00",
+   "summary": "216 points · 185 commentaires",
+   "image": null,
+   "signal": 216,
+   "discussion": "https://news.ycombinator.com/item?id=50698903",
+   "score": 4.15,
+   "also": []
+  },
+  {
+   "id": "d84740a09530",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "source": "Hacker News",
+   "published": "2026-11-30T12:09:28+00:00",
+   "summary": "512 points · 172 commentaires",
+   "image": null,
+   "signal": 512,
+   "discussion": "https://news.ycombinator.com/item?id=50698797",
+   "score": 4.83,
+   "also": []
+  },
+  {
+   "id": "bff1c51cc215",
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "source": "Hacker News",
+   "published": "2026-11-30T00:53:27+00:00",
+   "summary": "247 points · 212 commentaires",
+   "image": null,
+   "signal": 247,
+   "discussion": "https://news.ycombinator.com/item?id=50694304",
+   "score": 3.68,
+   "also": []
+  },
+  {
+   "id": "ba7e4e05a7c0",
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "source": "Hacker News",
+   "published": "2026-11-29T23:39:37+00:00",
+   "summary": "452 points · 165 commentaires",
+   "image": null,
+   "signal": 452,
+   "discussion": "https://news.ycombinator.com/item?id=50693649",
+   "score": 4.1,
+   "also": []
+  },
+  {
+   "id": "1af241637b31",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "source": "Hacker News",
+   "published": "2026-11-29T21:46:02+00:00",
+   "summary": "291 points · 194 commentaires",
+   "image": null,
+   "signal": 291,
+   "discussion": "https://news.ycombinator.com/item?id=50692564",
+   "score": 3.66,
+   "also": []
+  },
+  {
+   "id": "f85e2047fdfb",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "source": "Hacker News",
+   "published": "2026-11-29T19:54:02+00:00",
+   "summary": "567 points · 485 commentaires",
+   "image": null,
+   "signal": 567,
+   "discussion": "https://news.ycombinator.com/item?id=50691466",
+   "score": 4.09,
+   "also": []
+  },
+  {
+   "id": "00d9fb80f81b",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "source": "Hacker News",
+   "published": "2026-11-29T18:28:11+00:00",
+   "summary": "305 points · 150 commentaires",
+   "image": null,
+   "signal": 305,
+   "discussion": "https://news.ycombinator.com/item?id=50690625",
+   "score": 3.53,
+   "also": []
+  },
+  {
+   "id": "8294b9955b98",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "source": "Hacker News",
+   "published": "2026-11-29T16:24:27+00:00",
+   "summary": "352 points · 99 commentaires",
+   "image": null,
+   "signal": 352,
+   "discussion": "https://news.ycombinator.com/item?id=50689389",
+   "score": 3.54,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "u6UYsl-KEoc",
+   "title": "DeepMind’s New AI Just Changed The AI Race",
+   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+   "channel": "Two Minute Papers",
+   "published": "2026-11-27T08:42:30+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg",
+   "views": 226093,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2611.34051",
+   "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+   "authors": "Xichong Zhang, Xixuan Hao, Zhichen Liu, Le Zhou et al.",
+   "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose , employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an O(T) upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.34051",
+   "pdf": "https://arxiv.org/pdf/2611.34051",
+   "upvotes": 144,
+   "github": null,
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.34232",
+   "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+   "authors": "Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin et al.",
+   "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.34232",
+   "pdf": "https://arxiv.org/pdf/2611.34232",
+   "upvotes": 122,
+   "github": "https://github.com/OS-Copilot/OS-Omni",
+   "origin": "hf",
+   "ai_summary": "A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.35081",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "authors": "Mingxiao Li, Zhijian Shu, Wei Yin, Jiawei Xu et al.",
+   "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.35081",
+   "pdf": "https://arxiv.org/pdf/2611.35081",
+   "upvotes": 104,
+   "github": "https://github.com/GarlicBa/EponaX",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.24578",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang, Rui Qian et al.",
+   "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on…",
+   "published": "2026-11-18T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.24578",
+   "pdf": "https://arxiv.org/pdf/2611.24578",
+   "upvotes": 82,
+   "github": "https://github.com/beita6969/BaseRSI",
+   "origin": "hf",
+   "ai_summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.34813",
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "authors": "Dezhi Luo, Fengyuan Yu, Haotian Zhang, Zehong Zhao et al.",
+   "abstract": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions. We therefore pose the same tasks, with identical inputs, output specification and evaluator, to both media: rather than denoising pixels, a coding agent writes a program that renders the answer video, which an unmodified rule-based evaluator scores. On VBVR-Pro-Bench (Xu et al., 2026), a 500-instance suite spanning five cognitive categories with symbolic ground truth, the agent receives the same first frame and prompt as the video model, with no access to ground truth, metadata or generation models, and one attempt per instance. Three closed-model agents (Codex with…",
+   "published": "2026-11-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.34813",
+   "pdf": "https://arxiv.org/pdf/2611.34813",
+   "upvotes": 73,
+   "github": null,
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.31619",
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "authors": "Arya Sikder, Sriram Pillutla",
+   "abstract": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43…",
+   "published": "2026-11-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.31619",
+   "pdf": "https://arxiv.org/pdf/2611.31619",
+   "upvotes": 60,
+   "github": "https://github.com/therealram18/vernier",
+   "origin": "hf",
+   "ai_summary": "A tool called Vernier measures the smallest score difference a time-series forecasting leaderboard can distinguish, showing that most boards cannot separate top entries and that ranking order can change with pool composition.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.36088",
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai et al.",
+   "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content,…",
+   "published": "2026-11-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.36088",
+   "pdf": "https://arxiv.org/pdf/2611.36088",
+   "upvotes": 57,
+   "github": "https://github.com/NJU-LINK/LongWM-Bench",
+   "origin": "hf",
+   "ai_summary": "LongWM-Bench evaluates interactive world models over extended rollouts, revealing that visual consistency does not guarantee reliable control, memory retention, or coherent scene evolution.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.32172",
+   "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+   "authors": "Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang et al.",
+   "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct…",
+   "published": "2026-11-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.32172",
+   "pdf": "https://arxiv.org/pdf/2611.32172",
+   "upvotes": 50,
+   "github": "https://github.com/MediaStorm-Tech/MediaStormBench",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37375",
+   "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+   "authors": "1 Team, Junhao Shen, Mingqi Gao, Zishan Xu et al.",
+   "abstract": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient…",
+   "published": "2026-11-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.37375",
+   "pdf": "https://arxiv.org/pdf/2611.37375",
+   "upvotes": 43,
+   "github": "https://github.com/LightDecision/lightdecision-1",
+   "origin": "hf",
+   "ai_summary": "A family of open-vocabulary multimodal decision models produces calibrated probability distributions over natural-language action or answer options in a single forward pass, using permutation-equivariant option scoring and reinforcement-learning-based post-training, and achieves strong embodied-agent results.",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.34703",
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "authors": "Jiacheng Zhang, Qixing Zhou, Haiyang Wang, Qipeng Gu et al.",
+   "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the…",
+   "published": "2026-11-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.34703",
+   "pdf": "https://arxiv.org/pdf/2611.34703",
+   "upvotes": 37,
+   "github": "https://github.com/LiberCoders/Maco-RL",
+   "origin": "hf",
+   "ai_summary": "Maco-RL scales mixed-task reinforcement learning through quota-based asynchronous rollout scheduling and Tri-Buffer Sampling, stabilizing training, allocating compute, and enabling continual domain expansion for stronger general agent capabilities.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37877",
+   "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+   "authors": "Xinyue Liang, Yue Zhou, Dianye Huang, Zhongliang Jiang",
+   "abstract": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder…",
+   "published": "2026-11-27T18:31:14Z",
+   "url": "https://arxiv.org/abs/2611.37877",
+   "pdf": "https://arxiv.org/pdf/2611.37877",
+   "upvotes": 0,
+   "github": "https://github.com/xy-liang22/EchoMERIT",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37849",
+   "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+   "authors": "Zhuotong Zhou, Qian Zeng, Zijun Liu, Wentao Liu et al.",
+   "abstract": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with sparse terminal rewards over long horizons. We propose Apprentice, a three-stage framework that trains a unified visual game agent across diverse games, leveraging lightweight programmatic experts that read internal game states during training as both offline demonstrators and online step-level judges. First, programmatic experts synthesize verified gameplay trajectories at high success rates, which are annotated offline with step-level rationales and goals. Second, Action-Focused Supervised Fine-Tuning cold-starts the agent while counteracting supervision dilution from verbose rationales and repetitive waiting steps without extra inference latency. Third, Expert-Guided On-Policy Learning updates the agent over truncated rollouts via criticality-adaptive on-policy imitation and…",
+   "published": "2026-11-27T18:10:08Z",
+   "url": "https://arxiv.org/abs/2611.37849",
+   "pdf": "https://arxiv.org/pdf/2611.37849",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37751",
+   "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
+   "authors": "Minjae Choi, Seung-gyeom Kim, Sukmin Yun, Insu Han",
+   "abstract": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning. When a near-2-bit reasoning model emits the end-of-thinking token (\\texttt{ }), it almost always completes its answer, and for most methods the accuracy of such responses stays close to full precision; a large share of the remaining errors (up to 47\\% for GPTQ) come from reasoning traces that never close. We trace this termination decision to a small subset of routed experts (approximately 2\\% of all routed experts) that are consistently selected at the end-of-thinking position but are largely overlooked by standard sensitivity metrics. Building on this finding, we propose RTAQ (Reasoning-Termination-Aware Quantization), a weight-only quantization pipeline with three stages: (1) constructing a bank of activation-weighted, DP-optimal scalar codebooks for every expert and…",
+   "published": "2026-11-27T16:55:49Z",
+   "url": "https://arxiv.org/abs/2611.37751",
+   "pdf": "https://arxiv.org/pdf/2611.37751",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37618",
+   "title": "Recombination without composition leads to systematic limits of meta-learned neural networks for compositionality",
+   "authors": "Hannah Willkomm, Tim Woydt, Antonia Wüst, Moritz Willig et al.",
+   "abstract": "Fodor and Pylyshyn argued that connectionist networks, lacking symbolic machinery, cannot support the structure-sensitive operations that systematic thought requires. Meta-learning for compositionality (MLC) has been offered as evidence that statistical learning alone suffices, a premise that has since been extended to human cognition and visual reasoning. We introduce a hierarchy of evidence for compositional competence, from benchmark accuracy through behavioural tests to grammar- level analysis, and evaluate MLC-trained Transformer and LSTM models. High benchmark accuracy mostly requires assigning new symbols to structures attested in meta-training. Systematic tests reveal within-range failures: accuracy declines with sequence and argument length, and the Transformer answers both parts of a two-rule chain correctly yet fails at their composition, while novel pairings of attested rule components succeed where single property changes fail at matched demonstration frequency. Success thus reflects recombination, not rule abstraction. MLC as trained provides no guarantee of…",
+   "published": "2026-11-27T15:34:54Z",
+   "url": "https://arxiv.org/abs/2611.37618",
+   "pdf": "https://arxiv.org/pdf/2611.37618",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2611.37579",
+   "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+   "authors": "Angel Villar-Corrales, Phillip Rust, Or Tal, Revant Teotia et al.",
+   "abstract": "Sight and sound provide complementary supervision on a shared time axis. Yet, audio-visual (AV) self-supervised methods commonly encode the two streams separately and align them only per clip, and few benchmarks require integrating them; we address both gaps. We introduce JEP-AV, a joint-embedding predictive architecture whose single transformer encodes video, audio, or both over a shared time axis. It predicts a teacher's assignments to learned prototypes (ProtoLoss) within and across modalities, using token-level and 500 ms chunk-level targets. Building on JEP-AV, we explore world modeling over its representation space: AVJ-WM, an autoregressive world model with modules designed for its features, predicts future AV states and plans through lightweight action adapters, and we compare it with diffusion world models (CDiT) trained on the same features. To evaluate cross-modal integration, we introduce two benchmarks: IntPhys-X, whose intuitive physics tasks can only be solved by combining sight and sound, from matching the two streams to reasoning over sound-action associations in…",
+   "published": "2026-11-27T15:02:28Z",
+   "url": "https://arxiv.org/abs/2611.37579",
+   "pdf": "https://arxiv.org/pdf/2611.37579",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV",
+    "cs.RO",
+    "cs.SD"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2310.06770",
+   "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+   "year": 2023,
+   "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig et al.",
+   "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in…",
+   "citations": 5177,
+   "url": "https://arxiv.org/abs/2310.06770",
+   "cited_by": [
+    "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2402.03300",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "year": 2024,
+   "authors": "Zhihong Shao, Peiyi Wang, Qi-Hao Zhu et al.",
+   "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key…",
+   "citations": 11391,
+   "url": "https://arxiv.org/abs/2402.03300",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2203.11171",
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "year": 2022,
+   "authors": "Xue-Zhi Wang, Jason Wei, Dale Schuurmans et al.",
+   "abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the…",
+   "citations": 8462,
+   "url": "https://arxiv.org/abs/2203.11171",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2303.17651",
+   "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+   "year": 2023,
+   "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta et al.",
+   "abstract": "Like humans, large language models (LLMs) do not always generate the best output on their first try. Motivated by how humans refine their written text, we introduce Self-Refine, an approach for improving initial outputs from LLMs through iterative feedback and refinement. The main idea is to generate an initial output using an LLMs; then, the same LLMs provides feedback for its output and uses it to refine itself, iteratively. Self-Refine does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider. We evaluate Self-Refine across 7 diverse tasks, ranging from dialog response…",
+   "citations": 5815,
+   "url": "https://arxiv.org/abs/2303.17651",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1011.0686",
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "year": 2010,
+   "authors": "Stéphane Ross, G. Gordon, J. Bagnell",
+   "abstract": "Sequential prediction problems such as imitation learning, where future observations depend on previous predictions (actions), violate the common i.i.d. assumptions made in statistical learning. This leads to poor performance in theory and often in practice. Some recent approaches provide stronger guarantees in this setting, but remain somewhat unsatisfactory as they train either non-stationary or stochastic policies and require a large number of iterations. In this paper, we propose a new iterative algorithm, which trains a stationary deterministic policy, that can be seen as a no regret algorithm in an online learning setting. We show that any such no regret algorithm, combined with…",
+   "citations": 5282,
+   "url": "https://arxiv.org/abs/1011.0686",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1511.05952",
+   "title": "Prioritized Experience Replay",
+   "year": 2015,
+   "authors": "T. Schaul, John Quan, I. Antonoglou et al.",
+   "abstract": "Experience replay lets online reinforcement learning agents remember and reuse experiences from the past. In prior work, experience transitions were uniformly sampled from a replay memory. However, this approach simply replays transitions at the same frequency that they were originally experienced, regardless of their significance. In this paper we develop a framework for prioritizing experience, so as to replay important transitions more frequently, and therefore learn more efficiently. We use prioritized experience replay in Deep Q-Networks (DQN), a reinforcement learning algorithm that achieved human-level performance across many Atari games. DQN with prioritized experience replay…",
+   "citations": 4857,
+   "url": "https://arxiv.org/abs/1511.05952",
+   "cited_by": [
+    "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1612.00837",
+   "title": "Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering",
+   "year": 2016,
+   "authors": "Yash Goyal, Tejas Khot, Aishwarya Agrawal et al.",
+   "abstract": "The problem of visual question answering (VQA) is of significant importance both as a challenging research question and for the rich set of applications it enables. In this context, however, inherent structure in our world and bias in our language tend to be a simpler signal for learning than visual modalities, resulting in VQA models that ignore visual information, leading to an inflated sense of their capability. We propose to counter these language priors for the task of VQA and make vision (the V in VQA) matter! Specifically, we balance the popular VQA dataset (Antol et al., in: ICCV, 2015) by collecting complementary images such that every question in our balanced dataset is associated…",
+   "citations": 4827,
+   "url": "https://arxiv.org/abs/1612.00837",
+   "cited_by": [
+    "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2202.05262",
+   "title": "Locating and Editing Factual Associations in GPT",
+   "year": 2022,
+   "authors": "Kevin Meng, David Bau, Alex J. Andonian et al.",
+   "abstract": "We analyze the storage and recall of factual associations in autoregressive transformer language models, finding evidence that these associations correspond to localized, directly-editable computations. We first develop a causal intervention for identifying neuron activations that are decisive in a model's factual predictions. This reveals a distinct set of steps in middle-layer feed-forward modules that mediate factual predictions while processing subject tokens. To test our hypothesis that these computations correspond to factual association recall, we modify feed-forward weights to update specific factual associations using Rank-One Model Editing (ROME). We find that ROME is effective on…",
+   "citations": 3888,
+   "url": "https://arxiv.org/abs/2202.05262",
+   "cited_by": [
+    "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 32,
+  "stories": 10,
+  "videos": 1,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 160
+ }
+}

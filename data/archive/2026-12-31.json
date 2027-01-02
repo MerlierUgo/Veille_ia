@@ -1,0 +1,610 @@
+{
+ "generated_at": "2026-12-31T12:28:50.190043+00:00",
+ "date": "2026-12-31",
+ "tldr": {
+  "headline": "Entre soupçons de télémétrie chez Anthropic et progrès des modèles interactifs, la maîtrise des données et des architectures domine l'actualité.",
+  "points": [
+   {
+    "title": "Télémétrie et vie privée autour d'Anthropic",
+    "text": "Des analyses révèlent qu'Anthropic a remplacé le composant Umber Finch par un nouveau mécanisme nommé Glistening Summit au sein de son environnement applicatif. Cette découverte fait écho à une plainte en recours collectif ciblant la confidentialité de Claude Desktop et à la présence de balises de suivi Sift. Ces éléments incitent les praticiens à surveiller de près les flux réseau de leurs outils locaux.",
+    "ref": "news:30b54bd9c8ee"
+   },
+   {
+    "title": "SpaceX a utilisé Anthropic pour entraîner Grok",
+    "text": "Des informations indiquent que SpaceX s'est appuyé sur les modèles d'Anthropic pour participer à l'entraînement de Grok. L'usage de sorties issues de modèles concurrents pour la distillation ou la génération de données synthétiques reste une pratique déterminante du secteur. Cela illustre les dépendances directes qui subsistent lors du développement des modèles frontières.",
+    "ref": "news:e8489d1ec8db"
+   },
+   {
+    "title": "GWM-Elysium-v1 : modèle de monde interactif temps réel",
+    "text": "Le projet GWM-Elysium-v1 introduit une architecture de modèle de monde pilotée par agents pour l'interaction audiovisuelle continue en streaming. Le système cherche à réconcilier la planification intelligente et la génération fluide tout en garantissant la cohérence des interactions. Ce travail adresse les limites des générateurs classiques face aux besoins de simulation dynamique interactive.",
+    "ref": "paper:2612.45408"
+   },
+   {
+    "title": "WoRV-0 : contrôle robotique compact par simulation",
+    "text": "WoRV-0 est un modèle vision-langage de 9 milliards de paramètres entraîné en simulation pour doter les robots de mémoire et de raisonnement. Alors que GPT-6 Astra affiche 92,1 % de succès en zero-shot sur RoboMME, les modèles ouverts comparés plafonnaient entre 2,6 % et 18,5 %. Ce résultat montre l'intérêt de la simulation pour renforcer le contrôle robotique natif en langage naturel.",
+    "ref": "paper:2612.47164"
+   },
+   {
+    "title": "Modification directe des poids par des agents",
+    "text": "Des chercheurs ont testé la capacité d'agents de code à améliorer des modèles en modifiant directement leurs poids sans calcul de gradient. L'amélioration du raisonnement s'avère difficile, le gain observé sur MATH-500 provenant principalement de la correction d'une boucle de répétition. Les agents parviennent en revanche à contrôler le formatage des réponses et à restructurer certaines architectures.",
+    "ref": "paper:2612.44245"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "Between telemetry scrutiny at Anthropic and advances in interactive world models, data governance and architecture control take center stage.",
+  "points": [
+   {
+    "title": "Privacy and Telemetry Concerns Around Anthropic",
+    "text": "Reports indicate that Anthropic replaced the Umber Finch component with a new tracking mechanism called Glistening Summit in its desktop environment. This follows a class action privacy complaint regarding Claude Desktop alongside investigations into Sift telemetry beacons. These developments prompt practitioners to scrutinize outbound network traffic from local developer tooling.",
+    "ref": "news:30b54bd9c8ee"
+   },
+   {
+    "title": "SpaceX Used Anthropic AI to Train Grok",
+    "text": "Reports reveal that SpaceX relied on Anthropic models to support the training process of Grok. Leveraging outputs from competing foundation models for synthetic data generation and distillation remains a common industry pattern. This highlights persistent operational cross-dependencies during the development of frontier systems.",
+    "ref": "news:e8489d1ec8db"
+   },
+   {
+    "title": "GWM-Elysium-v1: Real-Time Interactive World Models",
+    "text": "GWM-Elysium-v1 introduces an agent-driven world model framework designed for real-time omni streaming interaction. The approach aims to bridge intelligent planning and continuous audiovisual rendering while maintaining interaction consistency. It directly tackles the architectural gap between dynamic reasoning and real-time generative output.",
+    "ref": "paper:2612.45408"
+   },
+   {
+    "title": "WoRV-0: Native Robot Control with Simulation",
+    "text": "WoRV-0 is a compact 9B vision-language model trained entirely in simulation to provide robots with native memory and reasoning. While GPT-6 Astra achieves 92.1% zero-shot success on the RoboMME benchmark, open-weight baselines only reached 2.6% to 18.5%. This work validates simulation-based training to close the performance gap in text-driven robotic manipulation.",
+    "ref": "paper:2612.47164"
+   },
+   {
+    "title": "Direct Weight Editing by LLM Agents",
+    "text": "A new empirical study investigates whether coding agents without gradients can improve models by editing raw neural weights. Researchers found that boosting reasoning capability was challenging, as prior gains on MATH-500 mainly stemmed from patching a repetition bug. However, agents successfully enforced reply formats, repaired training defects, and restructured model components.",
+    "ref": "paper:2612.44245"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "25f6a5942fc5",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "source": "Hacker News",
+   "published": "2026-12-31T09:16:33+00:00",
+   "summary": "208 points · 172 commentaires",
+   "image": null,
+   "signal": 208,
+   "discussion": "https://news.ycombinator.com/item?id=51130327",
+   "score": 4.12,
+   "also": []
+  },
+  {
+   "id": "30ad3e9051d1",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "source": "Hacker News",
+   "published": "2026-12-31T08:50:46+00:00",
+   "summary": "447 points · 170 commentaires",
+   "image": null,
+   "signal": 447,
+   "discussion": "https://news.ycombinator.com/item?id=51130170",
+   "score": 4.71,
+   "also": []
+  },
+  {
+   "id": "5217b11db7ee",
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "source": "Hacker News",
+   "published": "2026-12-31T08:00:01+00:00",
+   "summary": "119 points · 36 commentaires",
+   "image": null,
+   "signal": 119,
+   "discussion": "https://news.ycombinator.com/item?id=51129875",
+   "score": 3.61,
+   "also": []
+  },
+  {
+   "id": "489bf7d77d5f",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "source": "Hacker News",
+   "published": "2026-12-31T05:56:02+00:00",
+   "summary": "189 points · 44 commentaires",
+   "image": null,
+   "signal": 189,
+   "discussion": "https://news.ycombinator.com/item?id=51129158",
+   "score": 3.88,
+   "also": []
+  },
+  {
+   "id": "390e8a7e6904",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "source": "Hacker News",
+   "published": "2026-12-31T04:22:03+00:00",
+   "summary": "270 points · 38 commentaires",
+   "image": null,
+   "signal": 270,
+   "discussion": "https://news.ycombinator.com/item?id=51128612",
+   "score": 4.08,
+   "also": []
+  },
+  {
+   "id": "30b54bd9c8ee",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "source": "Hacker News",
+   "published": "2026-12-31T01:14:32+00:00",
+   "summary": "550 points · 135 commentaires",
+   "image": null,
+   "signal": 550,
+   "discussion": "https://news.ycombinator.com/item?id=51127182",
+   "score": 4.49,
+   "also": []
+  },
+  {
+   "id": "8732c0572849",
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source": "Hacker News",
+   "published": "2026-12-30T20:14:05+00:00",
+   "summary": "192 points · 214 commentaires",
+   "image": null,
+   "signal": 192,
+   "discussion": "https://news.ycombinator.com/item?id=51123733",
+   "score": 3.4,
+   "also": []
+  },
+  {
+   "id": "e8489d1ec8db",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "published": "2026-12-30T18:09:34+00:00",
+   "summary": "534 points · 427 commentaires",
+   "image": null,
+   "signal": 534,
+   "discussion": "https://news.ycombinator.com/item?id=51121955",
+   "score": 4.12,
+   "also": []
+  },
+  {
+   "id": "067a916093b3",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "source": "Hacker News",
+   "published": "2026-12-30T16:38:29+00:00",
+   "summary": "1057 points · 227 commentaires",
+   "image": null,
+   "signal": 1057,
+   "discussion": "https://news.ycombinator.com/item?id=51120884",
+   "score": 4.58,
+   "also": []
+  },
+  {
+   "id": "6396aec831b3",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "Hacker News",
+   "published": "2026-12-30T16:34:35+00:00",
+   "summary": "611 points · 177 commentaires",
+   "image": null,
+   "signal": 611,
+   "discussion": "https://news.ycombinator.com/item?id=51120843",
+   "score": 5.64,
+   "also": []
+  }
+ ],
+ "videos": [
+  {
+   "id": "wcggb08BiX4",
+   "title": "What Is Claude Doing On Your Computer?",
+   "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-31T10:15:08+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+   "views": 8861,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude…",
+   "relevance": 0
+  },
+  {
+   "id": "lLYHbagSFko",
+   "title": "Traditional X-Mas Stream",
+   "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+   "channel": "Yannic Kilcher",
+   "published": "2026-12-28T07:37:41+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
+   "views": 12649,
+   "description": "Letsgooo",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.45408",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "authors": "Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang et al.",
+   "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45408",
+   "pdf": "https://arxiv.org/pdf/2612.45408",
+   "upvotes": 341,
+   "github": "https://github.com/OpenGWM/GWM-Elysium",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45409",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "authors": "Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang et al.",
+   "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "pdf": "https://arxiv.org/pdf/2612.45409",
+   "upvotes": 111,
+   "github": "https://github.com/YiMu-VidGen/YiMu",
+   "origin": "hf",
+   "ai_summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong et al.",
+   "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO…",
+   "published": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "pdf": "https://arxiv.org/pdf/2612.47164",
+   "upvotes": 99,
+   "github": "https://github.com/worv-ai/WoRV-0",
+   "origin": "hf",
+   "ai_summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.44245",
+   "title": "When Agents Can Rewrite Model Weights",
+   "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+   "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "pdf": "https://arxiv.org/pdf/2612.44245",
+   "upvotes": 90,
+   "github": "https://github.com/Xxxxxsun/weight-space-programming",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48994",
+   "title": "Omni Agents' Last Exam",
+   "authors": "Jiahao Wang, Yize Zhang, Yukai Huang, Tong Wu et al.",
+   "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "pdf": "https://arxiv.org/pdf/2612.48994",
+   "upvotes": 75,
+   "github": "https://github.com/NJU-LINK/OmniALE",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.45391",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang et al.",
+   "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can…",
+   "published": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "pdf": "https://arxiv.org/pdf/2612.45391",
+   "upvotes": 75,
+   "github": "https://github.com/merrick-lei/reelvolve",
+   "origin": "hf",
+   "ai_summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47620",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "authors": "The LYNIC Project Team",
+   "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the…",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47620",
+   "pdf": "https://arxiv.org/pdf/2612.47620",
+   "upvotes": 63,
+   "github": null,
+   "origin": "hf",
+   "ai_summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.43788",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu et al.",
+   "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains,…",
+   "published": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "pdf": "https://arxiv.org/pdf/2612.43788",
+   "upvotes": 48,
+   "github": "https://github.com/zmli6/ruler-si",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.47191",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu et al.",
+   "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges…",
+   "published": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47191",
+   "pdf": "https://arxiv.org/pdf/2612.47191",
+   "upvotes": 46,
+   "github": "https://github.com/luo0207/PreciseGen",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48821",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji et al.",
+   "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+   "published": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "pdf": "https://arxiv.org/pdf/2612.48821",
+   "upvotes": 45,
+   "github": "https://github.com/Accio-org/SkyCUA",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.49085",
+   "title": "A Unified 3D Generation Model for the Agent Era",
+   "authors": "Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, Zelong Lv et al.",
+   "abstract": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context. By varying the domain, resolution, and conditions, an agent can use the same model to generate coarse shapes, refine surface details, complete missing regions, edit local geometry, extend scenes, or synthesize individual parts from references. To realize this formulation, we develop a VAE-free, local-global 3D Diffusion Transformer that performs flow matching directly on an explicit surface-displacement field, supporting open and non-manifold topologies while preserving untouched…",
+   "published": "2026-12-30T18:43:11Z",
+   "url": "https://arxiv.org/abs/2612.49085",
+   "pdf": "https://arxiv.org/pdf/2612.49085",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.49083",
+   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+   "authors": "Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos",
+   "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores…",
+   "published": "2026-12-30T18:41:28Z",
+   "url": "https://arxiv.org/abs/2612.49083",
+   "pdf": "https://arxiv.org/pdf/2612.49083",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48936",
+   "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+   "authors": "Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li et al.",
+   "abstract": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal…",
+   "published": "2026-12-30T17:33:06Z",
+   "url": "https://arxiv.org/abs/2612.48936",
+   "pdf": "https://arxiv.org/pdf/2612.48936",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI",
+    "cs.MA"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48746",
+   "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+   "authors": "Kyle Richardson, Yu Feng, Poorva Garg, Junyan Cheng et al.",
+   "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing…",
+   "published": "2026-12-30T16:10:28Z",
+   "url": "https://arxiv.org/abs/2612.48746",
+   "pdf": "https://arxiv.org/pdf/2612.48746",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.48600",
+   "title": "From Mind to Action: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind",
+   "authors": "Chunkit Chan, Yifan Gao, Xin Liu, Xiaoman Pan et al.",
+   "abstract": "Theory of Mind (ToM), the ability to infer and attribute mental states of others, is a fundamental aspect of human cognition and decision-making. In e-commerce environments, understanding customer mental states is essential for supporting diverse tasks including recommendation and sentiment analysis. However, existing approaches largely rely on task-specific architectures and shallow behavioral patterns, overlooking the structured mental-state reasoning that underlies customer decisions. To address this gap, we introduce ECommerceToM, the comprehensive Theory-of-Mind benchmark for evaluating latent mental-state reasoning in e-commerce customer behavior understanding. ECommerceToM systematically annotates customer mental states using a Belief-Desire-Intention (BDI) framework and supports evaluation across six diverse tasks derived from the ECInstruct benchmark. Building on this benchmark, we further propose a BDI-enhanced reinforcement fine-tuning (RFT) framework that incorporates structured mental-state supervision to improve reasoning and transferability across e-commerce tasks in…",
+   "published": "2026-12-30T15:04:50Z",
+   "url": "https://arxiv.org/abs/2612.48600",
+   "pdf": "https://arxiv.org/pdf/2612.48600",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2212.09748",
+   "title": "Scalable Diffusion Models with Transformers",
+   "year": 2022,
+   "authors": "William S. Peebles, Saining Xie",
+   "abstract": "We explore a new class of diffusion models based on the transformer architecture. We train latent diffusion models of images, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches. We analyze the scalability of our Diffusion Transformers (DiTs) through the lens of forward pass complexity as measured by Gflops. We find that DiTs with higher Gflops—through increased transformer depth/width or increased number of input tokens—consistently have lower FID. In addition to possessing good scalability properties, our largest DiT-XL/2 models outperform all prior diffusion models on the class-conditional ImageNet 512×512 and 256×256 benchmarks, achieving a…",
+   "citations": 9266,
+   "url": "https://arxiv.org/abs/2212.09748",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2309.14509",
+   "title": "DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
+   "year": 2023,
+   "authors": "S. Jacobs, Masahiro Tanaka, Cheng-Ming Zhang et al.",
+   "abstract": "Computation in a typical Transformer-based large language model (LLM) can be characterized by batch size, hidden dimension, number of layers, and sequence length. Until now, system works for accelerating LLM training have focused on the first three dimensions: data parallelism for batch size, tensor parallelism for hidden size and pipeline parallelism for model depth or layers. These widely studied forms of parallelism are not targeted or optimized for long sequence Transformer models. Given practical application needs for long sequence LLM, renewed attentions are being drawn to sequence parallelism. However, existing works in sequence parallelism are constrained by memory-communication…",
+   "citations": 377,
+   "url": "https://arxiv.org/abs/2309.14509",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
+   ],
+   "why": "Cité par 3 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2311.18828",
+   "title": "One-Step Diffusion with Distribution Matching Distillation",
+   "year": 2023,
+   "authors": "Tianwei Yin, Michaël Gharbi, Richard Zhang et al.",
+   "abstract": "Diffusion models generate high-quality images but require dozens of forward passes. We introduce Distribution Matching Distillation (DMD), a procedure to transform a diffusion model into a one-step image generator with minimal impact on image quality. We enforce the one-step image generator match the diffusion model at distribution level, by minimizing an approximate KL divergence whose gradient can be expressed as the difference between 2 score functions, one of the target distribution and the other of the synthetic distribution being produced by our one-step generator. The score functions are parameterized as two diffusion models trained separately on each distribution. Combined with a…",
+   "citations": 1556,
+   "url": "https://arxiv.org/abs/2311.18828",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2405.14867",
+   "title": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+   "year": 2024,
+   "authors": "Tianwei Yin, Michaël Gharbi, Taesung Park et al.",
+   "abstract": "Recent approaches have shown promises distilling diffusion models into efficient one-step generators. Among them, Distribution Matching Distillation (DMD) produces one-step generators that match their teacher in distribution, without enforcing a one-to-one correspondence with the sampling trajectories of their teachers. However, to ensure stable training, DMD requires an additional regression loss computed using a large set of noise-image pairs generated by the teacher with many steps of a deterministic sampler. This is costly for large-scale text-to-image synthesis and limits the student's quality, tying it too closely to the teacher's original sampling paths. We introduce DMD2, a set of…",
+   "citations": 1051,
+   "url": "https://arxiv.org/abs/2405.14867",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2407.08608",
+   "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+   "year": 2024,
+   "authors": "J. Shah, Ganesh Bikshandi, Ying Zhang et al.",
+   "abstract": "Attention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language models and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs through minimizing memory reads/writes. However, it has yet to take advantage of new capabilities present in recent hardware, with FlashAttention-2 achieving only 35% utilization on the H100 GPU. We develop three main techniques to speed up attention on Hopper GPUs: exploiting asynchrony of the Tensor Cores and TMA to (1) overlap overall computation and data movement via warp-specialization and (2) interleave block-wise matmul and softmax operations, and (3) block quantization and…",
+   "citations": 1019,
+   "url": "https://arxiv.org/abs/2407.08608",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.07772",
+   "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models",
+   "year": 2024,
+   "authors": "Tianwei Yin, Qiang Zhang, Richard Zhang et al.",
+   "abstract": "Current video diffusion models achieve impressive generation quality but struggle in interactive applications due to bidirectional attention dependencies. The generation of a single frame requires the model to process the entire sequence, including the future. We address this limitation by adapting a pretrained bidirectional diffusion transformer to an autoregressive transformer that generates frames on-the-fly. To further reduce latency, we extend distribution matching distillation (DMD) to videos, distilling 50-step diffusion model into a 4-step generator. To enable stable and high-quality distillation, we introduce a student initialization scheme based on teacher’s ODE trajectories, as…",
+   "citations": 756,
+   "url": "https://arxiv.org/abs/2412.07772",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "authors": "Alex Reviewer, Noam Shazeer, N. Parmar et al.",
+   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including…",
+   "citations": 213162,
+   "url": "https://arxiv.org/abs/1706.03762",
+   "cited_by": [
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2209.05433",
+   "title": "FP8 Formats for Deep Learning",
+   "year": 2022,
+   "authors": "P. Micikevicius, Dusan Stosic, Neil Burgess et al.",
+   "abstract": "FP8 is a natural progression for accelerating deep learning training inference beyond the 16-bit formats common in modern processors. In this paper we propose an 8-bit ﬂoating point (FP8) binary interchange format consisting of two encodings - E4M3 (4-bit exponent and 3-bit mantissa) and E5M2 (5-bit exponent and 2-bit mantissa). While E5M2 follows IEEE 754 conventions for representatio of special values, E4M3’s dynamic range is extended by not representing inﬁnities and having only one mantissa bit-pattern for NaNs. We demonstrate the efﬁcacy of the FP8 format on a variety of image and language tasks, effectively matching the result quality achieved by 16-bit training sessions. Our study…",
+   "citations": 432,
+   "url": "https://arxiv.org/abs/2209.05433",
+   "cited_by": [
+    "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 18,
+  "stories": 10,
+  "videos": 2,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 410
+ }
+}

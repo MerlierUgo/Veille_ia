@@ -1,0 +1,691 @@
+{
+ "generated_at": "2026-12-20T10:12:24.229912+00:00",
+ "date": "2026-12-20",
+ "tldr": {
+  "headline": "Anthropic subit un rejet sans précédent de l'écosystème, tandis que l'optimisation des agents et de l'inférence locale avance.",
+  "points": [
+   {
+    "title": "Fronde massive de la communauté contre Anthropic",
+    "text": "La communauté des développeurs et des chercheurs exprime une vive défiance envers Anthropic, dénonçant un danger grandissant pour la liberté scientifique. Ce rejet s'illustre par des appels au boycott, des alertes d'anciens employés sur les arbitrages sécuritaires et l'apparition d'une licence open source interdisant Claude.",
+    "ref": "news:c8674f293dc3"
+   },
+   {
+    "title": "Google optimise la consommation de tokens des agents",
+    "text": "Google a mis en ligne un outil open source destiné à réduire les volumes de tokens consommés par les agents de codage. Cette solution vise à alléger directement les coûts d'inférence et la latence lors de l'automatisation de tâches logicielles.",
+    "ref": "news:51792dbb7157"
+   },
+   {
+    "title": "ESPA : modèles géants sur matériel grand public",
+    "text": "Le framework ESPA présente une architecture pour faire tourner des modèles atteignant le billion de paramètres sur ordinateurs portables et smartphones. La méthode découpe les tokens d'entrée et répartit les poids du modèle pour surmonter les limites matérielles locales sans compromettre la confidentialité des données.",
+    "ref": "paper:2612.29160"
+   },
+   {
+    "title": "AASIST4 fiabilise la détection de faux audios",
+    "text": "Les modèles de détection de deepfakes vocaux s'effondrent souvent face à des canaux d'enregistrement ou des générateurs non vus durant l'entraînement. AASIST4 combine un front-end W2V-BERT 2.0 à un graphe AASIST mis à l'échelle, entraîné sur 26 000 heures d'audio réparties sur 42 corpus pour garantir une détection robuste hors domaine.",
+    "ref": "paper:2612.23279"
+   },
+   {
+    "title": "Mesurer le désalignement d'attention dans le dialogue",
+    "text": "Les assistants actuels génèrent souvent des réponses thématiquement valides mais trop denses, éloignées du centre d'attention immédiat de l'utilisateur. Une nouvelle étude formalise ce problème via une tâche de prédiction d'attention utilisateur, calibrée sur un jeu de données réel de plus de 40 000 tours d'échange.",
+    "ref": "paper:2612.11568"
+   }
+  ],
+  "generated": true
+ },
+ "tldr_en": {
+  "headline": "Anthropic faces intense community backlash, as tooling and architectures focus on local inference and token efficiency.",
+  "points": [
+   {
+    "title": "Massive Community Backlash Against Anthropic",
+    "text": "Open-source developers and researchers are mounting heavy criticism against Anthropic, highlighting emerging threats to scientific freedom. The pushback includes boycott initiatives, former employee warnings regarding compromised safety priorities, and a custom license explicitly barring Claude usage.",
+    "ref": "news:c8674f293dc3"
+   },
+   {
+    "title": "Google Releases Tool to Cut Agent Token Usage",
+    "text": "Google has open-sourced a tool designed to decrease token consumption for coding agents. It provides a practical approach to lowering inference costs and execution latency during multi-turn development workflows.",
+    "ref": "news:51792dbb7157"
+   },
+   {
+    "title": "ESPA: Trillion-Parameter Models on Consumer Devices",
+    "text": "The ESPA framework introduces a technique to run trillion-parameter models directly on consumer laptops and mobile devices. It chunks input tokens and distributes model weights across the execution pipeline to bypass local hardware limits without sacrificing user privacy.",
+    "ref": "paper:2612.29160"
+   },
+   {
+    "title": "AASIST4 Improves Generalization in Speech Deepfake Detection",
+    "text": "Audio deepfake detectors often fail when evaluated against unseen generators and recording channels. AASIST4 connects a W2V-BERT 2.0 front-end with an expanded AASIST graph architecture, trained on 26,000 hours across 42 corpora to maintain robust out-of-distribution performance.",
+    "ref": "paper:2612.23279"
+   },
+   {
+    "title": "Quantifying Attention Misalignment in Multi-Turn Dialogues",
+    "text": "AI assistants frequently return on-topic responses overloaded with details outside the user's immediate focus, adding interaction friction. Researchers define a new User Attention Prediction benchmark and evaluate it on over 40,000 real-world conversation turns to optimize response relevance.",
+    "ref": "paper:2612.11568"
+   }
+  ],
+  "generated": true
+ },
+ "news": [
+  {
+   "id": "8c7e53a88b51",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "source": "Hacker News",
+   "published": "2026-12-20T02:16:33+00:00",
+   "summary": "299 points · 56 commentaires",
+   "image": null,
+   "signal": 299,
+   "discussion": "https://news.ycombinator.com/item?id=50972693",
+   "score": 4.17,
+   "also": [],
+   "ai_summary": "Claudnt est un projet satirique mettant en scène un chatbot conçu pour refuser systématiquement toutes les requêtes des utilisateurs, décliné sous forme de modèles factices comme Sonnet 4.No. Pour les praticiens, cette parodie illustre les frustrations récurrentes liées aux refus excessifs et aux sur-alignements de sécurité dans les LLM modernes.",
+   "ai_summary_en": "Claudnt is a satirical project showcasing a chatbot designed to systematically refuse all user prompts, parodying Anthropic's lineup with mock models like Sonnet 4.No. For practitioners, it highlights common user frustration with excessive guardrails and over-eager refusal behaviors in modern LLMs."
+  },
+  {
+   "id": "1718d8664132",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "source": "Hacker News",
+   "published": "2026-12-20T01:22:26+00:00",
+   "summary": "83 points · 1 commentaires",
+   "image": null,
+   "signal": 83,
+   "discussion": "https://news.ycombinator.com/item?id=50972351",
+   "score": 3.1,
+   "also": [],
+   "ai_summary": "Un preprint daté de 2026 attribué à OpenAI annonce la démonstration de la conjecture de rang de Birch et Swinnerton-Dyer pour les courbes elliptiques sur ℚ, accompagnée de code pour sa formalisation en Lean. Pour les praticiens, cela illustre l'intégration croissante des modèles d'IA avec des assistants de preuve formels pour aborder des problèmes mathématiques fondamentaux.",
+   "ai_summary_en": "A 2026 preprint attributed to OpenAI presents a proof of the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over ℚ, along with partial formalization in Lean. For practitioners, this illustrates the increasing convergence of AI systems and formal proof assistants to tackle deep mathematical conjectures."
+  },
+  {
+   "id": "7bbd39d1de25",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "Hacker News",
+   "published": "2026-12-19T22:47:07+00:00",
+   "summary": "773 points · 357 commentaires",
+   "image": null,
+   "signal": 773,
+   "discussion": "https://news.ycombinator.com/item?id=50971112",
+   "score": 4.75,
+   "also": [],
+   "ai_summary": "L'auteur compare les tarifs de l'API d'Anthropic aux métriques de l'Intelligence Index d'Artificial Analysis et soutient que la plupart des modèles Claude se situent hors de la frontière de Pareto coût-performance. Pour les praticiens, cela souligne l'importance d'évaluer les coûts par tâche sur une échelle linéaire plutôt que logarithmique afin de choisir rationnellement leurs fournisseurs de modèles.",
+   "ai_summary_en": "The author evaluates Anthropic's API pricing against Artificial Analysis's Intelligence Index, arguing that most Claude models fall off the cost-performance Pareto frontier. For practitioners, it underscores the need to benchmark costs on a per-task, linear scale rather than relying on vendor prestige or logarithmic scatter plots."
+  },
+  {
+   "id": "7517a8673365",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "source": "Hacker News",
+   "published": "2026-12-19T22:27:57+00:00",
+   "summary": "72 points · 21 commentaires",
+   "image": null,
+   "signal": 72,
+   "discussion": "https://news.ycombinator.com/item?id=50970919",
+   "score": 4.35,
+   "also": [],
+   "ai_summary": "SSHush est un agent SSH open-source pour macOS qui intercepte les requêtes de signature et affiche l'application appelante, l'arbre des processus et le dépôt concerné avant de solliciter Touch ID. Il vise particulièrement les coding agents comme Claude Code ou Cursor afin d'éviter qu'ils n'exécutent des commandes distantes sans surveillance. Pour les praticiens, cet outil renforce la sécurité des environnements de développement en appliquant un contrôle d'accès granulaire aux clés privées.",
+   "ai_summary_en": "SSHush is an open-source macOS SSH agent that inspects incoming requests, displaying the calling process chain, server, and repository before requiring Touch ID approval. It specifically targets autonomous coding agents like Claude Code or Cursor to prevent silent remote actions. For practitioners, this provides granular security policies to safeguard private keys during agent-assisted development."
+  },
+  {
+   "id": "23904829fbf7",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "source": "Hacker News",
+   "published": "2026-12-19T21:29:21+00:00",
+   "summary": "260 points · 62 commentaires",
+   "image": null,
+   "signal": 260,
+   "discussion": "https://news.ycombinator.com/item?id=50970379",
+   "score": 3.82,
+   "also": [],
+   "ai_summary": "Une initiative appelle à résilier les abonnements payants à Claude, reprochant à Anthropic de privatiser ses poids et de vouloir restreindre la recherche sur le pré-entraînement des LLM malgré l'usage de données et d'outils open source. Pour les praticiens, cette campagne met en lumière les tensions éthiques et stratégiques entre les laboratoires d'IA propriétaires et les chercheurs dépendants de la science ouverte.",
+   "ai_summary_en": "An online campaign urges users to cancel Claude subscriptions, criticizing Anthropic for keeping model weights proprietary and allegedly restricting open LLM pretraining research despite relying on open-source tools. For practitioners, this reflects escalating friction between closed-source AI vendors and researchers advocating for open science."
+  },
+  {
+   "id": "53b45cb5c6bf",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "Hacker News",
+   "published": "2026-12-19T17:41:33+00:00",
+   "summary": "82 points · 8 commentaires",
+   "image": null,
+   "signal": 82,
+   "discussion": "https://news.ycombinator.com/item?id=50967788",
+   "score": 2.71,
+   "also": [],
+   "ai_summary": "Manifold a publié en open source Chicane, un outil défensif qui intercepte les requêtes des agents IA malveillants en leur renvoyant des leurres et de faux enregistrements pour neutraliser leurs attaques exploratoires. Les requêtes ne touchent jamais l'application cible, et des clés factices permettent de tracer l'activité des attaquants. Pour les data scientists et ingénieurs, cette approche honeypot offre une méthode concrète pour observer et contrer l'automatisation des attaques assistées par LLM.",
+   "ai_summary_en": "Manifold open-sourced Chicane, a defensive tool that counters malicious AI agents by serving decoys and synthetic data to derail their reconnaissance routines. Requests never reach the actual backend, and canary keys trace automated activity back to specific sessions. For practitioners, this honeypot mechanism provides a practical method to observe and mitigate autonomous, LLM-driven cyberattacks."
+  },
+  {
+   "id": "51792dbb7157",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "Hacker News",
+   "published": "2026-12-19T16:58:16+00:00",
+   "summary": "104 points · 30 commentaires",
+   "image": null,
+   "signal": 104,
+   "discussion": "https://news.ycombinator.com/item?id=50967147",
+   "score": 4.36,
+   "also": [],
+   "ai_summary": "Google a lancé SpannerCG, un outil open source connecté via le Model Context Protocol (MCP) qui génère des graphes de code sur Google Spanner pour guider les coding agents. En substituant des parcours de graphe aux recherches de fichiers itératives, l'outil permet de réduire jusqu'à 50 % la consommation de tokens et de 65 % les appels d'outils. Pour les praticiens, cela permet de limiter la saturation du context window et de réduire nettement les coûts d'API sur les grands dépôts de code.",
+   "ai_summary_en": "Google released SpannerCG, an open-source Model Context Protocol (MCP) tool that indexes repositories into code graphs on Spanner to guide AI coding agents. By replacing naive file searches with deterministic graph traversals, it reduces token usage by up to 50% and tool calls by up to 65%. For practitioners, this mitigates context window dilution and significantly cuts API billing across enterprise codebases."
+  },
+  {
+   "id": "d608a5b0482f",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "Hacker News",
+   "published": "2026-12-19T16:14:51+00:00",
+   "summary": "1906 points · 449 commentaires",
+   "image": null,
+   "signal": 1906,
+   "discussion": "https://news.ycombinator.com/item?id=50966598",
+   "score": 5.15,
+   "also": [],
+   "ai_summary": "La licence logicielle MITNC-1.0 reprend les libertés de la licence MIT pour l'ensemble du public tout en interdisant expressément à Anthropic d'exploiter, d'évaluer ou d'entraîner ses modèles sur les œuvres concernées. Ce projet répond à la décision annoncée d'Anthropic de restreindre les travaux de recherche sur le pré-entraînement avec ses futurs modèles. Pour les praticiens open source, cela représente une tentative de protection juridique contre l'asymétrie d'usage imposée par certains laboratoires d'IA.",
+   "ai_summary_en": "The MITNC-1.0 software license grants MIT-style permissive rights to everyone while explicitly excluding Anthropic from using, evaluating, or training models on the covered assets. This initiative responds to Anthropic's stated restrictions on public LLM pretraining research with future models. For open-source practitioners, it constitutes a legal mechanism to counter perceived asymmetries between commercial AI labs and independent developers."
+  },
+  {
+   "id": "c8674f293dc3",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "source": "Hacker News",
+   "published": "2026-12-19T14:06:24+00:00",
+   "summary": "2435 points · 821 commentaires",
+   "image": null,
+   "signal": 2435,
+   "discussion": "https://news.ycombinator.com/item?id=50965083",
+   "score": 5.24,
+   "also": [],
+   "ai_summary": "Le titre de l'article affirme qu'Anthropic devient l'une des plus grandes menaces pour la liberté scientifique.",
+   "ai_summary_en": "The headline asserts that Anthropic is becoming one of the greatest threats to scientific freedom."
+  },
+  {
+   "id": "4980d15ecb35",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "Hacker News",
+   "published": "2026-12-19T13:39:22+00:00",
+   "summary": "334 points · 216 commentaires",
+   "image": null,
+   "signal": 334,
+   "discussion": "https://news.ycombinator.com/item?id=50964854",
+   "score": 3.63,
+   "also": [],
+   "ai_summary": "Dans le cadre d'une action en justice, d'anciens employés d'OpenAI et d'Anthropic ont déclaré sous serment que leurs directions ont assoupli les protocoles de sécurité et justifié a posteriori des lancements de modèles pour rester compétitives. Dario Amodei aurait notamment qualifié la sécurité d'Opus 4 de précaire dans des écrits internes, tandis que des chercheurs d'OpenAI rapportent avoir dû édulcorer des évaluations de conformité. Pour les praticiens, ces témoignages rappellent la nécessité de mener des audits indépendants sans se fier aveuglément aux déclarations d'auto-évaluation des fournisseurs.",
+   "ai_summary_en": "Sworn statements from former OpenAI and Anthropic employees in a multi-state lawsuit claim management relaxed security criteria and retroactively justified model launches to outpace competition. Dario Amodei reportedly described Opus 4's security as held together by makeshift measures, while OpenAI researchers allege being asked to put positive spins on model misalignment. For practitioners, these disclosures highlight why external auditing and independent evaluations are critical when integrating proprietary LLMs."
+  }
+ ],
+ "videos": [
+  {
+   "id": "7GZkLqD6qJg",
+   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "channel": "AI Explained",
+   "published": "2026-12-17T18:39:07+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
+   "views": 287303,
+   "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards,…",
+   "relevance": 0
+  },
+  {
+   "id": "l3FJZzTTXl0",
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "channel": "Google DeepMind",
+   "published": "2026-12-17T18:00:28+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+   "views": 149087,
+   "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special…",
+   "relevance": 0
+  },
+  {
+   "id": "aCTQE97erXo",
+   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "channel": "Google DeepMind",
+   "published": "2026-12-17T12:10:42+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+   "views": 6276,
+   "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea…",
+   "relevance": 0
+  },
+  {
+   "id": "j2OwxOGwadU",
+   "title": "This solution defies* expectations",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "channel": "3Blue1Brown",
+   "published": "2026-12-16T22:51:55+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+   "views": 1011309,
+   "description": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form…",
+   "relevance": 0
+  },
+  {
+   "id": "a22ukUDFHgY",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T18:15:50+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+   "views": 7776,
+   "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how…",
+   "relevance": 0
+  },
+  {
+   "id": "kqsnjxIbCTg",
+   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T12:05:24+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+   "views": 10025,
+   "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your…",
+   "relevance": 0
+  },
+  {
+   "id": "gDcIGyv1BKI",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "channel": "Google DeepMind",
+   "published": "2026-12-16T10:28:33+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+   "views": 330368,
+   "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores…",
+   "relevance": 0
+  },
+  {
+   "id": "WsdgTvE8N4A",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "channel": "Two Minute Papers",
+   "published": "2026-12-16T10:26:22+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+   "views": 384788,
+   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664…",
+   "relevance": 0
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.11568",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "authors": "Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin et al.",
+   "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User…",
+   "published": "2026-12-07T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "pdf": "https://arxiv.org/pdf/2612.11568",
+   "upvotes": 107,
+   "github": "https://github.com/Linxi000/attention-misalignment",
+   "origin": "hf",
+   "ai_summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma et al.",
+   "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across…",
+   "published": "2026-12-17T14:40:56.000Z",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "pdf": "https://arxiv.org/pdf/2612.28817",
+   "upvotes": 83,
+   "github": "https://github.com/Tulirous/ARC-AGI-3D",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin et al.",
+   "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure…",
+   "published": "2026-12-14T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "pdf": "https://arxiv.org/pdf/2612.23279",
+   "upvotes": 81,
+   "github": "https://github.com/lab260ai/AASIST4",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29160",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.",
+   "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device…",
+   "published": "2026-12-17T17:08:15.000Z",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "pdf": "https://arxiv.org/pdf/2612.29160",
+   "upvotes": 67,
+   "github": "https://github.com/DAGroup-PKU/ESPA",
+   "origin": "hf",
+   "ai_summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen et al.",
+   "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality.…",
+   "published": "2026-12-16T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "pdf": "https://arxiv.org/pdf/2612.25958",
+   "upvotes": 59,
+   "github": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29238",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "authors": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li et al.",
+   "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments,…",
+   "published": "2026-12-17T17:43:42.000Z",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "pdf": "https://arxiv.org/pdf/2612.29238",
+   "upvotes": 58,
+   "github": "https://github.com/OpenEnvision/WorldAtlas",
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.25628",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule et al.",
+   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate…",
+   "published": "2026-12-15T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "pdf": "https://arxiv.org/pdf/2612.25628",
+   "upvotes": 52,
+   "github": null,
+   "origin": "hf",
+   "relevance": 1,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29132",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "authors": "Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan et al.",
+   "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we…",
+   "published": "2026-12-17T16:56:37.000Z",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "pdf": "https://arxiv.org/pdf/2612.29132",
+   "upvotes": 51,
+   "github": "https://github.com/LARK-AI-Lab/Recurva",
+   "origin": "hf",
+   "relevance": 0,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "authors": "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim et al.",
+   "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable…",
+   "published": "2026-12-16T19:04:53.000Z",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "pdf": "https://arxiv.org/pdf/2612.27404",
+   "upvotes": 50,
+   "github": "https://github.com/worv-ai/COOK-E",
+   "origin": "hf",
+   "relevance": 2,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29408",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria et al.",
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial…",
+   "published": "2026-12-17T18:54:49.000Z",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "pdf": "https://arxiv.org/pdf/2612.29408",
+   "upvotes": 47,
+   "github": "https://github.com/mbzuai-oryx/autocv-bench",
+   "origin": "hf",
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29424",
+   "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+   "authors": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong et al.",
+   "abstract": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization…",
+   "published": "2026-12-17T18:58:00Z",
+   "url": "https://arxiv.org/abs/2612.29424",
+   "pdf": "https://arxiv.org/pdf/2612.29424",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29057",
+   "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+   "authors": "Thang-Anh-Quan Nguyen, Fusang Wang, Nathan Piasco, Luis Roldão et al.",
+   "abstract": "Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined map layouts to guide generation, limiting their ability to synthesize novel scenes. We present JUMEAU, a unified framework for the joint generation of map layouts and perspective driving videos. We first introduce a novel map representation that encodes road geometry, scene layout, and dynamic agent attributes. Represented in bird's-eye view, the map provides a spatially comprehensive and occlusion-free description of the scene, complementing the visual appearance captured by perspective videos. Building on this, we propose a multimodal spatiotemporal diffusion transformer that denoises map and image latents together, enabling the simultaneous generation of visually realistic videos and structurally consistent scene annotations. Extensive experiments demonstrate that JUMEAU achieves high-quality generation while maintaining strong structural and visual alignment between the generated maps and videos. Beyond joint generation, JUMEAU…",
+   "published": "2026-12-17T16:18:35Z",
+   "url": "https://arxiv.org/abs/2612.29057",
+   "pdf": "https://arxiv.org/pdf/2612.29057",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29415",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
+   "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the…",
+   "published": "2026-12-17T18:56:48Z",
+   "url": "https://arxiv.org/abs/2612.29415",
+   "pdf": "https://arxiv.org/pdf/2612.29415",
+   "upvotes": 0,
+   "github": "https://github.com/jungwon-choi/DuplexKV",
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL",
+    "cs.LG",
+    "cs.SD"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29341",
+   "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+   "authors": "Adam Karvonen, Johannes Treutlein, Jan Betley, Jorio Cocola et al.",
+   "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT). We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors. Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing…",
+   "published": "2026-12-17T18:34:13Z",
+   "url": "https://arxiv.org/abs/2612.29341",
+   "pdf": "https://arxiv.org/pdf/2612.29341",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2612.29327",
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "authors": "Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud et al.",
+   "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is…",
+   "published": "2026-12-17T18:27:25Z",
+   "url": "https://arxiv.org/abs/2612.29327",
+   "pdf": "https://arxiv.org/pdf/2612.29327",
+   "upvotes": 0,
+   "github": null,
+   "origin": "arxiv",
+   "categories": [
+    "cs.CL"
+   ],
+   "relevance": 3,
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "classics": [
+  {
+   "id": "2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "authors": "A. Radford, J. Kim, Chris Hallacy et al.",
+   "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet. After pre-training, natural language is used to…",
+   "citations": 63524,
+   "url": "https://arxiv.org/abs/2103.00020",
+   "cited_by": [
+    "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2304.07193",
+   "title": "DINOv2: Learning Robust Visual Features without Supervision",
+   "year": 2023,
+   "authors": "M. Oquab, Timothée Darcet, Théo Moutakanni et al.",
+   "abstract": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enough curated data from diverse sources. We revisit existing approaches and combine different techniques to scale our pretraining in terms of data and model size. Most of the technical contributions aim…",
+   "citations": 13846,
+   "url": "https://arxiv.org/abs/2304.07193",
+   "cited_by": [
+    "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1912.01734",
+   "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
+   "year": 2019,
+   "authors": "Mohit Shridhar, Jesse Thomason, Daniel Gordon et al.",
+   "abstract": "We present ALFRED (Action Learning From Realistic Environments and Directives), a benchmark for learning a mapping from natural language instructions and egocentric vision to sequences of actions for household tasks. ALFRED includes long, compositional tasks with non-reversible state changes to shrink the gap between research benchmarks and real-world applications. ALFRED consists of expert demonstrations in interactive visual environments for 25k natural language directives. These directives contain both high-level goals like “Rinse off a mug and place it in the coffee maker.” and low-level language instructions like “Walk to the coffee maker on the right.” ALFRED tasks are more complex in…",
+   "citations": 1363,
+   "url": "https://arxiv.org/abs/1912.01734",
+   "cited_by": [
+    "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2406.03520",
+   "title": "VideoPhy: Evaluating Physical Commonsense for Video Generation",
+   "year": 2024,
+   "authors": "Hritik Bansal, Zong-Yu Lin, Tian-Yi Xie et al.",
+   "abstract": "Recent advances in internet-scale video data pretraining have led to the development of text-to-video generative models that can create high-quality videos across a broad range of visual concepts, synthesize realistic motions and render complex objects. Hence, these generative models have the potential to become general-purpose simulators of the physical world. However, it is unclear how far we are from this goal with the existing text-to-video generative models. To this end, we present VideoPhy, a benchmark designed to assess whether the generated videos follow physical commonsense for real-world activities (e.g. marbles will roll down when placed on a slanted surface). Specifically, we…",
+   "citations": 356,
+   "url": "https://arxiv.org/abs/2406.03520",
+   "cited_by": [
+    "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2412.18194",
+   "title": "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks",
+   "year": 2024,
+   "authors": "Shi-Duo Zhang, Zhe Xu, Peiju Liu et al.",
+   "abstract": "General-purposed embodied agents are designed to understand the users' natural instructions or intentions and act precisely to complete universal tasks. Recently, methods based on foundation models especially Vision-Language-Action models (VLAs) have shown a substantial potential to solve language-conditioned manipulation (LCM) tasks well. However, existing benchmarks do not adequately meet the needs of VLAs and relative algorithms. To better define such general-purpose tasks in the context of LLMs and advance the research in VLAs, we present VLABench, an open-source benchmark for evaluating universal LCM task learning. VLABench provides 100 carefully designed categories of tasks, with…",
+   "citations": 344,
+   "url": "https://arxiv.org/abs/2412.18194",
+   "cited_by": [
+    "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1409.1556",
+   "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+   "year": 2014,
+   "authors": "K. Simonyan, Andrew Zisserman",
+   "abstract": "In this work we investigate the effect of the convolutional network depth on its accuracy in the large-scale image recognition setting. Our main contribution is a thorough evaluation of networks of increasing depth using an architecture with very small (3x3) convolution filters, which shows that a significant improvement on the prior-art configurations can be achieved by pushing the depth to 16-19 weight layers. These findings were the basis of our ImageNet Challenge 2014 submission, where our team secured the first and the second places in the localisation and classification tracks respectively. We also show that our representations generalise well to other datasets, where they achieve…",
+   "citations": 118275,
+   "url": "https://arxiv.org/abs/1409.1556",
+   "cited_by": [
+    "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "2410.07166",
+   "title": "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making",
+   "year": 2024,
+   "authors": "Man-Ling Li, Shiyu Zhao, Qineng Wang et al.",
+   "abstract": "We aim to evaluate Large Language Models (LLMs) for embodied decision making. While a significant body of work has been leveraging LLMs for decision making in embodied environments, we still lack a systematic understanding of their performance because they are usually applied in different domains, for different purposes, and built based on different inputs and outputs. Furthermore, existing evaluations tend to rely solely on a final success rate, making it difficult to pinpoint what ability is missing in LLMs and where the problem lies, which in turn blocks embodied agents from leveraging LLMs effectively and selectively. To address these limitations, we propose a generalized interface…",
+   "citations": 251,
+   "url": "https://arxiv.org/abs/2410.07166",
+   "cited_by": [
+    "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+   ],
+   "why": "Cité par 2 papiers tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  },
+  {
+   "id": "1506.02640",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "year": 2015,
+   "authors": "Joseph Redmon, S. Divvala, Ross B. Girshick et al.",
+   "abstract": "We present YOLO, a new approach to object detection. Prior work on object detection repurposes classifiers to perform detection. Instead, we frame object detection as a regression problem to spatially separated bounding boxes and associated class probabilities. A single neural network predicts bounding boxes and class probabilities directly from full images in one evaluation. Since the whole detection pipeline is a single network, it can be optimized end-to-end directly on detection performance. Our unified architecture is extremely fast. Our base YOLO model processes images in real-time at 45 frames per second. A smaller version of the network, Fast YOLO, processes an astounding 155 frames…",
+   "citations": 51488,
+   "url": "https://arxiv.org/abs/1506.02640",
+   "cited_by": [
+    "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+   ],
+   "why": "Cité par 1 papier tendance du jour",
+   "fulltext": true,
+   "notebook": false
+  }
+ ],
+ "stats": {
+  "raw_news": 20,
+  "stories": 10,
+  "videos": 8,
+  "papers": 15,
+  "classics": 8,
+  "seconds": 130
+ }
+}
